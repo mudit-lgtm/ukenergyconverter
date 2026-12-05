@@ -45,7 +45,7 @@
     "totalTime":"PT1M",
     "step":[
       {"@type":"HowToStep","position":1,"name":"Find your kWh value","text":"Locate the kWh figure on your UK gas bill, energy performance report or energy audit. UK domestic bills always show consumption in kWh. The figure may be labelled 'energy used', 'consumption' or 'units in kWh'.","url":"https://energyconverter.netlify.app/kwh-to-therms#step1"},
-      {"@type":"HowToStep","position":2,"name":"Divide by 29.3001 (or multiply by 0.034121)","text":"Divide your kWh value by 29.3001 to get therms. Equivalently, multiply by 0.034121. Example: 11,500 kWh ÷ 29.3001 = 392.5 therms. This is the exact reverse of the therms to kWh conversion.","url":"https://energyconverter.netlify.app/kwh-to-therms#step2"},
+      {"@type":"HowToStep","position":2,"name":"Divide by 29.3001 (or multiply by 0.034121)","text":"Divide your kWh value by 29.3001 to get therms. Equivalently, multiply by 0.034121. Example: 9,500 kWh ÷ 29.3001 = 324.2 therms. This is the exact reverse of the therms to kWh conversion.","url":"https://energyconverter.netlify.app/kwh-to-therms#step2"},
       {"@type":"HowToStep","position":3,"name":"Interpret your result","text":"The therms result can be compared against US gas billing benchmarks (US average household: 500–700 therms/year). For UK commercial contracts, compare against your Dth (dekatherm) allocation — divide your therms result by 10 to get Dth.","url":"https://energyconverter.netlify.app/kwh-to-therms#step3"}
     ]
   }
@@ -61,11 +61,11 @@
       },
       {
         "@type":"Question","name":"How do I convert kWh to therms?",
-        "acceptedAnswer":{"@type":"Answer","text":"To convert kWh to therms, divide your kWh value by 29.3001 (or multiply by 0.034121). Formula: therms = kWh ÷ 29.3001. Examples: 100 kWh = 3.412 therms; 1,000 kWh = 34.12 therms; 11,500 kWh = 392.5 therms (UK annual average). Use the free kWh to therms converter above for any value."}
+        "acceptedAnswer":{"@type":"Answer","text":"To convert kWh to therms, divide your kWh value by 29.3001 (or multiply by 0.034121). Formula: therms = kWh ÷ 29.3001. Examples: 100 kWh = 3.412 therms; 1,000 kWh = 34.12 therms; 9,500 kWh = 324.2 therms (UK annual average). Use the free kWh to therms converter above for any value."}
       },
       {
         "@type":"Question","name":"How many therms does a UK home use per year?",
-        "acceptedAnswer":{"@type":"Answer","text":"The average UK household uses 11,500 kWh of gas per year (Ofgem medium consumption benchmark 2026). Converting to therms: 11,500 ÷ 29.3001 = approximately 392.5 therms per year. Low consumption households (8,000 kWh) use about 273 therms/year; high consumption households (17,000 kWh) use about 580 therms/year."}
+        "acceptedAnswer":{"@type":"Answer","text":"The average UK household uses 9,500 kWh of gas per year (Ofgem medium consumption benchmark 2026). Converting to therms: 9,500 ÷ 29.3001 = approximately 324.2 therms per year. Low consumption households (6,000 kWh) use about 205 therms/year; high consumption households (14,000 kWh) use about 580 therms/year."}
       },
       {
         "@type":"Question","name":"Why would I need to convert kWh to therms?",
@@ -73,11 +73,11 @@
       },
       {
         "@type":"Question","name":"How many therms is 1,000 kWh?",
-        "acceptedAnswer":{"@type":"Answer","text":"1,000 kWh = 1,000 ÷ 29.3001 = approximately 34.12 therms. Other key conversions: 500 kWh = 17.06 therms; 2,000 kWh = 68.24 therms; 5,000 kWh = 170.6 therms; 10,000 kWh = 341.2 therms; 11,500 kWh (UK avg) = 392.5 therms."}
+        "acceptedAnswer":{"@type":"Answer","text":"1,000 kWh = 1,000 ÷ 29.3001 = approximately 34.12 therms. Other key conversions: 500 kWh = 17.06 therms; 2,000 kWh = 68.24 therms; 5,000 kWh = 170.6 therms; 10,000 kWh = 341.2 therms; 9,500 kWh (UK avg) = 324.2 therms."}
       },
       {
         "@type":"Question","name":"What is the difference between therms and dekatherms?",
-        "acceptedAnswer":{"@type":"Answer","text":"1 dekatherm (Dth) = 10 therms = 293.001 kWh. To convert kWh to dekatherms, divide by 293.001. The UK annual average of 11,500 kWh = 392.5 therms = 39.25 dekatherms. Dekatherms are used in commercial gas contracts and LNG pricing."}
+        "acceptedAnswer":{"@type":"Answer","text":"1 dekatherm (Dth) = 10 therms = 293.001 kWh. To convert kWh to dekatherms, divide by 293.001. The UK annual average of 9,500 kWh = 324.2 therms = 32.42 dekatherms. Dekatherms are used in commercial gas contracts and LNG pricing."}
       },
       {
         "@type":"Question","name":"Is the kWh to therms conversion affected by calorific value?",
@@ -103,16 +103,16 @@
       --radius:10px; --shadow:0 2px 12px rgba(0,0,0,0.07);
     }
     body { font-family:'Inter',sans-serif; background:var(--bg); color:var(--text); line-height:1.7; font-size:16px; }
-    header { background:var(--primary); position:sticky; top:0; z-index:100; box-shadow:0 2px 8px rgba(0,0,0,0.2); }
-    .header-inner { max-width:1200px; margin:0 auto; padding:0 20px; display:flex; align-items:center; justify-content:space-between; height:62px; }
-    .logo { font-family:'Poppins',sans-serif; font-weight:800; font-size:1.25rem; color:#fff; text-decoration:none; }
-    .logo span { color:var(--amber); }
-    nav { display:flex; gap:6px; align-items:center; }
-    nav a { color:rgba(255,255,255,0.85); text-decoration:none; font-size:0.88rem; font-weight:500; padding:6px 12px; border-radius:6px; transition:background 0.2s; }
-    nav a:hover,nav a.active { background:rgba(255,255,255,0.12); color:#fff; }
-    nav a.cta-nav { background:var(--accent); color:#fff; font-weight:600; }
-    .hamburger { display:none; cursor:pointer; flex-direction:column; gap:5px; }
-    .hamburger span { width:24px; height:2px; background:#fff; border-radius:2px; }
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     .breadcrumb { background:#f0efea; border-bottom:1px solid var(--border); padding:10px 20px; }
     .breadcrumb-inner { max-width:1200px; margin:0 auto; font-size:0.8rem; color:var(--muted); display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
     .breadcrumb-inner a { color:var(--accent); text-decoration:none; font-weight:500; }
@@ -288,53 +288,53 @@
     .sb-cta a.s-ghost { background:rgba(255,255,255,0.1); }
     .sb-cta a.s-ghost:hover { background:rgba(255,255,255,0.18); }
 
-    /* FOOTER */
-    .auth-strip { background:var(--primary); padding:18px 20px; }
-    .auth-inner { max-width:1200px; margin:0 auto; display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
-    .auth-lbl { color:rgba(255,255,255,0.4); font-size:0.74rem; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; }
-    .auth-inner a { color:rgba(255,255,255,0.65); font-size:0.8rem; text-decoration:none; border:1px solid rgba(255,255,255,0.18); padding:4px 12px; border-radius:20px; transition:0.2s; }
-    .auth-inner a:hover { background:rgba(255,255,255,0.1); color:#fff; }
-    footer { background:#111120; color:rgba(255,255,255,0.6); }
-    .footer-grid { max-width:1200px; margin:0 auto; padding:48px 20px 32px; display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:36px; }
-    .fc h5 { font-family:'Poppins',sans-serif; color:rgba(255,255,255,0.85); font-size:0.82rem; font-weight:700; margin-bottom:14px; text-transform:uppercase; letter-spacing:0.06em; }
-    .fc p { font-size:0.8rem; line-height:1.65; color:rgba(255,255,255,0.4); }
-    .fc ul { list-style:none; display:flex; flex-direction:column; gap:8px; }
-    .fc ul a { color:rgba(255,255,255,0.55); text-decoration:none; font-size:0.82rem; transition:color 0.2s; }
-    .fc ul a:hover { color:var(--amber); }
-    .footer-logo { font-family:'Poppins',sans-serif; font-size:1.15rem; font-weight:800; color:#fff; margin-bottom:10px; display:block; }
-    .footer-logo span { color:var(--amber); }
-    .footer-bottom { border-top:1px solid rgba(255,255,255,0.08); padding:18px 20px; text-align:center; font-size:0.76rem; color:rgba(255,255,255,0.28); max-width:1200px; margin:0 auto; }
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
 
-    @media(max-width:1000px){
+    @media(max-width:1000px) {
       .hero-inner,.content-wrap{grid-template-columns:1fr;gap:24px;}
       .sidebar{position:static;}
       .unit-cards,.ex-grid,.comp-grid{grid-template-columns:1fr 1fr;}
-      .footer-grid{grid-template-columns:1fr 1fr;}
+      
     }
-    @media(max-width:640px){
+    @media(max-width:640px) {
       .unit-cards{grid-template-columns:1fr 1fr;}
       .ex-grid,.comp-grid{grid-template-columns:1fr;}
-      nav{display:none;flex-direction:column;position:absolute;top:62px;left:0;right:0;background:var(--primary);padding:12px 20px;gap:4px;}
-      nav.open{display:flex;}
-      .hamburger{display:flex;}
-      .footer-grid{grid-template-columns:1fr;}
+      
+      
+      
+      
     }
   </style>
+  <link rel="stylesheet" href="/site-chrome.css">
 </head>
 <body>
 
-<header>
+<header class="site-header">
   <div class="header-inner">
     <a href="/" class="logo">⚡ Energy<span>Converter</span></a>
-    <nav id="main-nav">
-      <a href="/">Home</a>
-      <a href="/gas-m3-to-kwh-calculator">M3 → kWh</a>
-      <a href="/therms-to-kwh">Therms → kWh</a>
-      <a href="/kwh-to-therms" class="active">kWh → Therms</a>
+    <nav id="site-nav" aria-label="Main">
+      <a href="/gas-m3-to-kwh-calculator">M3 to kWh</a>
       <a href="/gas-bill-calculator-uk">Bill Calc</a>
-      <a href="/#calculators" class="cta-nav">All Tools →</a>
+      <a href="/gas-usage-calculator">Usage Calc</a>
+      <a href="/how-to-convert-gas-units-to-kwh">How-To Guide</a>
+      <a href="/gas-m3-to-kwh-calculator" class="cta-nav">Use Calculator →</a>
     </nav>
-    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    <button type="button" class="hamburger" aria-label="Menu" aria-controls="site-nav" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </header>
 
@@ -398,7 +398,7 @@
           <div class="r-row"><span class="rl">Result in dekatherms (Dth)</span><span class="rv2"><span id="res-dth">—</span> Dth</span></div>
           <div class="r-row"><span class="rl">Equivalent BTU</span><span class="rv2"><span id="res-btu">—</span> BTU</span></div>
           <div class="r-row"><span class="rl">Equivalent MJ</span><span class="rv2"><span id="res-mj">—</span> MJ</span></div>
-          <div class="r-row"><span class="rl">vs UK annual avg (11,500 kWh)</span><span class="rv2"><span id="res-vs">—</span></span></div>
+          <div class="r-row"><span class="rl">vs UK annual avg (9,500 kWh)</span><span class="rv2"><span id="res-vs">—</span></span></div>
           <div class="r-formula" id="res-formula"></div>
         </div>
         <div style="padding:12px 18px 16px;background:var(--blue-bg);">
@@ -433,8 +433,8 @@
         <div class="uc-label">1,000 kWh in therms</div>
       </div>
       <div class="uc">
-        <div class="uc-val">392.5<br><small style="font-size:0.7rem">therms</small></div>
-        <div class="uc-label">UK avg/year (11,500 kWh)</div>
+        <div class="uc-val">324.2<br><small style="font-size:0.7rem">therms</small></div>
+        <div class="uc-label">UK avg/year (9,500 kWh)</div>
       </div>
       <div class="uc">
         <div class="uc-val">3,412<br><small style="font-size:0.7rem">BTU</small></div>
@@ -463,8 +463,8 @@
         <div class="sb">
           <h3 id="step1">Find Your kWh Value</h3>
           <p>Locate the kWh figure on your UK gas bill — it may be labelled "energy used", "consumption (kWh)" or "units". Smart meter apps and in-home displays also show kWh. For annual consumption, add up all monthly or quarterly bills, or use a 12-month meter reading.</p>
-          <div class="step-eg">UK bill example: "Gas consumption: 958 kWh"
-Annual total:    "Total this year: 11,500 kWh"</div>
+          <div class="step-eg">UK bill example: "Gas consumption: 792 kWh"
+Annual total:    "Total this year: 9,500 kWh"</div>
         </div>
       </div>
       <div class="step">
@@ -472,9 +472,9 @@ Annual total:    "Total this year: 11,500 kWh"</div>
         <div class="sb" id="step2">
           <h3>Divide by 29.3001</h3>
           <p>Divide the kWh value by 29.3001 to get therms. You can also multiply by 0.034121 — both give the same result. For dekatherms (Dth), divide by 293.001 instead.</p>
-          <div class="step-eg">11,500 kWh ÷ 29.3001 = 392.5 therms
-11,500 kWh ÷ 293.001 = 39.25 Dth
-958 kWh ÷ 29.3001  = 32.7 therms/month</div>
+          <div class="step-eg">9,500 kWh ÷ 29.3001 = 324.2 therms
+9,500 kWh ÷ 293.001 = 32.42 Dth
+792 kWh ÷ 29.3001  = 27 therms/month</div>
           <div class="step-tip">Quick check: 1,000 kWh ≈ 34.1 therms. Use this to sense-check large conversions.</div>
         </div>
       </div>
@@ -483,7 +483,7 @@ Annual total:    "Total this year: 11,500 kWh"</div>
         <div class="sb" id="step3">
           <h3>Interpret Your Result</h3>
           <p>Compare your therms result against relevant benchmarks. For US household comparison: a typical American home uses 500–700 therms/year. For commercial contracts: most UK Dth contracts specify daily quantities (Dth/day). For appliance ratings: US boiler output is often quoted in BTU/hour or therms/hour.</p>
-          <div class="step-eg">UK avg home:  392.5 therms/year (11,500 kWh)
+          <div class="step-eg">UK avg home:  324.2 therms/year (9,500 kWh)
 US avg home:  ~600 therms/year (~17,580 kWh)
 1 Dth/day:    ~10.2 kWh/hour continuous flow</div>
         </div>
@@ -495,39 +495,39 @@ US avg home:  ~600 therms/year (~17,580 kWh)
     <div class="ex-grid">
       <div class="ex-card">
         <div class="ex-label">Monthly Low</div>
-        <div class="ex-input">175 kWh (summer)</div>
+        <div class="ex-input">175 kWh</div>
         <div class="ex-result">5.97 therms</div>
         <div class="ex-calc">175 ÷ 29.3001 = 5.97 therms<br>≈ 0.597 Dth</div>
       </div>
       <div class="ex-card">
         <div class="ex-label">Monthly Average</div>
-        <div class="ex-input">958 kWh</div>
-        <div class="ex-result">32.70 therms</div>
-        <div class="ex-calc">958 ÷ 29.3001 = 32.70 therms<br>UK avg monthly</div>
+        <div class="ex-input">792 kWh</div>
+        <div class="ex-result">27.03 therms</div>
+        <div class="ex-calc">792 ÷ 29.3001 = 27.03 therms<br>Medium use, per month</div>
       </div>
       <div class="ex-card">
-        <div class="ex-label">Monthly Winter</div>
-        <div class="ex-input">1,800 kWh (Jan)</div>
+        <div class="ex-label">Larger Month</div>
+        <div class="ex-input">1,800 kWh</div>
         <div class="ex-result">61.43 therms</div>
         <div class="ex-calc">1800 ÷ 29.3001 = 61.43 therms<br>≈ 6.14 Dth</div>
       </div>
       <div class="ex-card">
         <div class="ex-label">Annual Low</div>
-        <div class="ex-input">8,000 kWh</div>
-        <div class="ex-result">272.9 therms</div>
-        <div class="ex-calc">8000 ÷ 29.3001 = 272.9 therms<br>Ofgem low benchmark</div>
+        <div class="ex-input">6,000 kWh</div>
+        <div class="ex-result">204.8 therms</div>
+        <div class="ex-calc">6000 ÷ 29.3001 = 204.8 therms<br>Ofgem low benchmark</div>
       </div>
       <div class="ex-card">
         <div class="ex-label">Annual UK Average</div>
-        <div class="ex-input">11,500 kWh</div>
-        <div class="ex-result">392.5 therms</div>
-        <div class="ex-calc">11500 ÷ 29.3001 = 392.5 therms<br>Ofgem medium 2026</div>
+        <div class="ex-input">9,500 kWh</div>
+        <div class="ex-result">324.2 therms</div>
+        <div class="ex-calc">9500 ÷ 29.3001 = 324.2 therms<br>Ofgem medium 2026</div>
       </div>
       <div class="ex-card">
         <div class="ex-label">Annual High</div>
-        <div class="ex-input">17,000 kWh</div>
-        <div class="ex-result">580.3 therms</div>
-        <div class="ex-calc">17000 ÷ 29.3001 = 580.3 therms<br>Ofgem high benchmark</div>
+        <div class="ex-input">14,000 kWh</div>
+        <div class="ex-result">477.8 therms</div>
+        <div class="ex-calc">14000 ÷ 29.3001 = 477.8 therms<br>Ofgem high benchmark</div>
       </div>
     </div>
 
@@ -552,16 +552,16 @@ US avg home:  ~600 therms/year (~17,580 kWh)
           <tr><td>100</td><td>3.412</td><td>0.3412</td><td>341,200</td><td>360.0</td><td>8.94 m³</td></tr>
           <tr><td>250</td><td>8.531</td><td>0.8531</td><td>853,100</td><td>900.0</td><td>22.4 m³</td></tr>
           <tr><td>500</td><td>17.06</td><td>1.706</td><td>1,706,000</td><td>1,800</td><td>44.7 m³</td></tr>
-          <tr class="hl"><td>958 (UK avg/month)</td><td>32.70</td><td>3.270</td><td>3,269,000</td><td>3,449</td><td>85.7 m³</td></tr>
+          <tr class="hl"><td>792 (medium, per month)</td><td>27.03</td><td>2.703</td><td>2,702,000</td><td>2,851</td><td>70.6 m³</td></tr>
           <tr><td>1,000</td><td>34.12</td><td>3.412</td><td>3,412,000</td><td>3,600</td><td>89.4 m³</td></tr>
           <tr><td>2,000</td><td>68.24</td><td>6.824</td><td>6,824,000</td><td>7,200</td><td>178.9 m³</td></tr>
           <tr><td>5,000</td><td>170.6</td><td>17.06</td><td>17,060,000</td><td>18,000</td><td>447.3 m³</td></tr>
-          <tr class="hl"><td>8,000 (Ofgem low)</td><td>272.9</td><td>27.29</td><td>27,290,000</td><td>28,800</td><td>715.7 m³</td></tr>
-          <tr class="hl"><td>11,500 (Ofgem medium)</td><td>392.5</td><td>39.25</td><td>392,500,000</td><td>41,400</td><td>1,025 m³</td></tr>
-          <tr><td>15,000</td><td>511.8</td><td>51.18</td><td>511,800,000</td><td>54,000</td><td>1,342 m³</td></tr>
-          <tr class="hl"><td>17,000 (Ofgem high)</td><td>580.3</td><td>58.03</td><td>580,300,000</td><td>61,200</td><td>1,521 m³</td></tr>
-          <tr><td>20,000</td><td>682.5</td><td>68.25</td><td>682,500,000</td><td>72,000</td><td>1,789 m³</td></tr>
-          <tr><td>50,000</td><td>1,706</td><td>170.6</td><td>1,706,000,000</td><td>180,000</td><td>4,473 m³</td></tr>
+          <tr class="hl"><td>6,000 (Ofgem low)</td><td>204.8</td><td>20.48</td><td>20,480,000</td><td>21,600</td><td>534.7 m³</td></tr>
+          <tr class="hl"><td>9,500 (Ofgem medium)</td><td>324.2</td><td>32.42</td><td>32,420,000</td><td>34,200</td><td>847 m³</td></tr>
+          <tr><td>15,000</td><td>511.8</td><td>51.18</td><td>51,180,000</td><td>54,000</td><td>1,342 m³</td></tr>
+          <tr class="hl"><td>14,000 (Ofgem high)</td><td>477.8</td><td>47.78</td><td>47,780,000</td><td>50,400</td><td>1,248 m³</td></tr>
+          <tr><td>20,000</td><td>682.5</td><td>68.25</td><td>68,250,000</td><td>72,000</td><td>1,789 m³</td></tr>
+          <tr><td>50,000</td><td>1,706</td><td>170.6</td><td>170,600,000</td><td>180,000</td><td>4,473 m³</td></tr>
         </tbody>
       </table>
     </div>
@@ -574,11 +574,11 @@ US avg home:  ~600 therms/year (~17,580 kWh)
     <div class="comp-grid">
       <div class="comp-card">
         <h4>🇬🇧 UK Benchmarks (Ofgem 2026)</h4>
-        <div class="comp-row"><span>Low household</span><span class="comp-val">273 therms/yr</span></div>
-        <div class="comp-row"><span>Medium (average)</span><span class="comp-val">392 therms/yr</span></div>
-        <div class="comp-row"><span>High household</span><span class="comp-val">580 therms/yr</span></div>
-        <div class="comp-row"><span>Monthly average</span><span class="comp-val">32.7 therms/mo</span></div>
-        <div class="comp-row"><span>Daily average</span><span class="comp-val">1.07 therms/day</span></div>
+        <div class="comp-row"><span>Low household</span><span class="comp-val">205 therms/yr</span></div>
+        <div class="comp-row"><span>Medium (average)</span><span class="comp-val">324 therms/yr</span></div>
+        <div class="comp-row"><span>High household</span><span class="comp-val">478 therms/yr</span></div>
+        <div class="comp-row"><span>Monthly average</span><span class="comp-val">27 therms/mo</span></div>
+        <div class="comp-row"><span>Daily average</span><span class="comp-val">0.89 therms/day</span></div>
       </div>
       <div class="comp-card">
         <h4>🇺🇸 US Benchmarks (EIA 2026)</h4>
@@ -606,30 +606,28 @@ US avg home:  ~600 therms/year (~17,580 kWh)
       <ins class="adsbygoogle" style="display:block;text-align:center;" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX"></ins>
     </div>
 
-    <!-- REGIONAL CV TABLE -->
-    <h2>UK Regional Calorific Values 2026</h2>
-    <p>If you also need to convert your therms result into approximate gas volume (m³), the table below shows regional UK calorific values for 2026. Use the mid-range CV for your region to estimate how many cubic metres correspond to your kWh or therms figure.</p>
+    <!-- CV TABLE -->
+    <h2>Calorific Value: Therms per M3</h2>
+    <p>You only need a calorific value if you are also working with m³ meter readings. Use the figure on your bill; the examples below show its effect.</p>
 
     <div class="table-wrap">
       <table>
         <thead>
-          <tr><th>UK Region</th><th>CV Range (MJ/m³)</th><th>Band</th><th>kWh per m³</th><th>Therms per m³</th></tr>
+          <tr><th>CV (MJ/m³)</th><th>kWh per m³</th><th>Therms per m³</th><th>m³ per therm</th></tr>
         </thead>
         <tbody>
-          <tr class="hl"><td>🇬🇧 UK National Average</td><td>38.5 – 40.5</td><td><span class="cv-tag cv-avg">Average</span></td><td>≈ 11.22 kWh</td><td>≈ 0.381 therms</td></tr>
-          <tr><td>London & South East</td><td>39.0 – 41.5</td><td><span class="cv-tag cv-hi">Above Avg</span></td><td>≈ 11.44 kWh</td><td>≈ 0.390 therms</td></tr>
-          <tr><td>South West England</td><td>38.8 – 41.0</td><td><span class="cv-tag cv-avg">Average</span></td><td>≈ 11.34 kWh</td><td>≈ 0.387 therms</td></tr>
-          <tr><td>East Midlands</td><td>39.0 – 40.8</td><td><span class="cv-tag cv-avg">Average</span></td><td>≈ 11.34 kWh</td><td>≈ 0.387 therms</td></tr>
-          <tr><td>West Midlands</td><td>38.5 – 40.5</td><td><span class="cv-tag cv-avg">Average</span></td><td>≈ 11.22 kWh</td><td>≈ 0.381 therms</td></tr>
-          <tr><td>Yorkshire & Humber</td><td>38.0 – 40.2</td><td><span class="cv-tag cv-avg">Average</span></td><td>≈ 11.11 kWh</td><td>≈ 0.379 therms</td></tr>
-          <tr><td>North West England</td><td>37.8 – 40.0</td><td><span class="cv-tag cv-low">Below Avg</span></td><td>≈ 11.06 kWh</td><td>≈ 0.377 therms</td></tr>
-          <tr><td>North East England</td><td>37.5 – 39.8</td><td><span class="cv-tag cv-low">Below Avg</span></td><td>≈ 10.98 kWh</td><td>≈ 0.374 therms</td></tr>
-          <tr><td>Scotland</td><td>37.2 – 40.0</td><td><span class="cv-tag cv-low">Below Avg</span></td><td>≈ 11.01 kWh</td><td>≈ 0.376 therms</td></tr>
-          <tr><td>Wales</td><td>38.0 – 40.2</td><td><span class="cv-tag cv-avg">Average</span></td><td>≈ 11.11 kWh</td><td>≈ 0.379 therms</td></tr>
+          <tr><td>37.5</td><td>10.65</td><td>0.364</td><td>2.75 m³</td></tr>
+          <tr><td>38.5</td><td>10.94</td><td>0.373</td><td>2.68 m³</td></tr>
+          <tr><td>39.0</td><td>11.08</td><td>0.378</td><td>2.64 m³</td></tr>
+          <tr class="hl"><td>39.5 (common default)</td><td>11.22</td><td>0.383</td><td>2.61 m³</td></tr>
+          <tr><td>40.0</td><td>11.36</td><td>0.388</td><td>2.58 m³</td></tr>
+          <tr><td>40.5</td><td>11.50</td><td>0.393</td><td>2.55 m³</td></tr>
+          <tr><td>41.0</td><td>11.65</td><td>0.397</td><td>2.52 m³</td></tr>
+          <tr><td>43.0</td><td>12.21</td><td>0.417</td><td>2.40 m³</td></tr>
         </tbody>
       </table>
     </div>
-    <p style="font-size:0.78rem;color:var(--muted)">Therms/m³ = (CV × 1.02264 ÷ 3.6) ÷ 29.3001. Mid-range regional CV used. Source: National Grid / Xoserve 2026.</p>
+    <p style="font-size:0.78rem;color:var(--muted)">These are example calorific values, not regional averages. The figure applied to your bill depends on your gas distribution zone and changes over time, so use the one printed on your bill.</p>
 
     <!-- FAQ -->
     <h2>Frequently Asked Questions</h2>
@@ -640,11 +638,11 @@ US avg home:  ~600 therms/year (~17,580 kWh)
       </details>
       <details>
         <summary>How do I convert kWh to therms?</summary>
-        <div class="faq-ans">Divide your kWh value by <strong>29.3001</strong>. Equivalently, multiply by 0.034121. Formula: therms = kWh ÷ 29.3001. Key examples: 1,000 kWh = 34.12 therms; 11,500 kWh = 392.5 therms; 17,000 kWh = 580.3 therms. For dekatherms, divide by 293.001 instead.</div>
+        <div class="faq-ans">Divide your kWh value by <strong>29.3001</strong>. Equivalently, multiply by 0.034121. Formula: therms = kWh ÷ 29.3001. Key examples: 1,000 kWh = 34.12 therms; 9,500 kWh = 324.2 therms; 14,000 kWh = 477.8 therms. For dekatherms, divide by 293.001 instead.</div>
       </details>
       <details>
         <summary>How many therms does a UK home use per year?</summary>
-        <div class="faq-ans">Converting Ofgem's 2026 benchmarks: <strong>Low = 273 therms/year</strong> (8,000 kWh); <strong>Medium/average = 392.5 therms/year</strong> (11,500 kWh); <strong>High = 580 therms/year</strong> (17,000 kWh). For a monthly average, divide by 12: the UK average works out to ~32.7 therms/month.</div>
+        <div class="faq-ans">Converting Ofgem's 2026 benchmarks: <strong>Low = 205 therms/year</strong> (6,000 kWh); <strong>Medium/average = 324.2 therms/year</strong> (9,500 kWh); <strong>High = 580 therms/year</strong> (14,000 kWh). For a monthly average, divide by 12: the UK average works out to ~27 therms/month.</div>
       </details>
       <details>
         <summary>Why would I convert kWh to therms?</summary>
@@ -652,11 +650,11 @@ US avg home:  ~600 therms/year (~17,580 kWh)
       </details>
       <details>
         <summary>How many therms is 1,000 kWh?</summary>
-        <div class="faq-ans"><strong>1,000 kWh = 34.12 therms</strong> (1,000 ÷ 29.3001 = 34.121). Other key conversions: 500 kWh = 17.06 therms; 2,000 kWh = 68.24 therms; 5,000 kWh = 170.6 therms; 10,000 kWh = 341.2 therms; 11,500 kWh (UK avg) = 392.5 therms. Full table is <a href="#calculator">above</a>.</div>
+        <div class="faq-ans"><strong>1,000 kWh = 34.12 therms</strong> (1,000 ÷ 29.3001 = 34.121). Other key conversions: 500 kWh = 17.06 therms; 2,000 kWh = 68.24 therms; 5,000 kWh = 170.6 therms; 10,000 kWh = 341.2 therms; 9,500 kWh (UK avg) = 324.2 therms. Full table is <a href="#calculator">above</a>.</div>
       </details>
       <details>
         <summary>What is a dekatherm (Dth) and how do I convert kWh to Dth?</summary>
-        <div class="faq-ans">A <strong>dekatherm (Dth)</strong> = 10 therms = 293.001 kWh. To convert kWh to dekatherms, divide by 293.001. The UK annual average of 11,500 kWh = 39.25 Dth. Dekatherms are used in commercial and wholesale gas contracts — most UK Dth pricing is for daily flow rates (Dth/day).</div>
+        <div class="faq-ans">A <strong>dekatherm (Dth)</strong> = 10 therms = 293.001 kWh. To convert kWh to dekatherms, divide by 293.001. The UK annual average of 9,500 kWh = 32.42 Dth. Dekatherms are used in commercial and wholesale gas contracts — most UK Dth pricing is for daily flow rates (Dth/day).</div>
       </details>
       <details>
         <summary>Does the kWh to therms conversion depend on calorific value?</summary>
@@ -690,9 +688,9 @@ US avg home:  ~600 therms/year (~17,580 kWh)
       <div class="s-row"><span>1 kWh</span><span class="s-val">0.03412 therms</span></div>
       <div class="s-row"><span>100 kWh</span><span class="s-val">3.412 therms</span></div>
       <div class="s-row"><span>1,000 kWh</span><span class="s-val">34.12 therms</span></div>
-      <div class="s-row"><span>8,000 kWh</span><span class="s-val">273 therms</span></div>
-      <div class="s-row"><span>11,500 kWh</span><span class="s-val">392.5 therms</span></div>
-      <div class="s-row"><span>17,000 kWh</span><span class="s-val">580.3 therms</span></div>
+      <div class="s-row"><span>6,000 kWh</span><span class="s-val">205 therms</span></div>
+      <div class="s-row"><span>9,500 kWh</span><span class="s-val">324.2 therms</span></div>
+      <div class="s-row"><span>14,000 kWh</span><span class="s-val">477.8 therms</span></div>
       <div class="s-row"><span>1 kW (power)</span><span class="s-val">0.03412 th/hr</span></div>
       <div class="s-row"><span>1,000 kWh</span><span class="s-val">3.412 Dth</span></div>
     </div>
@@ -720,63 +718,65 @@ US avg home:  ~600 therms/year (~17,580 kWh)
   </aside>
 </div>
 
-<div class="auth-strip">
-  <div class="auth-inner">
-    <span class="auth-lbl">References:</span>
-    <a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem TDCVs</a>
-    <a href="https://www.eia.gov" target="_blank" rel="noopener">US EIA</a>
-    <a href="https://www.bipm.org" target="_blank" rel="noopener">BIPM (SI Units)</a>
-    <a href="https://www.nationalgrid.com" target="_blank" rel="noopener">National Grid</a>
-    <a href="https://www.nist.gov" target="_blank" rel="noopener">NIST</a>
+
+<div class="authority-strip">
+  <div class="authority-inner">
+    <span class="authority-label">Trusted References:</span>
+    <a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem.gov.uk</a>
+    <a href="https://www.gov.uk/guidance/gas-and-electricity-meters" target="_blank" rel="noopener">GOV.UK Gas Meters</a>
+    <a href="https://www.britishgas.co.uk/energy/guides/gas-meter-reading.html" target="_blank" rel="noopener">British Gas Guide</a>
+    <a href="https://octopus.energy/help-and-faqs/categories/bills-and-statements/understanding-your-bill/" target="_blank" rel="noopener">Octopus Energy Help</a>
+    <a href="https://www.nationalgrid.com/gas-transmission" target="_blank" rel="noopener">National Grid Gas</a>
   </div>
 </div>
 
-<footer>
+<!-- FOOTER -->
+<footer class="site-footer">
   <div class="footer-grid">
-    <div class="fc">
+    <div class="footer-col">
       <span class="footer-logo">⚡ Energy<span>Converter</span></span>
-      <p>Free UK gas unit conversion calculators. kWh to therms conversion uses the fixed factor of 0.034121 therms/kWh. No signup, no data stored. Updated 2026.</p>
-      <p style="margin-top:12px;font-size:0.76rem;color:rgba(255,255,255,0.25)">⚠️ For informational purposes only. Not affiliated with Ofgem or any energy supplier.</p>
+      <p>Free UK gas unit conversion calculators. All tools use the Ofgem-mandated formula used by every UK energy supplier. No signup required.</p>
+      <p style="margin-top:10px;font-size:0.78rem">⚠️ For estimation purposes only. Always verify against your energy bill.</p>
     </div>
-    <div class="fc">
+    <div class="footer-col">
       <h5>Gas Calculators</h5>
       <ul>
-        <li><a href="/gas-m3-to-kwh-calculator">M3 to kWh</a></li>
-        <li><a href="/gas-kwh-to-m3-calculator">kWh to M3</a></li>
-        <li><a href="/gas-units-to-kwh-calculator">Units to kWh</a></li>
-        <li><a href="/gas-bill-calculator-uk">Gas Bill Calc</a></li>
-        <li><a href="/gas-usage-calculator">Usage Calc</a></li>
-        <li><a href="/cubic-feet-to-kwh-gas">ft³ to kWh</a></li>
+        <li><a href="/gas-m3-to-kwh-calculator">M3 to kWh Calculator</a></li>
+        <li><a href="/gas-kwh-to-m3-calculator">kWh to M3 Calculator</a></li>
+        <li><a href="/gas-units-to-kwh-calculator">Gas Units to kWh</a></li>
+        <li><a href="/gas-bill-calculator-uk">Gas Bill Calculator</a></li>
+        <li><a href="/gas-usage-calculator">Gas Usage Calculator</a></li>
+        <li><a href="/gas-price-per-m3-uk">Gas Price Per M3</a></li>
       </ul>
     </div>
-    <div class="fc">
+    <div class="footer-col">
       <h5>Energy Converters</h5>
       <ul>
         <li><a href="/therms-to-kwh">Therms to kWh</a></li>
         <li><a href="/kwh-to-therms">kWh to Therms</a></li>
         <li><a href="/mmbtu-to-m3-calculator">MMBTU to M3</a></li>
         <li><a href="/btu-to-m3-converter">BTU to M3</a></li>
-        <li><a href="/gas-price-per-m3-uk">Gas Price Per M3</a></li>
+        <li><a href="/cubic-feet-to-kwh-gas">Cubic Feet to kWh</a></li>
         <li><a href="/kw-to-m3-hr-gas">kW to M3/hr</a></li>
       </ul>
     </div>
-    <div class="fc">
+    <div class="footer-col">
       <h5>Guides</h5>
       <ul>
-        <li><a href="/how-to-convert-gas-units-to-kwh">How to Convert Guide</a></li>
-        <li><a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem ↗</a></li>
-        <li><a href="https://www.eia.gov" target="_blank" rel="noopener">US EIA ↗</a></li>
-        <li><a href="/">← Homepage</a></li>
+        <li><a href="/how-to-convert-gas-units-to-kwh">How to Convert Gas Units</a></li>
+        <li><a href="/cookie-policy">Cookie Policy</a></li>
+        <li><button type="button" class="footer-link-btn" data-cookie-settings>Cookie settings</button></li>
+        <li><a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem Official ↗</a></li>
+        <li><a href="https://www.gov.uk/guidance/gas-and-electricity-meters" target="_blank" rel="noopener">GOV.UK Meters ↗</a></li>
       </ul>
     </div>
   </div>
-  <div class="footer-bottom">© 2026 EnergyConverter.netlify.app &nbsp;·&nbsp; kWh to Therms Converter &nbsp;·&nbsp; 1 kWh = 0.034121 Therms &nbsp;·&nbsp; 2026</div>
+  <div class="footer-bottom">
+    © 2026 EnergyConverter.netlify.app — Free UK Gas Unit Conversion Tools. For estimation purposes only. Not affiliated with Ofgem, British Gas, or any energy supplier.
+  </div>
 </footer>
 
 <script>
-  document.getElementById('hamburger').addEventListener('click',()=>{
-    document.getElementById('main-nav').classList.toggle('open');
-  });
 
   function calcKwhToTherms(){
     const kwh = parseFloat(document.getElementById('kwh-in').value);
@@ -786,7 +786,7 @@ US avg home:  ~600 therms/year (~17,580 kWh)
     const dth    = therms / 10;
     const btu    = kwh * 3412.14;
     const mj     = kwh * 3.6;
-    const vsUkAvg= ((kwh/11500)*100).toFixed(1);
+    const vsUkAvg= ((kwh/9500)*100).toFixed(1);
 
     document.getElementById('res-therms').textContent  = therms.toFixed(4);
     document.getElementById('res-therms2').textContent = therms.toFixed(4);
@@ -799,7 +799,7 @@ US avg home:  ~600 therms/year (~17,580 kWh)
       `${kwh} kWh ÷ 29.3001 = ${therms.toFixed(4)} therms\n`+
       `${kwh} kWh ÷ 293.001 = ${dth.toFixed(5)} Dth\n`+
       `${kwh} kWh × 3,412.14 = ${btu.toLocaleString('en-GB',{maximumFractionDigits:0})} BTU\n`+
-      `vs UK annual avg: ${vsUkAvg}% of 11,500 kWh`;
+      `vs UK annual avg: ${vsUkAvg}% of 9,500 kWh`;
 
     const box = document.getElementById('result-box');
     box.classList.add('show');
@@ -822,6 +822,6 @@ US avg home:  ~600 therms/year (~17,580 kWh)
 
   (adsbygoogle=window.adsbygoogle||[]).push({});
 </script>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+<script src="/site-chrome.js" defer></script>
 </body>
 </html>

@@ -106,53 +106,16 @@
       font-size: 16px;
     }
 
-    /* HEADER */
-    header {
-      background: var(--primary);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
-    }
-    .header-inner {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 62px;
-    }
-    .logo {
-      font-family: 'Poppins', sans-serif;
-      font-weight: 800;
-      font-size: 1.25rem;
-      color: #fff;
-      text-decoration: none;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .logo span { color: var(--amber); }
-    nav { display: flex; gap: 6px; align-items: center; }
-    nav a {
-      color: rgba(255,255,255,0.85);
-      text-decoration: none;
-      font-size: 0.88rem;
-      font-weight: 500;
-      padding: 6px 12px;
-      border-radius: 6px;
-      transition: background 0.2s;
-    }
-    nav a:hover { background: rgba(255,255,255,0.12); color: #fff; }
-    nav a.cta-nav {
-      background: var(--accent);
-      color: #fff;
-      font-weight: 600;
-    }
-    nav a.cta-nav:hover { background: #c73333; }
-    .hamburger { display: none; cursor: pointer; flex-direction: column; gap: 5px; }
-    .hamburger span { width: 24px; height: 2px; background: #fff; border-radius: 2px; transition: 0.3s; }
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
 
     /* HERO */
     .hero {
@@ -468,32 +431,20 @@
     tbody td { padding: 10px 16px; border-bottom: 1px solid var(--border); color: var(--text); }
     tbody tr:hover { background: #eeede8; }
 
-    /* OUTBOUND LINKS STRIP */
-    .authority-strip { background: var(--primary); padding: 24px 20px; }
-    .authority-inner { max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
-    .authority-label { color: rgba(255,255,255,0.5); font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; margin-right: 8px; }
-    .authority-inner a {
-      color: rgba(255,255,255,0.75);
-      font-size: 0.82rem;
-      text-decoration: none;
-      border: 1px solid rgba(255,255,255,0.2);
-      padding: 5px 12px;
-      border-radius: 20px;
-      transition: 0.2s;
-    }
-    .authority-inner a:hover { background: rgba(255,255,255,0.1); color: #fff; }
+    
+    
+    
+    
 
-    /* FOOTER */
-    footer { background: #111120; color: rgba(255,255,255,0.6); font-size: 0.85rem; }
-    .footer-grid { max-width: 1200px; margin: 0 auto; padding: 48px 20px 32px; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 36px; }
-    .footer-col h5 { font-family: 'Poppins', sans-serif; color: rgba(255,255,255,0.85); font-size: 0.85rem; font-weight: 700; margin-bottom: 14px; text-transform: uppercase; letter-spacing: 0.06em; }
-    .footer-col p { font-size: 0.82rem; line-height: 1.65; color: rgba(255,255,255,0.45); }
-    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
-    .footer-col ul a { color: rgba(255,255,255,0.55); text-decoration: none; font-size: 0.83rem; transition: color 0.2s; }
-    .footer-col ul a:hover { color: var(--amber); }
-    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.08); padding: 18px 20px; text-align: center; font-size: 0.78rem; color: rgba(255,255,255,0.3); max-width: 1200px; margin: 0 auto; }
-    .footer-logo { font-family: 'Poppins', sans-serif; font-size: 1.2rem; font-weight: 800; color: #fff; margin-bottom: 10px; display: block; }
-    .footer-logo span { color: var(--amber); }
+    
+    
+    
+    
+    
+    
+    
+    
+    
 
     /* ADSENSE SLOTS */
     .ad-slot {
@@ -516,38 +467,39 @@
       .calc-grid { grid-template-columns: repeat(2, 1fr); }
       .steps-grid { grid-template-columns: 1fr 1fr; }
       .seo-inner { grid-template-columns: 1fr; }
-      .footer-grid { grid-template-columns: 1fr 1fr; }
+      
     }
     @media (max-width: 600px) {
       .calc-grid { grid-template-columns: 1fr; }
       .steps-grid { grid-template-columns: 1fr; }
       .calc-row { grid-template-columns: 1fr; }
-      .footer-grid { grid-template-columns: 1fr; }
-      nav { display: none; flex-direction: column; position: absolute; top: 62px; left: 0; right: 0; background: var(--primary); padding: 12px 20px; }
-      nav.open { display: flex; }
-      .hamburger { display: flex; }
+      
+      
+      
+      
       .hero { padding: 40px 20px 44px; }
       .hero-btns { flex-direction: column; align-items: center; }
       .quick-calc-card { padding: 22px 16px; }
     }
   </style>
+  <link rel="stylesheet" href="/site-chrome.css">
 </head>
 <body>
 
 <!-- HEADER -->
-<header>
+<header class="site-header">
   <div class="header-inner">
     <a href="/" class="logo">⚡ Energy<span>Converter</span></a>
-    <nav id="main-nav">
+    <nav id="site-nav" aria-label="Main">
       <a href="/gas-m3-to-kwh-calculator">M3 to kWh</a>
       <a href="/gas-bill-calculator-uk">Bill Calc</a>
       <a href="/gas-usage-calculator">Usage Calc</a>
       <a href="/how-to-convert-gas-units-to-kwh">How-To Guide</a>
       <a href="/gas-m3-to-kwh-calculator" class="cta-nav">Use Calculator →</a>
     </nav>
-    <div class="hamburger" id="hamburger" onclick="document.getElementById('main-nav').classList.toggle('open')">
+    <button type="button" class="hamburger" aria-label="Menu" aria-controls="site-nav" aria-expanded="false">
       <span></span><span></span><span></span>
-    </div>
+    </button>
   </div>
 </header>
 
@@ -753,10 +705,10 @@
       <p>The full conversion formula is: <strong>kWh = m³ × Calorific Value × 1.02264 ÷ 3.6</strong>. Use our <a href="/gas-m3-to-kwh-calculator">gas m3 to kWh calculator</a> to apply this instantly, or our <a href="/gas-m3-to-kwh-calculator">conversion guide</a> for a detailed step-by-step walkthrough.</p>
 
       <h3>What Is the Calorific Value and Why Does It Change?</h3>
-      <p>The calorific value (CV) measures how much energy is contained in one cubic metre of gas. In the UK, this typically ranges from 37.5 to 43.0 MJ/m³ and varies by region, season, and gas source. The UK average is approximately <strong>39.5 MJ/m³</strong>. Your supplier is required to print your actual CV on your gas bill — look for it in the usage breakdown section. For the most accurate calculation, always use your bill's specific CV in our <a href="/gas-m3-to-kwh-calculator">calculator</a>.</p>
+      <p>The calorific value (CV) measures how much energy is contained in one cubic metre of gas. In the UK, this typically ranges from 37.5 to 43.0 MJ/m³ and varies by area, over time and with the gas source. The UK average is approximately <strong>39.5 MJ/m³</strong>. Your supplier is required to print your actual CV on your gas bill — look for it in the usage breakdown section. For the most accurate calculation, always use your bill's specific CV in our <a href="/gas-m3-to-kwh-calculator">calculator</a>.</p>
 
       <h3>How Much Gas Does a Typical UK Home Use?</h3>
-      <p>According to <a href="https://www.ofgem.gov.uk/check-if-energy-price-cap-affects-you" target="_blank" rel="noopener">Ofgem's consumption figures</a>, a typical UK household uses around <strong>11,500 kWh of gas per year</strong> (medium consumption). This is roughly 1,030 m³ annually, or about 86 m³ per month. Compare your usage with our <a href="/gas-usage-calculator">gas usage calculator</a> to see whether you're above or below the national average.</p>
+      <p>Ofgem’s <a href="https://www.ofgem.gov.uk/information-consumers/energy-advice-households/average-gas-and-electricity-use-explained" target="_blank" rel="noopener">typical consumption value</a> for a medium gas user is <strong>9,500 kWh a year</strong> from 1 July 2026. That is roughly 847 m³ a year, or about 71 m³ a month on average. Compare your usage with our <a href="/gas-usage-calculator">gas usage calculator</a> to see whether you're above or below the national average.</p>
 
       <h3>Imperial vs Metric Gas Meters: Does It Matter?</h3>
       <p>If your meter display shows <strong>ft³</strong> or <strong>CF</strong>, you have an imperial meter — common in pre-1990s UK properties. The conversion is slightly different because cubic feet must first be converted to cubic metres (1 ft³ = 0.0283168 m³) before applying the standard formula. Our <a href="/gas-units-to-kwh-calculator">gas units to kWh calculator</a> handles both types automatically — just select your meter type from the dropdown.</p>
@@ -807,7 +759,7 @@
 
       <div class="sidebar-box">
         <h4>📊 UK Gas Stats</h4>
-        <div class="stat-row"><span>Avg household usage</span><span class="stat-val">11,500 kWh/yr</span></div>
+        <div class="stat-row"><span>Ofgem medium usage</span><span class="stat-val">9,500 kWh/yr</span></div>
         <div class="stat-row"><span>Ofgem unit rate (Oct–Dec 2026)</span><span class="stat-val">7.97p/kWh</span></div>
         <div class="stat-row"><span>Standing charge/day</span><span class="stat-val">~29.68p/day</span></div>
         <div class="stat-row"><span>UK avg calorific value</span><span class="stat-val">39.5 MJ/m³</span></div>
@@ -861,7 +813,8 @@
   </div>
 </section>
 
-<!-- AUTHORITY LINKS STRIP -->
+
+<!-- FOOTER -->
 <div class="authority-strip">
   <div class="authority-inner">
     <span class="authority-label">Trusted References:</span>
@@ -874,11 +827,11 @@
 </div>
 
 <!-- FOOTER -->
-<footer>
+<footer class="site-footer">
   <div class="footer-grid">
     <div class="footer-col">
       <span class="footer-logo">⚡ Energy<span>Converter</span></span>
-      <p>Free UK gas unit conversion calculators. All tools use the Ofgem-mandated formula used by every UK energy supplier. No signup. No data collection.</p>
+      <p>Free UK gas unit conversion calculators. All tools use the Ofgem-mandated formula used by every UK energy supplier. No signup required.</p>
       <p style="margin-top:10px;font-size:0.78rem">⚠️ For estimation purposes only. Always verify against your energy bill.</p>
     </div>
     <div class="footer-col">
@@ -907,6 +860,8 @@
       <h5>Guides</h5>
       <ul>
         <li><a href="/how-to-convert-gas-units-to-kwh">How to Convert Gas Units</a></li>
+        <li><a href="/cookie-policy">Cookie Policy</a></li>
+        <li><button type="button" class="footer-link-btn" data-cookie-settings>Cookie settings</button></li>
         <li><a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem Official ↗</a></li>
         <li><a href="https://www.gov.uk/guidance/gas-and-electricity-meters" target="_blank" rel="noopener">GOV.UK Meters ↗</a></li>
       </ul>
@@ -953,5 +908,6 @@
     }
   });
 </script>
+<script src="/site-chrome.js" defer></script>
 </body>
 </html>

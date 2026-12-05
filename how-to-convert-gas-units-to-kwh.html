@@ -10,7 +10,7 @@
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Energy Converter UK">
   <meta property="og:title" content="How to Convert Gas Units to kWh — Complete UK Guide 2026">
-  <meta property="og:description" content="Step-by-step guide to converting gas units to kWh for metric and imperial UK gas meters. Official Ofgem formula, worked examples and regional calorific values.">
+  <meta property="og:description" content="Step-by-step guide to converting gas units to kWh for metric and imperial UK gas meters. Official Ofgem formula, worked examples and a calorific value table.">
   <meta property="og:url" content="https://energyconverter.netlify.app/how-to-convert-gas-units-to-kwh">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="How to Convert Gas Units to kWh UK 2026">
@@ -145,18 +145,16 @@
     }
     body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; font-size: 16px; }
 
-    /* HEADER */
-    header { background: var(--primary); position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
-    .header-inner { max-width: 1200px; margin: 0 auto; padding: 0 20px; display: flex; align-items: center; justify-content: space-between; height: 62px; }
-    .logo { font-family: 'Poppins', sans-serif; font-weight: 800; font-size: 1.25rem; color: #fff; text-decoration: none; }
-    .logo span { color: var(--amber); }
-    nav { display: flex; gap: 6px; align-items: center; }
-    nav a { color: rgba(255,255,255,0.85); text-decoration: none; font-size: 0.88rem; font-weight: 500; padding: 6px 12px; border-radius: 6px; transition: background 0.2s; }
-    nav a:hover, nav a.active { background: rgba(255,255,255,0.12); color: #fff; }
-    nav a.cta-nav { background: var(--accent); color: #fff; font-weight: 600; }
-    nav a.cta-nav:hover { background: #c73333; }
-    .hamburger { display: none; cursor: pointer; flex-direction: column; gap: 5px; }
-    .hamburger span { width: 24px; height: 2px; background: #fff; border-radius: 2px; }
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
 
     /* BREADCRUMB */
     .breadcrumb { background: #f0efea; border-bottom: 1px solid var(--border); padding: 10px 20px; }
@@ -350,22 +348,20 @@
     .sb-cta a.s-ghost { background: rgba(255,255,255,0.1); }
     .sb-cta a.s-ghost:hover { background: rgba(255,255,255,0.18); }
 
-    /* AUTHORITY + FOOTER */
-    .auth-strip { background: var(--primary); padding: 18px 20px; }
-    .auth-inner { max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
-    .auth-lbl { color: rgba(255,255,255,0.4); font-size: 0.74rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
-    .auth-inner a { color: rgba(255,255,255,0.65); font-size: 0.8rem; text-decoration: none; border: 1px solid rgba(255,255,255,0.18); padding: 4px 12px; border-radius: 20px; transition: 0.2s; }
-    .auth-inner a:hover { background: rgba(255,255,255,0.1); color: #fff; }
-    footer { background: #111120; color: rgba(255,255,255,0.6); }
-    .footer-grid { max-width: 1200px; margin: 0 auto; padding: 48px 20px 32px; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 36px; }
-    .fc h5 { font-family: 'Poppins', sans-serif; color: rgba(255,255,255,0.85); font-size: 0.82rem; font-weight: 700; margin-bottom: 14px; text-transform: uppercase; letter-spacing: 0.06em; }
-    .fc p { font-size: 0.8rem; line-height: 1.65; color: rgba(255,255,255,0.4); }
-    .fc ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
-    .fc ul a { color: rgba(255,255,255,0.55); text-decoration: none; font-size: 0.82rem; transition: color 0.2s; }
-    .fc ul a:hover { color: var(--amber); }
-    .footer-logo { font-family: 'Poppins', sans-serif; font-size: 1.15rem; font-weight: 800; color: #fff; margin-bottom: 10px; display: block; }
-    .footer-logo span { color: var(--amber); }
-    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.08); padding: 18px 20px; text-align: center; font-size: 0.76rem; color: rgba(255,255,255,0.28); max-width: 1200px; margin: 0 auto; }
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
 
     /* RESPONSIVE */
     @media (max-width: 1000px) {
@@ -373,32 +369,34 @@
       .sidebar { position: static; }
       .meter-grid { grid-template-columns: 1fr; }
       .qe-grid { grid-template-columns: 1fr; }
-      .footer-grid { grid-template-columns: 1fr 1fr; }
+      
     }
     @media (max-width: 640px) {
-      nav { display: none; flex-direction: column; position: absolute; top: 62px; left: 0; right: 0; background: var(--primary); padding: 12px 20px; gap: 4px; }
-      nav.open { display: flex; }
-      .hamburger { display: flex; }
-      .footer-grid { grid-template-columns: 1fr; }
+      
+      
+      
+      
       .hero-ctas { flex-direction: column; align-items: center; }
     }
   </style>
+  <link rel="stylesheet" href="/site-chrome.css">
 </head>
 <body>
 
 <!-- HEADER -->
-<header>
+<header class="site-header">
   <div class="header-inner">
     <a href="/" class="logo">⚡ Energy<span>Converter</span></a>
-    <nav id="main-nav">
-      <a href="/">Home</a>
-      <a href="/gas-m3-to-kwh-calculator">M3 → kWh</a>
-      <a href="/gas-units-to-kwh-calculator">Units → kWh</a>
+    <nav id="site-nav" aria-label="Main">
+      <a href="/gas-m3-to-kwh-calculator">M3 to kWh</a>
       <a href="/gas-bill-calculator-uk">Bill Calc</a>
-      <a href="/how-to-convert-gas-units-to-kwh" class="active">How-To Guide</a>
-      <a href="/#calculators" class="cta-nav">All Tools →</a>
+      <a href="/gas-usage-calculator">Usage Calc</a>
+      <a href="/how-to-convert-gas-units-to-kwh" class="active" aria-current="page">How-To Guide</a>
+      <a href="/gas-m3-to-kwh-calculator" class="cta-nav">Use Calculator →</a>
     </nav>
-    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    <button type="button" class="hamburger" aria-label="Menu" aria-controls="site-nav" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </header>
 
@@ -458,7 +456,7 @@
         <li>Full worked examples for both meter types</li>
         <li>Quick estimate shortcuts for mental arithmetic</li>
         <li>7 common mistakes and how to avoid them</li>
-        <li>UK regional calorific values</li>
+        <li>Calorific value table</li>
       </ul>
     </div>
 
@@ -557,7 +555,7 @@ Units used:          86 m³</div>
           <div class="step-example">Bill example: "Calorific value: 39.5 MJ/m³"
          or: "Energy content: 142.2 MJ/m³"
                       ÷ 3.6 = 39.5 MJ/m³ ✓</div>
-          <div class="step-tip">Can't find your CV? Use 39.5 MJ/m³ (UK national average). Your result will be within 2–3% of your actual bill for most regions.</div>
+          <div class="step-tip">Can't find your CV? Use 39.5 MJ/m³ (UK national average). Your result is an estimate until you use the figure on your bill.</div>
         </div>
       </div>
       <div class="step-item">
@@ -589,7 +587,7 @@ Units used:          86 m³</div>
 
     <!-- WORKED EXAMPLE METRIC -->
     <div class="worked-example">
-      <div class="we-header metric-h">📊 Full Worked Example — Metric Meter (86 m³, UK Average Monthly)</div>
+      <div class="we-header metric-h">📊 Full Worked Example — Metric Meter (86 m³ Example Month)</div>
       <div class="we-body">
         <div class="we-row"><span class="we-label">Current reading</span><span class="we-val">1,250 m³</span></div>
         <div class="we-row"><span class="we-label">Previous reading</span><span class="we-val">1,164 m³</span></div>
@@ -698,7 +696,7 @@ Difference:       0.18 kWh ✓ (within tolerance)</div>
 
     <!-- QUICK ESTIMATES -->
     <h2>Quick Estimate Shortcuts (No Calculator Needed)</h2>
-    <p>When you need a rough figure without going through the full formula — for a quick sanity check on your bill or a mental estimate — these simplified multipliers work within 2–4% for most UK regions.</p>
+    <p>When you need a rough figure without going through the full formula — for a quick sanity check on your bill or a mental estimate — these simplified multipliers give an approximate answer.</p>
 
     <div class="quick-estimate">
       <h3>⚡ Quick Conversion Shortcuts (UK 2026)</h3>
@@ -721,7 +719,7 @@ Difference:       0.18 kWh ✓ (within tolerance)</div>
         <div class="qe-card">
           <div class="qe-label">📅 Daily Usage Estimate</div>
           <div class="qe-formula">kWh ÷ days = kWh/day</div>
-          <div class="qe-note">Example: 965 kWh ÷ 30 days = 32.2 kWh/day<br>UK avg: 31–40 kWh/day in winter</div>
+          <div class="qe-note">Example: 965 kWh ÷ 30 days = 32.2 kWh/day</div>
         </div>
       </div>
     </div>
@@ -731,38 +729,28 @@ Difference:       0.18 kWh ✓ (within tolerance)</div>
       <ins class="adsbygoogle" style="display:block;text-align:center;" data-ad-layout="in-article" data-ad-format="fluid" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX"></ins>
     </div>
 
-    <!-- REGIONAL CV TABLE -->
-    <h2>UK Regional Calorific Values 2026</h2>
-    <p>The calorific value (CV) is the single most important variable in the gas-to-kWh conversion. Using the wrong CV — or ignoring it entirely and just multiplying by a round number — introduces billing errors. The table below shows typical ranges by UK region. Always use your bill's stated CV for exact results.</p>
+    <!-- CV TABLE -->
+    <h2>Calorific Value: kWh per Unit</h2>
+    <p>Calorific value changes the result of every volume conversion. Find the figure on your bill, then compare it with the examples below.</p>
 
     <div class="table-wrap">
       <table>
         <thead>
-          <tr>
-            <th>UK Region</th>
-            <th>CV Range (MJ/m³)</th>
-            <th>Band</th>
-            <th>kWh per m³ (avg)</th>
-            <th>kWh per ft³ (avg)</th>
-          </tr>
+          <tr><th>CV (MJ/m³)</th><th>kWh per m³</th><th>kWh per ft³</th></tr>
         </thead>
         <tbody>
-          <tr class="hl"><td>🇬🇧 UK National Average</td><td>38.5 – 40.5</td><td><span class="cv-tag cv-avg">Average</span></td><td>≈ 11.22 kWh</td><td>≈ 0.317 kWh</td></tr>
-          <tr><td>London & South East</td><td>39.0 – 41.5</td><td><span class="cv-tag cv-hi">Above Avg</span></td><td>≈ 11.44 kWh</td><td>≈ 0.324 kWh</td></tr>
-          <tr><td>South West England</td><td>38.8 – 41.0</td><td><span class="cv-tag cv-avg">Average</span></td><td>≈ 11.34 kWh</td><td>≈ 0.321 kWh</td></tr>
-          <tr><td>East Anglia & East Midlands</td><td>39.0 – 40.8</td><td><span class="cv-tag cv-avg">Average</span></td><td>≈ 11.34 kWh</td><td>≈ 0.321 kWh</td></tr>
-          <tr><td>West Midlands</td><td>38.5 – 40.5</td><td><span class="cv-tag cv-avg">Average</span></td><td>≈ 11.22 kWh</td><td>≈ 0.317 kWh</td></tr>
-          <tr><td>Yorkshire & Humber</td><td>38.0 – 40.2</td><td><span class="cv-tag cv-avg">Average</span></td><td>≈ 11.11 kWh</td><td>≈ 0.315 kWh</td></tr>
-          <tr><td>North West England</td><td>37.8 – 40.0</td><td><span class="cv-tag cv-low">Below Avg</span></td><td>≈ 11.06 kWh</td><td>≈ 0.313 kWh</td></tr>
-          <tr><td>North East England</td><td>37.5 – 39.8</td><td><span class="cv-tag cv-low">Below Avg</span></td><td>≈ 10.98 kWh</td><td>≈ 0.311 kWh</td></tr>
-          <tr><td>Scotland (Central)</td><td>37.5 – 40.0</td><td><span class="cv-tag cv-low">Below Avg</span></td><td>≈ 11.01 kWh</td><td>≈ 0.312 kWh</td></tr>
-          <tr><td>Scotland (North)</td><td>37.2 – 39.5</td><td><span class="cv-tag cv-low">Below Avg</span></td><td>≈ 10.90 kWh</td><td>≈ 0.309 kWh</td></tr>
-          <tr><td>Wales</td><td>38.0 – 40.2</td><td><span class="cv-tag cv-avg">Average</span></td><td>≈ 11.11 kWh</td><td>≈ 0.315 kWh</td></tr>
-          <tr><td>Northern Ireland</td><td>38.0 – 40.0</td><td><span class="cv-tag cv-avg">Average</span></td><td>≈ 11.08 kWh</td><td>≈ 0.314 kWh</td></tr>
+          <tr><td>37.5</td><td>10.65 kWh</td><td>0.3016 kWh</td></tr>
+          <tr><td>38.5</td><td>10.94 kWh</td><td>0.3097 kWh</td></tr>
+          <tr><td>39.0</td><td>11.08 kWh</td><td>0.3137 kWh</td></tr>
+          <tr class="hl"><td>39.5 (common default)</td><td>11.22 kWh</td><td>0.3177 kWh</td></tr>
+          <tr><td>40.0</td><td>11.36 kWh</td><td>0.3218 kWh</td></tr>
+          <tr><td>40.5</td><td>11.50 kWh</td><td>0.3258 kWh</td></tr>
+          <tr><td>41.0</td><td>11.65 kWh</td><td>0.3298 kWh</td></tr>
+          <tr><td>43.0</td><td>12.21 kWh</td><td>0.3459 kWh</td></tr>
         </tbody>
       </table>
     </div>
-    <p style="font-size:0.78rem;color:var(--muted)">kWh per unit values calculated using mid-range CV, VCF 1.02264 and dividing by 3.6. ft³ values additionally apply 0.0283168 ft³→m³ conversion. Source: <a href="https://www.nationalgrid.com/gas-transmission" target="_blank" rel="noopener">National Grid Gas Transmission</a>. Seasonal variation ±1.5 kWh/m³ typical.</p>
+    <p style="font-size:0.78rem;color:var(--muted)">These are example calorific values, not regional averages. The figure applied to your bill depends on your gas distribution zone and changes over time, so use the one printed on your bill.</p>
 
     <!-- COMMON MISTAKES -->
     <h2>7 Common Mistakes When Converting Gas Units to kWh</h2>
@@ -889,7 +877,7 @@ Difference:       0.18 kWh ✓ (within tolerance)</div>
         <li><a href="#imperial">Imperial Meter — Step by Step</a></li>
         <li><a href="#imperial">Worked Examples (Both Types)</a></li>
         <li><a href="#imperial">Quick Estimate Shortcuts</a></li>
-        <li><a href="#imperial">UK Regional CV Table</a></li>
+        <li><a href="#imperial">Calorific Value Table</a></li>
         <li><a href="#imperial">7 Common Mistakes</a></li>
         <li><a href="#imperial">How to Read Your Meter</a></li>
       </ul>
@@ -944,38 +932,39 @@ Difference:       0.18 kWh ✓ (within tolerance)</div>
   </aside>
 </div>
 
-<!-- AUTHORITY STRIP -->
-<div class="auth-strip">
-  <div class="auth-inner">
-    <span class="auth-lbl">Verified References:</span>
+
+<!-- FOOTER -->
+<div class="authority-strip">
+  <div class="authority-inner">
+    <span class="authority-label">Trusted References:</span>
     <a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem.gov.uk</a>
     <a href="https://www.gov.uk/guidance/gas-and-electricity-meters" target="_blank" rel="noopener">GOV.UK Gas Meters</a>
-    <a href="https://www.nationalgrid.com/gas-transmission" target="_blank" rel="noopener">National Grid</a>
-    <a href="https://www.xoserve.com" target="_blank" rel="noopener">Xoserve CV Data</a>
-    <a href="https://www.britishgas.co.uk" target="_blank" rel="noopener">British Gas</a>
+    <a href="https://www.britishgas.co.uk/energy/guides/gas-meter-reading.html" target="_blank" rel="noopener">British Gas Guide</a>
+    <a href="https://octopus.energy/help-and-faqs/categories/bills-and-statements/understanding-your-bill/" target="_blank" rel="noopener">Octopus Energy Help</a>
+    <a href="https://www.nationalgrid.com/gas-transmission" target="_blank" rel="noopener">National Grid Gas</a>
   </div>
 </div>
 
 <!-- FOOTER -->
-<footer>
+<footer class="site-footer">
   <div class="footer-grid">
-    <div class="fc">
+    <div class="footer-col">
       <span class="footer-logo">⚡ Energy<span>Converter</span></span>
-      <p>Free UK gas unit conversion calculators and guides. All formulas are Ofgem-mandated and verified for 2026. No signup required. No data stored. Updated quarterly with Ofgem price cap changes.</p>
-      <p style="margin-top:12px;font-size:0.76rem;color:rgba(255,255,255,0.25)">⚠️ For informational and estimation purposes only. Not affiliated with Ofgem, National Grid or any energy supplier. Always verify with your gas bill.</p>
+      <p>Free UK gas unit conversion calculators. All tools use the Ofgem-mandated formula used by every UK energy supplier. No signup required.</p>
+      <p style="margin-top:10px;font-size:0.78rem">⚠️ For estimation purposes only. Always verify against your energy bill.</p>
     </div>
-    <div class="fc">
+    <div class="footer-col">
       <h5>Gas Calculators</h5>
       <ul>
         <li><a href="/gas-m3-to-kwh-calculator">M3 to kWh Calculator</a></li>
         <li><a href="/gas-kwh-to-m3-calculator">kWh to M3 Calculator</a></li>
         <li><a href="/gas-units-to-kwh-calculator">Gas Units to kWh</a></li>
-        <li><a href="/gas-bill-calculator-uk">Gas Bill Calculator UK</a></li>
+        <li><a href="/gas-bill-calculator-uk">Gas Bill Calculator</a></li>
         <li><a href="/gas-usage-calculator">Gas Usage Calculator</a></li>
         <li><a href="/gas-price-per-m3-uk">Gas Price Per M3</a></li>
       </ul>
     </div>
-    <div class="fc">
+    <div class="footer-col">
       <h5>Energy Converters</h5>
       <ul>
         <li><a href="/therms-to-kwh">Therms to kWh</a></li>
@@ -986,27 +975,25 @@ Difference:       0.18 kWh ✓ (within tolerance)</div>
         <li><a href="/kw-to-m3-hr-gas">kW to M3/hr</a></li>
       </ul>
     </div>
-    <div class="fc">
-      <h5>Guides & Info</h5>
+    <div class="footer-col">
+      <h5>Guides</h5>
       <ul>
-        <li><a href="/how-to-convert-gas-units-to-kwh">How to Convert Guide</a></li>
+        <li><a href="/how-to-convert-gas-units-to-kwh">How to Convert Gas Units</a></li>
+        <li><a href="/cookie-policy">Cookie Policy</a></li>
+        <li><button type="button" class="footer-link-btn" data-cookie-settings>Cookie settings</button></li>
         <li><a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem Official ↗</a></li>
         <li><a href="https://www.gov.uk/guidance/gas-and-electricity-meters" target="_blank" rel="noopener">GOV.UK Meters ↗</a></li>
-        <li><a href="/">← Back to Homepage</a></li>
       </ul>
     </div>
   </div>
   <div class="footer-bottom">
-    © 2026 EnergyConverter.netlify.app &nbsp;·&nbsp; How to Convert Gas Units to kWh &nbsp;·&nbsp; Official Ofgem Formula &nbsp;·&nbsp; UK Guide 2026
+    © 2026 EnergyConverter.netlify.app — Free UK Gas Unit Conversion Tools. For estimation purposes only. Not affiliated with Ofgem, British Gas, or any energy supplier.
   </div>
 </footer>
 
 <!-- JAVASCRIPT -->
 <script>
   // Mobile Nav
-  document.getElementById('hamburger').addEventListener('click', () => {
-    document.getElementById('main-nav').classList.toggle('open');
-  });
 
   // Smooth scroll for anchor links
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
@@ -1024,7 +1011,7 @@ Difference:       0.18 kWh ✓ (within tolerance)</div>
 </script>
 
 <!-- AdSense Script — replace with your publisher ID -->
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
 
+<script src="/site-chrome.js" defer></script>
 </body>
 </html>

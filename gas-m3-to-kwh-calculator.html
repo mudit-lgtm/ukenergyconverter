@@ -132,7 +132,7 @@
         "name": "What is the calorific value of gas in the UK?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The UK calorific value (CV) is typically between 37.5 and 43.0 MJ/m³ with a national average of 39.5 MJ/m³. It varies by region, season and gas source. Your exact CV is printed on your gas bill."
+          "text": "UK calorific value (CV) typically falls between 37.5 and 43.0 MJ/m³, and 39.5 MJ/m³ is a common default. It varies by gas distribution zone and over time. Your figure is printed on your gas bill; divide by 3.6 to express it in kWh/m³."
         }
       },
       {
@@ -201,18 +201,16 @@
 
     body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; font-size: 16px; }
 
-    /* HEADER */
-    header { background: var(--primary); position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
-    .header-inner { max-width: 1200px; margin: 0 auto; padding: 0 20px; display: flex; align-items: center; justify-content: space-between; height: 62px; }
-    .logo { font-family: 'Poppins', sans-serif; font-weight: 800; font-size: 1.25rem; color: #fff; text-decoration: none; display: flex; align-items: center; gap: 8px; }
-    .logo span { color: var(--amber); }
-    nav { display: flex; gap: 6px; align-items: center; }
-    nav a { color: rgba(255,255,255,0.85); text-decoration: none; font-size: 0.88rem; font-weight: 500; padding: 6px 12px; border-radius: 6px; transition: background 0.2s; }
-    nav a:hover, nav a.active { background: rgba(255,255,255,0.12); color: #fff; }
-    nav a.cta-nav { background: var(--accent); color: #fff; font-weight: 600; }
-    nav a.cta-nav:hover { background: #c73333; }
-    .hamburger { display: none; cursor: pointer; flex-direction: column; gap: 5px; }
-    .hamburger span { width: 24px; height: 2px; background: #fff; border-radius: 2px; }
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
 
     /* BREADCRUMB */
     .breadcrumb { background: #f0efea; border-bottom: 1px solid var(--border); padding: 10px 20px; }
@@ -357,24 +355,20 @@
     .faq-answer a { color: var(--accent); font-weight: 600; text-decoration: none; }
     .faq-answer strong { color: var(--primary); }
 
-    /* AUTHORITY STRIP */
-    .authority-strip { background: var(--primary); padding: 20px; }
-    .authority-inner { max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
-    .authority-label { color: rgba(255,255,255,0.45); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
-    .authority-inner a { color: rgba(255,255,255,0.65); font-size: 0.8rem; text-decoration: none; border: 1px solid rgba(255,255,255,0.18); padding: 4px 12px; border-radius: 20px; transition: 0.2s; }
-    .authority-inner a:hover { background: rgba(255,255,255,0.1); color: #fff; }
+    
+    
+    
+    
 
-    /* FOOTER */
-    footer { background: #111120; color: rgba(255,255,255,0.6); font-size: 0.85rem; }
-    .footer-grid { max-width: 1200px; margin: 0 auto; padding: 48px 20px 32px; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 36px; }
-    .footer-col h5 { font-family: 'Poppins', sans-serif; color: rgba(255,255,255,0.85); font-size: 0.82rem; font-weight: 700; margin-bottom: 14px; text-transform: uppercase; letter-spacing: 0.06em; }
-    .footer-col p { font-size: 0.8rem; line-height: 1.65; color: rgba(255,255,255,0.4); }
-    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
-    .footer-col ul a { color: rgba(255,255,255,0.55); text-decoration: none; font-size: 0.82rem; transition: color 0.2s; }
-    .footer-col ul a:hover { color: var(--amber); }
-    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.08); padding: 18px 20px; text-align: center; font-size: 0.76rem; color: rgba(255,255,255,0.28); max-width: 1200px; margin: 0 auto; }
-    .footer-logo { font-family: 'Poppins', sans-serif; font-size: 1.15rem; font-weight: 800; color: #fff; margin-bottom: 10px; display: block; }
-    .footer-logo span { color: var(--amber); }
+    
+    
+    
+    
+    
+    
+    
+    
+    
 
     /* RESPONSIVE */
     @media (max-width: 1000px) {
@@ -383,37 +377,37 @@
       .content-wrap { grid-template-columns: 1fr; }
       .sidebar { position: static; }
       .examples-grid { grid-template-columns: 1fr 1fr; }
-      .footer-grid { grid-template-columns: 1fr 1fr; }
+      
     }
     @media (max-width: 640px) {
       .form-row { grid-template-columns: 1fr; }
       .examples-grid { grid-template-columns: 1fr; }
       .hero-chips { gap: 6px; }
-      nav { display: none; flex-direction: column; position: absolute; top: 62px; left: 0; right: 0; background: var(--primary); padding: 12px 20px; gap: 4px; }
-      nav.open { display: flex; }
-      .hamburger { display: flex; }
-      .footer-grid { grid-template-columns: 1fr; }
+      
+      
+      
+      
       .f-breakdown { flex-direction: column; }
     }
   </style>
+  <link rel="stylesheet" href="/site-chrome.css">
 </head>
 <body>
 
 <!-- HEADER -->
-<header>
+<header class="site-header">
   <div class="header-inner">
     <a href="/" class="logo">⚡ Energy<span>Converter</span></a>
-    <nav id="main-nav">
-      <a href="/" >Home</a>
-      <a href="/gas-m3-to-kwh-calculator" class="active">M3 → kWh</a>
+    <nav id="site-nav" aria-label="Main">
+      <a href="/gas-m3-to-kwh-calculator" class="active" aria-current="page">M3 to kWh</a>
       <a href="/gas-bill-calculator-uk">Bill Calc</a>
-      <a href="/gas-usage-calculator">Usage</a>
-      <a href="/how-to-convert-gas-units-to-kwh">Guide</a>
-      <a href="/#calculators" class="cta-nav">All Tools →</a>
+      <a href="/gas-usage-calculator">Usage Calc</a>
+      <a href="/how-to-convert-gas-units-to-kwh">How-To Guide</a>
+      <a href="/gas-m3-to-kwh-calculator" class="cta-nav">Use Calculator →</a>
     </nav>
-    <div class="hamburger" id="hamburger" onclick="document.getElementById('main-nav').classList.toggle('open')">
+    <button type="button" class="hamburger" aria-label="Menu" aria-controls="site-nav" aria-expanded="false">
       <span></span><span></span><span></span>
-    </div>
+    </button>
   </div>
 </header>
 
@@ -532,7 +526,7 @@
         <div class="step-num">3</div>
         <div class="step-body">
           <h3>Find Your Calorific Value</h3>
-          <p>The calorific value (CV) tells you how much energy is packed into each cubic metre of gas. Find it on your gas bill in the usage breakdown section — look for "CV", "calorific value" or "energy content". It may be shown in <strong>MJ/m³</strong> — divide by 3.6 to convert to kWh/m³. If you can't find it, use the <strong>UK average of 39.5 MJ/m³</strong>. See the <a href="#cv-table">regional CV table below</a> for typical values by area.</p>
+          <p>The calorific value (CV) tells you how much energy is packed into each cubic metre of gas. Find it on your gas bill in the usage breakdown section — look for "CV", "calorific value" or "energy content". It may be shown in <strong>MJ/m³</strong> — divide by 3.6 to convert to kWh/m³. If you can't find it, use the <strong>UK average of 39.5 MJ/m³</strong>. See the <a href="#cv-table">calorific value table below</a> for typical values by area.</p>
         </div>
       </div>
       <div class="step-item">
@@ -612,97 +606,28 @@
     <!-- AD SLOT 2 -->
     <div class="ad-slot"><!-- AdSense: In-article Responsive --></div>
 
-    <!-- REGIONAL CV TABLE -->
-    <h2 id="cv-table">UK Regional Calorific Values</h2>
-    <p>Your calorific value changes by region and season. The table below shows typical CV ranges across the UK. For the most accurate conversion, always use the exact CV printed on your gas bill — but this table helps you understand whether your bill's CV is normal for your area.</p>
+    <!-- CV TABLE -->
+    <h2 id="cv-table">Calorific Value and kWh per M3</h2>
+    <p>Calorific value changes the result of every volume conversion. Find the figure on your bill, then compare it with the examples below.</p>
 
     <div class="table-wrap">
       <table>
         <thead>
-          <tr>
-            <th>Region</th>
-            <th>Typical CV Range (MJ/m³)</th>
-            <th>CV Band</th>
-            <th>1 m³ in kWh (approx)</th>
-          </tr>
+          <tr><th>CV (MJ/m³)</th><th>1 m³ in kWh</th><th>86 m³ in kWh</th></tr>
         </thead>
         <tbody>
-          <tr class="highlight-row">
-            <td>🇬🇧 UK National Average</td>
-            <td>38.5 – 40.5</td>
-            <td><span class="cv-region-tag cv-avg">Average</span></td>
-            <td>10.95 – 11.51 kWh</td>
-          </tr>
-          <tr>
-            <td>London & South East</td>
-            <td>39.0 – 41.5</td>
-            <td><span class="cv-region-tag cv-high">Above Avg</span></td>
-            <td>11.09 – 11.79 kWh</td>
-          </tr>
-          <tr>
-            <td>South West England</td>
-            <td>38.8 – 41.0</td>
-            <td><span class="cv-region-tag cv-avg">Average</span></td>
-            <td>11.03 – 11.65 kWh</td>
-          </tr>
-          <tr>
-            <td>East Anglia & East Midlands</td>
-            <td>39.0 – 40.8</td>
-            <td><span class="cv-region-tag cv-avg">Average</span></td>
-            <td>11.09 – 11.59 kWh</td>
-          </tr>
-          <tr>
-            <td>West Midlands</td>
-            <td>38.5 – 40.5</td>
-            <td><span class="cv-region-tag cv-avg">Average</span></td>
-            <td>10.95 – 11.51 kWh</td>
-          </tr>
-          <tr>
-            <td>Yorkshire & Humber</td>
-            <td>38.0 – 40.2</td>
-            <td><span class="cv-region-tag cv-avg">Average</span></td>
-            <td>10.80 – 11.42 kWh</td>
-          </tr>
-          <tr>
-            <td>North West England</td>
-            <td>37.8 – 40.0</td>
-            <td><span class="cv-region-tag cv-low">Below Avg</span></td>
-            <td>10.74 – 11.37 kWh</td>
-          </tr>
-          <tr>
-            <td>North East England</td>
-            <td>37.5 – 39.8</td>
-            <td><span class="cv-region-tag cv-low">Below Avg</span></td>
-            <td>10.66 – 11.31 kWh</td>
-          </tr>
-          <tr>
-            <td>Scotland (Central)</td>
-            <td>37.5 – 40.0</td>
-            <td><span class="cv-region-tag cv-low">Below Avg</span></td>
-            <td>10.66 – 11.37 kWh</td>
-          </tr>
-          <tr>
-            <td>Scotland (North)</td>
-            <td>37.2 – 39.5</td>
-            <td><span class="cv-region-tag cv-low">Below Avg</span></td>
-            <td>10.58 – 11.23 kWh</td>
-          </tr>
-          <tr>
-            <td>Wales</td>
-            <td>38.0 – 40.2</td>
-            <td><span class="cv-region-tag cv-avg">Average</span></td>
-            <td>10.80 – 11.42 kWh</td>
-          </tr>
-          <tr>
-            <td>Northern Ireland</td>
-            <td>38.0 – 40.0</td>
-            <td><span class="cv-region-tag cv-avg">Average</span></td>
-            <td>10.80 – 11.37 kWh</td>
-          </tr>
+          <tr><td>37.5</td><td>10.65 kWh</td><td>916.1 kWh</td></tr>
+          <tr><td>38.5</td><td>10.94 kWh</td><td>940.5 kWh</td></tr>
+          <tr><td>39.0</td><td>11.08 kWh</td><td>952.8 kWh</td></tr>
+          <tr class="highlight-row"><td>39.5 (common default)</td><td>11.22 kWh</td><td>965.0 kWh</td></tr>
+          <tr><td>40.0</td><td>11.36 kWh</td><td>977.2 kWh</td></tr>
+          <tr><td>40.5</td><td>11.50 kWh</td><td>989.4 kWh</td></tr>
+          <tr><td>41.0</td><td>11.65 kWh</td><td>1,001.6 kWh</td></tr>
+          <tr><td>43.0</td><td>12.21 kWh</td><td>1,050.5 kWh</td></tr>
         </tbody>
       </table>
     </div>
-    <p style="font-size:0.78rem;color:var(--muted)">Source: <a href="https://www.nationalgrid.com/gas-transmission" target="_blank" rel="noopener">National Grid Gas Transmission</a> · Values are approximate and change seasonally · Always use the CV from your gas bill for precise calculations</p>
+    <p style="font-size:0.78rem;color:var(--muted)">These are example calorific values, not regional averages. The figure applied to your bill depends on your gas distribution zone and changes over time, so use the one printed on your bill.</p>
 
     <!-- M3 TO KWH REFERENCE TABLE -->
     <h2>M3 to kWh Quick Reference Table</h2>
@@ -715,24 +640,23 @@
             <th>Gas Used (m³)</th>
             <th>Energy (kWh)</th>
             <th>Bill Cost (7.97p/kWh)</th>
-            <th>Typical Usage Period</th>
           </tr>
         </thead>
         <tbody>
-          <tr><td>1 m³</td><td>11.22 kWh</td><td>£0.89</td><td>~2 hrs central heating</td></tr>
-          <tr><td>2 m³</td><td>22.44 kWh</td><td>£1.79</td><td>—</td></tr>
-          <tr><td>5 m³</td><td>56.10 kWh</td><td>£4.47</td><td>~1 day winter usage</td></tr>
-          <tr><td>10 m³</td><td>112.21 kWh</td><td>£8.94</td><td>~2 days winter usage</td></tr>
-          <tr class="highlight-row"><td>20 m³</td><td>224.41 kWh</td><td>£17.89</td><td>~1 week winter heating</td></tr>
-          <tr><td>30 m³</td><td>336.62 kWh</td><td>£26.83</td><td>—</td></tr>
-          <tr><td>50 m³</td><td>561.03 kWh</td><td>£44.71</td><td>~Monthly summer usage</td></tr>
-          <tr class="highlight-row"><td>86 m³</td><td>964.97 kWh</td><td>£76.91</td><td>UK avg monthly usage</td></tr>
-          <tr><td>100 m³</td><td>1,122.06 kWh</td><td>£89.43</td><td>~Monthly winter usage</td></tr>
-          <tr><td>150 m³</td><td>1,683.10 kWh</td><td>£134.14</td><td>—</td></tr>
-          <tr><td>200 m³</td><td>2,244.13 kWh</td><td>£178.86</td><td>~2 months winter</td></tr>
-          <tr><td>300 m³</td><td>3,366.19 kWh</td><td>£268.29</td><td>—</td></tr>
-          <tr><td>500 m³</td><td>5,610.32 kWh</td><td>£447.14</td><td>~6 months usage</td></tr>
-          <tr class="highlight-row"><td>1,030 m³</td><td>11,557.25 kWh</td><td>£921.11</td><td>UK avg annual usage</td></tr>
+          <tr><td>1 m³</td><td>11.22 kWh</td><td>£0.89</td></tr>
+          <tr><td>2 m³</td><td>22.44 kWh</td><td>£1.79</td></tr>
+          <tr><td>5 m³</td><td>56.10 kWh</td><td>£4.47</td></tr>
+          <tr><td>10 m³</td><td>112.21 kWh</td><td>£8.94</td></tr>
+          <tr class="highlight-row"><td>20 m³</td><td>224.41 kWh</td><td>£17.89</td></tr>
+          <tr><td>30 m³</td><td>336.62 kWh</td><td>£26.83</td></tr>
+          <tr><td>50 m³</td><td>561.03 kWh</td><td>£44.71</td></tr>
+          <tr class="highlight-row"><td>86 m³</td><td>964.97 kWh</td><td>£76.91</td></tr>
+          <tr><td>100 m³</td><td>1,122.06 kWh</td><td>£89.43</td></tr>
+          <tr><td>150 m³</td><td>1,683.10 kWh</td><td>£134.14</td></tr>
+          <tr><td>200 m³</td><td>2,244.13 kWh</td><td>£178.86</td></tr>
+          <tr><td>300 m³</td><td>3,366.19 kWh</td><td>£268.29</td></tr>
+          <tr><td>500 m³</td><td>5,610.32 kWh</td><td>£447.14</td></tr>
+          <tr class="highlight-row"><td>847 m³</td><td>9,503.88 kWh</td><td>£757.46</td></tr>
         </tbody>
       </table>
     </div>
@@ -770,7 +694,7 @@
       </details>
       <details>
         <summary>What is the calorific value of gas in the UK?</summary>
-        <div class="faq-answer">The UK calorific value (CV) typically ranges from <strong>37.5 to 43.0 MJ/m³</strong>, with a national average of 39.5 MJ/m³. It varies by region (see the table above), season (higher in winter when denser gas is used), and gas source. Your exact CV is printed on every gas bill — usually expressed in MJ/m³. Divide by 3.6 to convert to kWh/m³ if needed.</div>
+        <div class="faq-answer">UK calorific value (CV) typically falls between <strong>37.5 and 43.0 MJ/m³</strong>, and 39.5 MJ/m³ is a common default. It varies by gas distribution zone and over time. Your figure is printed on your gas bill; divide by 3.6 to express it in kWh/m³.</div>
       </details>
       <details>
         <summary>What is the volume correction factor for gas?</summary>
@@ -782,11 +706,11 @@
       </details>
       <details>
         <summary>Why is my gas bill in kWh when my meter reads m3?</summary>
-        <div class="faq-answer">UK energy regulations require suppliers to charge customers by energy delivered (kWh), not by volume (m³). This is fairer because the energy content of gas varies — 1 m³ of winter gas from Norway contains slightly more energy than 1 m³ of summer gas. By converting to kWh, your bill reflects the actual heat energy you used, regardless of gas composition. The <a href="/gas-m3-to-kwh-calculator">M3 to kWh conversion guide</a> explains this in more detail.</div>
+        <div class="faq-answer">UK energy regulations require suppliers to charge customers by energy delivered (kWh), not by volume (m³). This is fairer because the energy content of gas varies — one cubic metre of gas does not always contain the same amount of energy. By converting to kWh, your bill reflects the actual heat energy you used, regardless of gas composition. The <a href="/gas-m3-to-kwh-calculator">M3 to kWh conversion guide</a> explains this in more detail.</div>
       </details>
       <details>
         <summary>Can I use this calculator for British Gas m3 to kWh?</summary>
-        <div class="faq-answer">Yes. British Gas uses the same Ofgem formula as all regulated UK suppliers. For the most accurate result, enter your readings and use the calorific value shown on your British Gas bill (typically between 39.2 and 40.8 MJ/m³ depending on your region and the time of year). The default CV of 39.5 will give a very close approximation if you don't have your bill to hand.</div>
+        <div class="faq-answer">Yes. British Gas uses the same Ofgem formula as all regulated UK suppliers. For the most accurate result, enter your readings and use the calorific value shown on your British Gas bill (it depends on your area and the billing period). The default CV of 39.5 will give a very close approximation if you don't have your bill to hand.</div>
       </details>
       <details>
         <summary>How do I find the calorific value on my gas bill?</summary>
@@ -816,7 +740,7 @@
       <div class="stat-row"><span>VCF (Ofgem)</span><span class="stat-val">1.02264</span></div>
       <div class="stat-row"><span>Ofgem unit rate (Oct–Dec 2026)</span><span class="stat-val">7.97p/kWh</span></div>
       <div class="stat-row"><span>Standing charge</span><span class="stat-val">~29.68p/day</span></div>
-      <div class="stat-row"><span>UK annual avg</span><span class="stat-val">11,500 kWh</span></div>
+      <div class="stat-row"><span>Ofgem medium/yr</span><span class="stat-val">9,500 kWh</span></div>
     </div>
 
     <div class="sidebar-box">
@@ -849,26 +773,26 @@
   </aside>
 </div>
 
-<!-- AUTHORITY STRIP -->
+
+<!-- FOOTER -->
 <div class="authority-strip">
   <div class="authority-inner">
-    <span class="authority-label">Verified References:</span>
+    <span class="authority-label">Trusted References:</span>
     <a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem.gov.uk</a>
     <a href="https://www.gov.uk/guidance/gas-and-electricity-meters" target="_blank" rel="noopener">GOV.UK Gas Meters</a>
-    <a href="https://www.britishgas.co.uk" target="_blank" rel="noopener">British Gas</a>
-    <a href="https://octopus.energy" target="_blank" rel="noopener">Octopus Energy</a>
+    <a href="https://www.britishgas.co.uk/energy/guides/gas-meter-reading.html" target="_blank" rel="noopener">British Gas Guide</a>
+    <a href="https://octopus.energy/help-and-faqs/categories/bills-and-statements/understanding-your-bill/" target="_blank" rel="noopener">Octopus Energy Help</a>
     <a href="https://www.nationalgrid.com/gas-transmission" target="_blank" rel="noopener">National Grid Gas</a>
-    <a href="https://www.theenergyshop.com" target="_blank" rel="noopener">The Energy Shop</a>
   </div>
 </div>
 
 <!-- FOOTER -->
-<footer>
+<footer class="site-footer">
   <div class="footer-grid">
     <div class="footer-col">
       <span class="footer-logo">⚡ Energy<span>Converter</span></span>
-      <p>Free UK gas unit conversion calculators. All tools use the Ofgem-mandated formula used by every UK energy supplier. No signup. No data stored.</p>
-      <p style="margin-top:10px;font-size:0.76rem;color:rgba(255,255,255,0.3)">⚠️ For estimation purposes only. Not affiliated with Ofgem or any energy supplier.</p>
+      <p>Free UK gas unit conversion calculators. All tools use the Ofgem-mandated formula used by every UK energy supplier. No signup required.</p>
+      <p style="margin-top:10px;font-size:0.78rem">⚠️ For estimation purposes only. Always verify against your energy bill.</p>
     </div>
     <div class="footer-col">
       <h5>Gas Calculators</h5>
@@ -896,13 +820,15 @@
       <h5>Guides</h5>
       <ul>
         <li><a href="/how-to-convert-gas-units-to-kwh">How to Convert Gas Units</a></li>
-        <li><a href="/">← Back to Homepage</a></li>
+        <li><a href="/cookie-policy">Cookie Policy</a></li>
+        <li><button type="button" class="footer-link-btn" data-cookie-settings>Cookie settings</button></li>
         <li><a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem Official ↗</a></li>
+        <li><a href="https://www.gov.uk/guidance/gas-and-electricity-meters" target="_blank" rel="noopener">GOV.UK Meters ↗</a></li>
       </ul>
     </div>
   </div>
   <div class="footer-bottom">
-    © 2026 EnergyConverter.netlify.app · Gas M3 to kWh Calculator UK · Free Ofgem Formula Converter · For estimation purposes only
+    © 2026 EnergyConverter.netlify.app — Free UK Gas Unit Conversion Tools. For estimation purposes only. Not affiliated with Ofgem, British Gas, or any energy supplier.
   </div>
 </footer>
 
@@ -977,10 +903,8 @@
   });
 
   // Hamburger menu
-  document.getElementById('hamburger').addEventListener('click', function() {
-    document.getElementById('main-nav').classList.toggle('open');
-  });
 </script>
 
+<script src="/site-chrome.js" defer></script>
 </body>
 </html>

@@ -100,7 +100,7 @@
       },
       {
         "@type":"Question","name":"How much is the average UK gas bill per month in 2026?",
-        "acceptedAnswer":{"@type":"Answer","text":"At cap rates, 11,500 kWh a year costs about £1,025, or £85 a month averaged across the year, including standing charge and VAT. Winter months cost more and summer months less."}
+        "acceptedAnswer":{"@type":"Answer","text":"At Oct–Dec 2026 cap rates, Ofgem's medium use of 9,500 kWh a year costs about £865 a year, or £72 a month averaged over 12 months, including standing charge and VAT. Winter months cost more and summer months less."}
       }
     ]
   }
@@ -118,18 +118,16 @@
     }
     body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; font-size: 16px; }
 
-    /* HEADER */
-    header { background: var(--primary); position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
-    .header-inner { max-width: 1200px; margin: 0 auto; padding: 0 20px; display: flex; align-items: center; justify-content: space-between; height: 62px; }
-    .logo { font-family: 'Poppins', sans-serif; font-weight: 800; font-size: 1.25rem; color: #fff; text-decoration: none; }
-    .logo span { color: var(--amber); }
-    nav { display: flex; gap: 6px; align-items: center; }
-    nav a { color: rgba(255,255,255,0.85); text-decoration: none; font-size: 0.88rem; font-weight: 500; padding: 6px 12px; border-radius: 6px; transition: background 0.2s; }
-    nav a:hover, nav a.active { background: rgba(255,255,255,0.12); color: #fff; }
-    nav a.cta-nav { background: var(--accent); color: #fff; font-weight: 600; }
-    nav a.cta-nav:hover { background: #c73333; }
-    .hamburger { display: none; cursor: pointer; flex-direction: column; gap: 5px; }
-    .hamburger span { width: 24px; height: 2px; background: #fff; border-radius: 2px; }
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
 
     /* BREADCRUMB */
     .breadcrumb { background: #f0efea; border-bottom: 1px solid var(--border); padding: 10px 20px; }
@@ -309,22 +307,20 @@
     .sb-cta a.s-ghost { background: rgba(255,255,255,0.1); }
     .sb-cta a.s-ghost:hover { background: rgba(255,255,255,0.18); }
 
-    /* AUTHORITY + FOOTER */
-    .auth-strip { background: var(--primary); padding: 18px 20px; }
-    .auth-inner { max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
-    .auth-lbl { color: rgba(255,255,255,0.4); font-size: 0.74rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
-    .auth-inner a { color: rgba(255,255,255,0.65); font-size: 0.8rem; text-decoration: none; border: 1px solid rgba(255,255,255,0.18); padding: 4px 12px; border-radius: 20px; transition: 0.2s; }
-    .auth-inner a:hover { background: rgba(255,255,255,0.1); color: #fff; }
-    footer { background: #111120; color: rgba(255,255,255,0.6); }
-    .footer-grid { max-width: 1200px; margin: 0 auto; padding: 48px 20px 32px; display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 36px; }
-    .fc h5 { font-family: 'Poppins', sans-serif; color: rgba(255,255,255,0.85); font-size: 0.82rem; font-weight: 700; margin-bottom: 14px; text-transform: uppercase; letter-spacing: 0.06em; }
-    .fc p { font-size: 0.8rem; line-height: 1.65; color: rgba(255,255,255,0.4); }
-    .fc ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
-    .fc ul a { color: rgba(255,255,255,0.55); text-decoration: none; font-size: 0.82rem; transition: color 0.2s; }
-    .fc ul a:hover { color: var(--amber); }
-    .footer-logo { font-family: 'Poppins', sans-serif; font-size: 1.15rem; font-weight: 800; color: #fff; margin-bottom: 10px; display: block; }
-    .footer-logo span { color: var(--amber); }
-    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.08); padding: 18px 20px; text-align: center; font-size: 0.76rem; color: rgba(255,255,255,0.28); max-width: 1200px; margin: 0 auto; }
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
 
     /* RESPONSIVE */
     @media (max-width: 1000px) {
@@ -333,33 +329,35 @@
       .sidebar { position: static; }
       .rate-grid { grid-template-columns: 1fr 1fr; }
       .cap-table { grid-template-columns: 1fr; }
-      .footer-grid { grid-template-columns: 1fr 1fr; }
+      
     }
     @media (max-width: 640px) {
       .form-row { grid-template-columns: 1fr; }
       .rate-grid { grid-template-columns: 1fr; }
-      nav { display: none; flex-direction: column; position: absolute; top: 62px; left: 0; right: 0; background: var(--primary); padding: 12px 20px; gap: 4px; }
-      nav.open { display: flex; }
-      .hamburger { display: flex; }
-      .footer-grid { grid-template-columns: 1fr; }
+      
+      
+      
+      
     }
   </style>
+  <link rel="stylesheet" href="/site-chrome.css">
 </head>
 <body>
 
 <!-- HEADER -->
-<header>
+<header class="site-header">
   <div class="header-inner">
     <a href="/" class="logo">⚡ Energy<span>Converter</span></a>
-    <nav id="main-nav">
-      <a href="/">Home</a>
-      <a href="/gas-m3-to-kwh-calculator">M3 → kWh</a>
-      <a href="/gas-units-to-kwh-calculator">Units → kWh</a>
-      <a href="/gas-bill-calculator-uk" class="active">Bill Calc</a>
-      <a href="/gas-usage-calculator">Usage</a>
-      <a href="/#calculators" class="cta-nav">All Tools →</a>
+    <nav id="site-nav" aria-label="Main">
+      <a href="/gas-m3-to-kwh-calculator">M3 to kWh</a>
+      <a href="/gas-bill-calculator-uk" class="active" aria-current="page">Bill Calc</a>
+      <a href="/gas-usage-calculator">Usage Calc</a>
+      <a href="/how-to-convert-gas-units-to-kwh">How-To Guide</a>
+      <a href="/gas-m3-to-kwh-calculator" class="cta-nav">Use Calculator →</a>
     </nav>
-    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    <button type="button" class="hamburger" aria-label="Menu" aria-controls="site-nav" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </header>
 
@@ -571,13 +569,13 @@
         </div>
       <div class="cap-card">
         <h4>🏠 Typical Annual Bill Estimates</h4>
-        <div class="cap-row"><span class="cap-lbl">7,500 kWh/yr</span><span class="cap-val">~£706/yr</span></div>
-        <div class="cap-row"><span class="cap-lbl">11,500 kWh/yr</span><span class="cap-val">~£1,025/yr</span></div>
-        <div class="cap-row"><span class="cap-lbl">17,000 kWh/yr</span><span class="cap-val">~£1,463/yr</span></div>
+        <div class="cap-row"><span class="cap-lbl">6,000 kWh/yr</span><span class="cap-val">~£587/yr</span></div>
+        <div class="cap-row"><span class="cap-lbl">9,500 kWh/yr</span><span class="cap-val">~£865/yr</span></div>
+        <div class="cap-row"><span class="cap-lbl">14,000 kWh/yr</span><span class="cap-val">~£1,224/yr</span></div>
         <div class="cap-row"><span class="cap-lbl">Standing charge only</span><span class="cap-val">~£108/yr</span></div>
       </div>
     </div>
-    <p style="font-size:0.78rem;color:var(--muted)">Price cap rates sourced from <a href="https://www.ofgem.gov.uk/check-if-energy-price-cap-affects-you" target="_blank" rel="noopener">Ofgem.gov.uk</a>. Typical bill estimates based on Ofgem medium consumption profile (11,500 kWh/yr). Actual bills vary by property, insulation and usage habits.</p>
+    <p style="font-size:0.78rem;color:var(--muted)">Price cap rates sourced from <a href="https://www.ofgem.gov.uk/check-if-energy-price-cap-affects-you" target="_blank" rel="noopener">Ofgem.gov.uk</a>. Typical bill estimates based on Ofgem typical consumption values from 1 July 2026 (6,000, 9,500 and 14,000 kWh/yr). Actual bills vary by property, insulation and usage habits.</p>
 
     <!-- HOW TO CALCULATE YOUR GAS BILL -->
     <h2>How to Calculate Your UK Gas Bill: Step by Step</h2>
@@ -645,53 +643,48 @@
             <th>Energy Cost</th>
             <th>Standing Charge</th>
             <th>Total (incl. VAT)</th>
-            <th>Property Type</th>
           </tr>
         </thead>
         <tbody>
-          <tr><td>20 m³</td><td>224 kWh</td><td>£17.89</td><td>£8.90</td><td><strong>£26.79</strong></td><td>1-bed flat (summer)</td></tr>
-          <tr><td>30 m³</td><td>337 kWh</td><td>£26.83</td><td>£8.90</td><td><strong>£35.73</strong></td><td>1-bed flat (winter)</td></tr>
-          <tr><td>40 m³</td><td>449 kWh</td><td>£35.77</td><td>£8.90</td><td><strong>£44.68</strong></td><td>2-bed flat (summer)</td></tr>
-          <tr class="hl"><td>50 m³</td><td>561 kWh</td><td>£44.71</td><td>£8.90</td><td><strong>£53.62</strong></td><td>2-bed flat (winter)</td></tr>
-          <tr><td>60 m³</td><td>673 kWh</td><td>£53.66</td><td>£8.90</td><td><strong>£62.56</strong></td><td>3-bed house (summer)</td></tr>
-          <tr><td>70 m³</td><td>785 kWh</td><td>£62.60</td><td>£8.90</td><td><strong>£71.50</strong></td><td>3-bed house (spring)</td></tr>
-          <tr class="hl"><td>86 m³</td><td>965 kWh</td><td>£76.91</td><td>£8.90</td><td><strong>£85.81</strong></td><td>🇬🇧 UK avg monthly</td></tr>
-          <tr><td>100 m³</td><td>1,122 kWh</td><td>£89.43</td><td>£8.90</td><td><strong>£98.33</strong></td><td>3-bed house (winter)</td></tr>
-          <tr><td>125 m³</td><td>1,403 kWh</td><td>£111.79</td><td>£8.90</td><td><strong>£120.69</strong></td><td>4-bed house (Oct)</td></tr>
-          <tr><td>150 m³</td><td>1,683 kWh</td><td>£134.14</td><td>£8.90</td><td><strong>£143.05</strong></td><td>4-bed house (Nov)</td></tr>
-          <tr class="hl"><td>200 m³</td><td>2,244 kWh</td><td>£178.86</td><td>£8.90</td><td><strong>£187.76</strong></td><td>4-bed house (Dec/Jan)</td></tr>
-          <tr><td>250 m³</td><td>2,805 kWh</td><td>£223.57</td><td>£8.90</td><td><strong>£232.48</strong></td><td>Large house (coldest month)</td></tr>
+          <tr><td>20 m³</td><td>224 kWh</td><td>£17.89</td><td>£8.90</td><td><strong>£26.79</strong></td></tr>
+          <tr><td>30 m³</td><td>337 kWh</td><td>£26.83</td><td>£8.90</td><td><strong>£35.73</strong></td></tr>
+          <tr><td>40 m³</td><td>449 kWh</td><td>£35.77</td><td>£8.90</td><td><strong>£44.68</strong></td></tr>
+          <tr class="hl"><td>50 m³</td><td>561 kWh</td><td>£44.71</td><td>£8.90</td><td><strong>£53.62</strong></td></tr>
+          <tr><td>60 m³</td><td>673 kWh</td><td>£53.66</td><td>£8.90</td><td><strong>£62.56</strong></td></tr>
+          <tr><td>70 m³</td><td>785 kWh</td><td>£62.60</td><td>£8.90</td><td><strong>£71.50</strong></td></tr>
+          <tr class="hl"><td>86 m³</td><td>965 kWh</td><td>£76.91</td><td>£8.90</td><td><strong>£85.81</strong></td></tr>
+          <tr><td>100 m³</td><td>1,122 kWh</td><td>£89.43</td><td>£8.90</td><td><strong>£98.33</strong></td></tr>
+          <tr><td>125 m³</td><td>1,403 kWh</td><td>£111.79</td><td>£8.90</td><td><strong>£120.69</strong></td></tr>
+          <tr><td>150 m³</td><td>1,683 kWh</td><td>£134.14</td><td>£8.90</td><td><strong>£143.05</strong></td></tr>
+          <tr class="hl"><td>200 m³</td><td>2,244 kWh</td><td>£178.86</td><td>£8.90</td><td><strong>£187.76</strong></td></tr>
+          <tr><td>250 m³</td><td>2,805 kWh</td><td>£223.57</td><td>£8.90</td><td><strong>£232.48</strong></td></tr>
         </tbody>
       </table>
     </div>
     <p style="font-size:0.78rem;color:var(--muted)">Based on CV 39.5 MJ/m³, VCF 1.02264, unit rate 7.97p/kWh and standing charge 29.68p/day (both incl. 5% VAT), 30-day month. For your exact bill use the <a href="#calculator">calculator above</a> with your actual rates and readings.</p>
 
-    <!-- REGIONAL CV TABLE -->
-    <h2>Calorific Value by UK Region</h2>
-    <p>Your calorific value affects your kWh calculation which in turn affects your bill. If you're entering meter readings into the calculator above, use your bill's stated CV for maximum accuracy. These regional figures help you verify whether your bill's CV is reasonable.</p>
+    <!-- CV TABLE -->
+    <h2>How Calorific Value Changes Your Bill</h2>
+    <p>Your calorific value affects the kWh figure and therefore the cost. The examples below use 86 m³ at 7.97p/kWh.</p>
 
     <div class="table-wrap">
       <table>
         <thead>
-          <tr><th>UK Region</th><th>CV Range (MJ/m³)</th><th>Band</th><th>1 m³ → kWh</th><th>Monthly bill diff vs avg</th></tr>
+          <tr><th>CV (MJ/m³)</th><th>1 m³ → kWh</th><th>Energy cost of 86 m³</th><th>Difference vs 39.5</th></tr>
         </thead>
         <tbody>
-          <tr class="hl"><td>🇬🇧 UK National Average</td><td>38.5 – 40.5</td><td><span class="cv-tag cv-avg">Average</span></td><td>10.94 – 11.50</td><td>Baseline</td></tr>
-          <tr><td>London & South East</td><td>39.0 – 41.5</td><td><span class="cv-tag cv-hi">Above Avg</span></td><td>11.08 – 11.79</td><td>−£0.97 – +£3.89</td></tr>
-          <tr><td>South West England</td><td>38.8 – 41.0</td><td><span class="cv-tag cv-avg">Average</span></td><td>11.02 – 11.65</td><td>−£1.36 – +£2.92</td></tr>
-          <tr><td>East Anglia & East Midlands</td><td>39.0 – 40.8</td><td><span class="cv-tag cv-avg">Average</span></td><td>11.08 – 11.59</td><td>−£0.97 – +£2.53</td></tr>
-          <tr><td>West Midlands</td><td>38.5 – 40.5</td><td><span class="cv-tag cv-avg">Average</span></td><td>10.94 – 11.50</td><td>Baseline</td></tr>
-          <tr><td>Yorkshire & Humber</td><td>38.0 – 40.2</td><td><span class="cv-tag cv-avg">Average</span></td><td>10.79 – 11.42</td><td>−£2.92 – +£1.36</td></tr>
-          <tr><td>North West England</td><td>37.8 – 40.0</td><td><span class="cv-tag cv-low">Below Avg</span></td><td>10.74 – 11.36</td><td>−£3.31 – +£0.97</td></tr>
-          <tr><td>North East England</td><td>37.5 – 39.8</td><td><span class="cv-tag cv-low">Below Avg</span></td><td>10.65 – 11.31</td><td>−£3.89 – +£0.58</td></tr>
-          <tr><td>Scotland (Central)</td><td>37.5 – 40.0</td><td><span class="cv-tag cv-low">Below Avg</span></td><td>10.65 – 11.36</td><td>−£3.89 – +£0.97</td></tr>
-          <tr><td>Scotland (North)</td><td>37.2 – 39.5</td><td><span class="cv-tag cv-low">Below Avg</span></td><td>10.57 – 11.22</td><td>−£4.48 – +£0.00</td></tr>
-          <tr><td>Wales</td><td>38.0 – 40.2</td><td><span class="cv-tag cv-avg">Average</span></td><td>10.79 – 11.42</td><td>−£2.92 – +£1.36</td></tr>
-          <tr><td>Northern Ireland</td><td>38.0 – 40.0</td><td><span class="cv-tag cv-avg">Average</span></td><td>10.79 – 11.36</td><td>−£2.92 – +£0.97</td></tr>
+          <tr><td>37.5</td><td>10.65</td><td>£73.01</td><td>−£3.89</td></tr>
+          <tr><td>38.5</td><td>10.94</td><td>£74.96</td><td>−£1.95</td></tr>
+          <tr><td>39.0</td><td>11.08</td><td>£75.93</td><td>−£0.97</td></tr>
+          <tr class="hl"><td>39.5 (common default)</td><td>11.22</td><td>£76.91</td><td>Baseline</td></tr>
+          <tr><td>40.0</td><td>11.36</td><td>£77.88</td><td>+£0.97</td></tr>
+          <tr><td>40.5</td><td>11.50</td><td>£78.86</td><td>+£1.95</td></tr>
+          <tr><td>41.0</td><td>11.65</td><td>£79.83</td><td>+£2.92</td></tr>
+          <tr><td>43.0</td><td>12.21</td><td>£83.72</td><td>+£6.81</td></tr>
         </tbody>
       </table>
     </div>
-    <p style="font-size:0.78rem;color:var(--muted)">Monthly bill difference vs national average calculated on 86 m³ usage at 7.97p/kWh. Source: <a href="https://www.nationalgrid.com/gas-transmission" target="_blank" rel="noopener">National Grid Gas Transmission</a>. Always use your bill's stated CV for exact calculations.</p>
+    <p style="font-size:0.78rem;color:var(--muted)">Energy cost only, including VAT, excluding standing charge. These are example calorific values, not regional averages. The figure applied to your bill depends on your gas distribution zone and changes over time, so use the one printed on your bill.</p>
 
     <!-- AD: Second in-article -->
     <div class="ad-slot ad-inline">
@@ -705,7 +698,7 @@
     <p>The <a href="https://www.ofgem.gov.uk/check-if-energy-price-cap-affects-you" target="_blank" rel="noopener">Ofgem price cap</a> is a limit on the unit rate and standing charge that energy suppliers can charge customers on default tariffs — it does not cap your total bill, just the rate per kWh. If you use more gas, you pay more, but you can never be charged more than the capped rate per unit. The cap is reviewed every quarter (January, April, July, October) and adjusted based on wholesale gas prices. Fixed-rate tariffs may be above or below the price cap — always compare the pence per kWh rate directly, not the "average annual bill" headline figure.</p>
 
     <h3>Why Does My Gas Bill Vary So Much Between Months?</h3>
-    <p>Gas consumption is highly seasonal. A typical UK 3-bed house might use 20–30 m³/month in summer (mostly hot water and cooking) but 150–200 m³/month in a cold January (central heating). Since the standing charge is fixed regardless of usage, the percentage of your bill that is standing charge varies from nearly 30% in summer to under 5% in a cold winter month. The <a href="/gas-usage-calculator">gas usage calculator</a> helps you track seasonal patterns and project annual consumption from any billing period.</p>
+    <p>Gas use is highly seasonal because most of it goes on heating. The standing charge stays the same every day, so it makes up a much larger share of the bill in summer than in a cold winter month. The <a href="/gas-usage-calculator">gas usage calculator</a> helps you project annual consumption from any billing period.</p>
 
     <h3>Direct Debit vs Quarterly Billing</h3>
     <p>Most UK households pay for gas by monthly direct debit — a fixed monthly amount calculated by your supplier based on estimated annual usage. At the end of the year (or when you switch supplier), the account is reconciled: if you used less than estimated you receive a credit; if more, you owe the difference. Our calculator works for both billing styles — for direct debit verification, use 30 days as your billing period and compare to your monthly direct debit amount. For quarterly billing, enter 90–92 days.</p>
@@ -713,11 +706,11 @@
     <h3>How to Reduce Your Gas Bill</h3>
     <ul>
       <li><strong>Get a smart meter</strong> — eliminates estimated bills and gives you real-time usage data</li>
-      <li><strong>Lower your boiler flow temperature</strong> — reducing from 80°C to 60°C can cut heating costs by 6–8%</li>
-      <li><strong>Improve insulation</strong> — loft and wall insulation are the highest-impact upgrades</li>
-      <li><strong>Service your boiler annually</strong> — an inefficient boiler uses up to 15% more gas</li>
+      <li><strong>Turn the thermostat down</strong> — the Energy Saving Trust estimates about £120 a year in Great Britain for going from 22°C to 21°C</li>
+      <li><strong>Insulate</strong> — its estimates are about £190 a year for insulating an empty loft and £200 for cavity walls; see the <a href="/gas-usage-calculator">usage calculator tips</a></li>
+      <li><strong>Service your boiler regularly</strong> — use a Gas Safe registered engineer</li>
       <li><strong>Compare tariffs regularly</strong> — use Ofgem's <a href="https://www.ofgem.gov.uk/information-for-household-consumers/energy-bills/energy-price-cap" target="_blank" rel="noopener">price comparison guidance</a> to find deals below the price cap</li>
-      <li><strong>Check for benefit entitlements</strong> — the Warm Home Discount (£150 off annual bill) and Winter Fuel Payment may apply</li>
+      <li><strong>Check for benefit entitlements</strong> — the Warm Home Discount and Winter Fuel Payment may apply</li>
     </ul>
 
     <h3>Gas Bill Calculation for British Gas Customers</h3>
@@ -732,7 +725,7 @@
       </details>
       <details>
         <summary>What is the Ofgem price cap for gas in 2026?</summary>
-        <div class="faq-ans">Ofgem's price cap for 1 October to 31 December 2026 averages 7.97p per kWh with a 29.68p daily standing charge (Direct Debit, including 5% VAT). At 11,500 kWh a year that is about <strong>£1,025</strong>. Check <a href="https://www.ofgem.gov.uk/energy-price-cap" target="_blank" rel="noopener">Ofgem</a> for your region.</div>
+        <div class="faq-ans">Ofgem's price cap for 1 October to 31 December 2026 averages 7.97p per kWh with a 29.68p daily standing charge (Direct Debit, including 5% VAT). At 9,500 kWh a year that is about <strong>£865</strong>. Check <a href="https://www.ofgem.gov.uk/energy-price-cap" target="_blank" rel="noopener">Ofgem</a> for your region.</div>
       </details>
       <details>
         <summary>What is a standing charge on a gas bill?</summary>
@@ -740,7 +733,7 @@
       </details>
       <details>
         <summary>How much VAT is charged on a UK gas bill?</summary>
-        <div class="faq-ans">Domestic household gas is charged at <strong>5% VAT</strong> (reduced rate). This applies to both the energy charge and the standing charge. For a household paying £85/month, VAT is about £4 of that. Business and commercial gas customers pay <strong>20% standard rate VAT</strong>. Select the correct VAT rate in the calculator above — if you're a household, use 5%.</div>
+        <div class="faq-ans">Domestic household gas is charged at <strong>5% VAT</strong> (reduced rate). This applies to both the energy charge and the standing charge. For a household paying £72/month, VAT is about £3.40 of that. Business and commercial gas customers pay <strong>20% standard rate VAT</strong>. Select the correct VAT rate in the calculator above — if you're a household, use 5%.</div>
       </details>
       <details>
         <summary>Why is my gas bill higher than expected?</summary>
@@ -756,7 +749,7 @@
       </details>
       <details>
         <summary>What is the average UK gas bill per month in 2026?</summary>
-        <div class="faq-ans">At cap rates, 11,500 kWh a year costs about £1,025, or £85 a month averaged across the year, including standing charge and VAT. Winter months cost more and summer months less.</div>
+        <div class="faq-ans">At Oct–Dec 2026 cap rates, Ofgem's medium use of 9,500 kWh a year costs about <strong>£865 a year, or £72 a month</strong> averaged over 12 months, including standing charge and VAT. Winter months cost more and summer months less.</div>
       </details>
     </div>
 
@@ -785,8 +778,8 @@
       <div class="s-row"><span>30 days standing</span><span class="s-val">£8.90</span></div>
       <div class="s-row"><span>Annual standing</span><span class="s-val">£108.33</span></div>
       <div class="s-row"><span>VAT (domestic)</span><span class="s-val">5%</span></div>
-      <div class="s-row"><span>Monthly avg (11,500 kWh/yr)</span><span class="s-val">~£85</span></div>
-      <div class="s-row"><span>Annual (11,500 kWh)</span><span class="s-val">~£1,025</span></div>
+      <div class="s-row"><span>Monthly avg (9,500 kWh/yr)</span><span class="s-val">~£72</span></div>
+      <div class="s-row"><span>Annual (9,500 kWh)</span><span class="s-val">~£865</span></div>
     </div>
 
     <div class="sb-box">
@@ -822,63 +815,64 @@
   </aside>
 </div>
 
-<!-- AUTHORITY STRIP -->
-<div class="auth-strip">
-  <div class="auth-inner">
-    <span class="auth-lbl">Verified References:</span>
+
+<!-- FOOTER -->
+<div class="authority-strip">
+  <div class="authority-inner">
+    <span class="authority-label">Trusted References:</span>
     <a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem.gov.uk</a>
-    <a href="https://www.gov.uk" target="_blank" rel="noopener">GOV.UK</a>
-    <a href="https://www.britishgas.co.uk" target="_blank" rel="noopener">British Gas</a>
-    <a href="https://octopus.energy" target="_blank" rel="noopener">Octopus Energy</a>
-    <a href="https://www.nationalgrid.com" target="_blank" rel="noopener">National Grid</a>
-    <a href="https://www.edfenergy.com" target="_blank" rel="noopener">EDF Energy</a>
+    <a href="https://www.gov.uk/guidance/gas-and-electricity-meters" target="_blank" rel="noopener">GOV.UK Gas Meters</a>
+    <a href="https://www.britishgas.co.uk/energy/guides/gas-meter-reading.html" target="_blank" rel="noopener">British Gas Guide</a>
+    <a href="https://octopus.energy/help-and-faqs/categories/bills-and-statements/understanding-your-bill/" target="_blank" rel="noopener">Octopus Energy Help</a>
+    <a href="https://www.nationalgrid.com/gas-transmission" target="_blank" rel="noopener">National Grid Gas</a>
   </div>
 </div>
 
 <!-- FOOTER -->
-<footer>
+<footer class="site-footer">
   <div class="footer-grid">
-    <div class="fc">
+    <div class="footer-col">
       <span class="footer-logo">⚡ Energy<span>Converter</span></span>
-      <p>Free UK gas bill and unit conversion calculators. All calculations use Ofgem-mandated formulas and current price cap rates. Updated quarterly. No signup, no data stored.</p>
-      <p style="margin-top:12px;font-size:0.76rem;color:rgba(255,255,255,0.25)">⚠️ For estimation purposes only. Not affiliated with Ofgem or any energy supplier. Always verify with your bill.</p>
+      <p>Free UK gas unit conversion calculators. All tools use the Ofgem-mandated formula used by every UK energy supplier. No signup required.</p>
+      <p style="margin-top:10px;font-size:0.78rem">⚠️ For estimation purposes only. Always verify against your energy bill.</p>
     </div>
-    <div class="fc">
+    <div class="footer-col">
       <h5>Gas Calculators</h5>
       <ul>
         <li><a href="/gas-m3-to-kwh-calculator">M3 to kWh Calculator</a></li>
         <li><a href="/gas-kwh-to-m3-calculator">kWh to M3 Calculator</a></li>
         <li><a href="/gas-units-to-kwh-calculator">Gas Units to kWh</a></li>
-        <li><a href="/gas-bill-calculator-uk">Gas Bill Calculator UK</a></li>
+        <li><a href="/gas-bill-calculator-uk">Gas Bill Calculator</a></li>
         <li><a href="/gas-usage-calculator">Gas Usage Calculator</a></li>
         <li><a href="/gas-price-per-m3-uk">Gas Price Per M3</a></li>
       </ul>
     </div>
-    <div class="fc">
-                <h5>Energy Converters</h5>
-          <ul>
-            <li><a href="/therms-to-kwh">Therms to kWh</a></li>
-            <li><a href="/kwh-to-therms">kWh to Therms</a></li>
-            <li><a href="/mmbtu-to-m3-calculator">MMBTU to M3</a></li>
-            <li><a href="/btu-to-m3-converter">BTU to M3</a></li>
-            <li><a href="/cubic-feet-to-kwh-gas">Cubic Feet to kWh</a></li>
-            <li><a href="/kw-to-m3-hr-gas">kW to M3/hr</a></li>
-          </ul>
-        </div>
-        <div class="fc">
-          <h5>Guides & Info</h5>
-          <ul>
-            <li><a href="/how-to-convert-gas-units-to-kwh">How to Convert Guide</a></li>
-            <li><a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem Official ↗</a></li>
-            <li><a href="https://www.gov.uk/guidance/gas-and-electricity-meters" target="_blank" rel="noopener">GOV.UK Meters ↗</a></li>
-            <li><a href="/">← Back to Homepage</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        © 2026 EnergyConverter.netlify.app &nbsp;·&nbsp; Gas Bill Calculator UK &nbsp;·&nbsp; Ofgem 2026 Rates &nbsp;·&nbsp; Free Gas Cost Estimator
-      </div>
-    </footer>
+    <div class="footer-col">
+      <h5>Energy Converters</h5>
+      <ul>
+        <li><a href="/therms-to-kwh">Therms to kWh</a></li>
+        <li><a href="/kwh-to-therms">kWh to Therms</a></li>
+        <li><a href="/mmbtu-to-m3-calculator">MMBTU to M3</a></li>
+        <li><a href="/btu-to-m3-converter">BTU to M3</a></li>
+        <li><a href="/cubic-feet-to-kwh-gas">Cubic Feet to kWh</a></li>
+        <li><a href="/kw-to-m3-hr-gas">kW to M3/hr</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Guides</h5>
+      <ul>
+        <li><a href="/how-to-convert-gas-units-to-kwh">How to Convert Gas Units</a></li>
+        <li><a href="/cookie-policy">Cookie Policy</a></li>
+        <li><button type="button" class="footer-link-btn" data-cookie-settings>Cookie settings</button></li>
+        <li><a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem Official ↗</a></li>
+        <li><a href="https://www.gov.uk/guidance/gas-and-electricity-meters" target="_blank" rel="noopener">GOV.UK Meters ↗</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © 2026 EnergyConverter.netlify.app — Free UK Gas Unit Conversion Tools. For estimation purposes only. Not affiliated with Ofgem, British Gas, or any energy supplier.
+  </div>
+</footer>
 
     <!-- JAVASCRIPT -->
     <script>
@@ -990,16 +984,13 @@
       }
 
       // ── Mobile Nav ────────────────────────────────────────────
-      document.getElementById('hamburger').addEventListener('click', () => {
-        document.getElementById('main-nav').classList.toggle('open');
-      });
 
       // ── AdSense Init ──────────────────────────────────────────
       (adsbygoogle = window.adsbygoogle || []).push({});
     </script>
 
     <!-- AdSense Script — replace with your publisher ID -->
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
 
-  </body>
+  <script src="/site-chrome.js" defer></script>
+</body>
 </html>

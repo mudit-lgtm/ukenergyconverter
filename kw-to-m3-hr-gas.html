@@ -124,16 +124,16 @@
       --radius:10px;--shadow:0 2px 12px rgba(0,0,0,0.07)
     }
     body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;font-size:16px}
-    header{background:var(--primary);position:sticky;top:0;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,0.2)}
-    .header-inner{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;height:62px}
-    .logo{font-family:'Poppins',sans-serif;font-weight:800;font-size:1.25rem;color:#fff;text-decoration:none}
-    .logo span{color:var(--amber)}
-    nav{display:flex;gap:6px;align-items:center}
-    nav a{color:rgba(255,255,255,0.85);text-decoration:none;font-size:0.88rem;font-weight:500;padding:6px 12px;border-radius:6px;transition:background 0.2s}
-    nav a:hover,nav a.active{background:rgba(255,255,255,0.12);color:#fff}
-    nav a.cta-nav{background:var(--indigo-lt);color:#fff;font-weight:600}
-    .hamburger{display:none;cursor:pointer;flex-direction:column;gap:5px}
-    .hamburger span{width:24px;height:2px;background:#fff;border-radius:2px}
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     .breadcrumb{background:#f0efea;border-bottom:1px solid var(--border);padding:10px 20px}
     .breadcrumb-inner{max-width:1200px;margin:0 auto;font-size:0.8rem;color:var(--muted);display:flex;align-items:center;gap:6px;flex-wrap:wrap}
     .breadcrumb-inner a{color:var(--indigo-lt);text-decoration:none;font-weight:500}
@@ -365,58 +365,58 @@
     .sb-cta a.s-ghost{background:rgba(255,255,255,0.1)}
     .sb-cta a.s-ghost:hover{background:rgba(255,255,255,0.18)}
 
-    /* FOOTER */
-    .auth-strip{background:var(--primary);padding:18px 20px}
-    .auth-inner{max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-    .auth-lbl{color:rgba(255,255,255,0.4);font-size:0.74rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em}
-    .auth-inner a{color:rgba(255,255,255,0.65);font-size:0.8rem;text-decoration:none;border:1px solid rgba(255,255,255,0.18);padding:4px 12px;border-radius:20px;transition:0.2s}
-    .auth-inner a:hover{background:rgba(255,255,255,0.1);color:#fff}
-    footer{background:#111120;color:rgba(255,255,255,0.6)}
-    .footer-grid{max-width:1200px;margin:0 auto;padding:48px 20px 32px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:36px}
-    .fc h5{font-family:'Poppins',sans-serif;color:rgba(255,255,255,0.85);font-size:0.82rem;font-weight:700;margin-bottom:14px;text-transform:uppercase;letter-spacing:0.06em}
-    .fc p{font-size:0.8rem;line-height:1.65;color:rgba(255,255,255,0.4)}
-    .fc ul{list-style:none;display:flex;flex-direction:column;gap:8px}
-    .fc ul a{color:rgba(255,255,255,0.55);text-decoration:none;font-size:0.82rem;transition:color 0.2s}
-    .fc ul a:hover{color:var(--amber)}
-    .footer-logo{font-family:'Poppins',sans-serif;font-size:1.15rem;font-weight:800;color:#fff;margin-bottom:10px;display:block}
-    .footer-logo span{color:var(--amber)}
-    .footer-bottom{border-top:1px solid rgba(255,255,255,0.08);padding:18px 20px;text-align:center;font-size:0.76rem;color:rgba(255,255,255,0.28);max-width:1200px;margin:0 auto}
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
 
-    @media(max-width:1000px){
+    @media(max-width:1000px) {
       .hero-inner,.content-wrap{grid-template-columns:1fr;gap:24px}
       .sidebar{position:static}
       .equiv-grid,.appliance-grid{grid-template-columns:1fr 1fr}
       .meter-visual,.ex-grid{grid-template-columns:1fr 1fr}
       .result-grid{grid-template-columns:1fr 1fr}
-      .footer-grid{grid-template-columns:1fr 1fr}
+      
     }
-    @media(max-width:640px){
+    @media(max-width:640px) {
       .equiv-grid,.appliance-grid{grid-template-columns:1fr 1fr}
       .meter-visual,.ex-grid{grid-template-columns:1fr}
       .result-grid{grid-template-columns:1fr 1fr}
       .result-banner{grid-template-columns:1fr}
       .form-row.triple{grid-template-columns:1fr 1fr}
-      nav{display:none;flex-direction:column;position:absolute;top:62px;left:0;right:0;background:var(--primary);padding:12px 20px;gap:4px}
-      nav.open{display:flex}
-      .hamburger{display:flex}
-      .footer-grid{grid-template-columns:1fr}
+      
+      
+      
+      
     }
   </style>
+  <link rel="stylesheet" href="/site-chrome.css">
 </head>
 <body>
 
-<header>
+<header class="site-header">
   <div class="header-inner">
     <a href="/" class="logo">⚡ Energy<span>Converter</span></a>
-    <nav id="main-nav">
-      <a href="/">Home</a>
-      <a href="/gas-m3-to-kwh-calculator">M3 → kWh</a>
-      <a href="/btu-to-m3-converter">BTU → M3</a>
-      <a href="/mmbtu-to-m3-calculator">MMBTU → M3</a>
-      <a href="/kw-to-m3-hr-gas" class="active">kW → M3/hr</a>
-      <a href="/#calculators" class="cta-nav">All Tools →</a>
+    <nav id="site-nav" aria-label="Main">
+      <a href="/gas-m3-to-kwh-calculator">M3 to kWh</a>
+      <a href="/gas-bill-calculator-uk">Bill Calc</a>
+      <a href="/gas-usage-calculator">Usage Calc</a>
+      <a href="/how-to-convert-gas-units-to-kwh">How-To Guide</a>
+      <a href="/gas-m3-to-kwh-calculator" class="cta-nav">Use Calculator →</a>
     </nav>
-    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    <button type="button" class="hamburger" aria-label="Menu" aria-controls="site-nav" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </header>
 
@@ -521,7 +521,7 @@
         <div class="form-group">
           <label>Calorific Value <span class="badge badge-gray">MJ/m³</span></label>
           <input type="number" id="cv" value="39.5" min="30" max="55" step="0.1">
-          <span class="fn">UK avg 39.5 · LNG 42–48</span>
+          <span class="fn">UK avg 39.5 · LNG often higher</span>
         </div>
         <div class="form-group">
           <label>Vol. Correction <span class="badge badge-gray">VCF</span></label>
@@ -540,12 +540,12 @@
         <div class="form-group">
           <label>Gas Source <span class="badge badge-gray">CV preset</span></label>
           <select id="cv-preset" onchange="applyPreset()">
-            <option value="">— Set CV by source —</option>
-            <option value="38.5">UK North (38.5)</option>
-            <option value="39.5">UK Avg (39.5)</option>
-            <option value="40.5">UK South (40.5)</option>
-            <option value="42.0">Qatar LNG (42.0)</option>
-            <option value="46.0">USA LNG (46.0)</option>
+            <option value="">— Set an example CV —</option>
+            <option value="38.5">Lower example (38.5)</option>
+            <option value="39.5">Common default (39.5)</option>
+            <option value="40.5">Higher example (40.5)</option>
+            <option value="42.0">Higher-CV example (42.0)</option>
+            <option value="46.0">Higher-CV example (46.0)</option>
           </select>
         </div>
       </div>
@@ -761,9 +761,9 @@ U6 meter capacity = 6.0 m³/hr  ✓ Adequate
       </div>
       <div class="ex-card">
         <div class="ex-label">Commercial 100 kW</div>
-        <div class="ex-input">100 kW input · LNG CV 42.0</div>
-        <div class="ex-result">8.364 m³/hr</div>
-        <div class="ex-calc">100 × 3.6 ÷ (42.0 × 1.02264)<br>= 360 ÷ 42.95<br>= 8.384 m³/hr</div>
+        <div class="ex-input">100 kW input · CV 42.0</div>
+        <div class="ex-result">8.382 m³/hr</div>
+        <div class="ex-calc">100 × 3.6 ÷ (42.0 × 1.02264)<br>= 360 ÷ 42.95<br>= 8.382 m³/hr</div>
       </div>
       <div class="ex-card">
         <div class="ex-label">Reverse: M3/hr → kW</div>
@@ -785,7 +785,7 @@ U6 meter capacity = 6.0 m³/hr  ✓ Adequate
     <div class="appliance-grid">
       <div class="ap-card boiler"><div class="ap-type">18 kW Combi</div><div class="ap-kw">19.57 kW input</div><div class="ap-m3">1.743 m³/hr</div><div class="ap-note">Studio / 1-bed flat</div></div>
       <div class="ap-card boiler"><div class="ap-type">24 kW Combi</div><div class="ap-kw">26.09 kW input</div><div class="ap-m3">2.326 m³/hr</div><div class="ap-note">1–2 bed flat</div></div>
-      <div class="ap-card boiler"><div class="ap-type">30 kW Combi</div><div class="ap-kw">32.61 kW input</div><div class="ap-m3">2.906 m³/hr</div><div class="ap-note">3-bed house (UK avg)</div></div>
+      <div class="ap-card boiler"><div class="ap-type">30 kW Combi</div><div class="ap-kw">32.61 kW input</div><div class="ap-m3">2.906 m³/hr</div><div class="ap-note">3-bed house</div></div>
       <div class="ap-card boiler"><div class="ap-type">35 kW System</div><div class="ap-kw">38.46 kW input</div><div class="ap-m3">3.428 m³/hr</div><div class="ap-note">4-bed house</div></div>
       <div class="ap-card hob"><div class="ap-type">Gas Hob (4-burner)</div><div class="ap-kw">3.0 kW input</div><div class="ap-m3">0.267 m³/hr</div><div class="ap-note">All burners full</div></div>
       <div class="ap-card hob"><div class="ap-type">Gas Range Cooker</div><div class="ap-kw">5.0 kW input</div><div class="ap-m3">0.446 m³/hr</div><div class="ap-note">All burners + oven</div></div>
@@ -862,7 +862,7 @@ U6 meter capacity = 6.0 m³/hr  ✓ Adequate
             <th>M3/hr (CV 39.5)</th>
             <th>M3/hr (CV 38.5)</th>
             <th>M3/hr (CV 40.5)</th>
-            <th>M3/hr (CV 42.0 LNG)</th>
+            <th>M3/hr (CV 42.0)</th>
             <th>kWh/hr consumed</th>
           </tr>
         </thead>
@@ -908,43 +908,30 @@ U6 meter capacity = 6.0 m³/hr  ✓ Adequate
       </div>
     </div>
 
-    <!-- REGIONAL CV TABLE -->
-    <h2>kW to M3/hr by UK Region & CV 2026</h2>
-    <p>Because calorific value varies by region and gas source, the same kW input generates a different m³/hr demand across the UK. For a 30 kW combi boiler input, the difference between Scotland's lower CV gas and South East pipeline gas is approximately 5% — significant for precise commercial pipe sizing but typically within safety margins for domestic work. Use the actual CV from your gas contract or Xoserve for critical engineering calculations.</p>
+    <!-- CV TABLE -->
+    <h2>kW to M3/hr by Calorific Value 2026</h2>
+    <p>The same kW input needs a different gas flow depending on calorific value. For critical engineering work, use the value from your gas contract or supplier.</p>
 
     <div class="table-wrap">
       <table>
         <thead>
-          <tr>
-            <th>UK Region / Gas Source</th>
-            <th>CV (MJ/m³)</th>
-            <th>Band</th>
-            <th>m³/hr per kW</th>
-            <th>30 kW → m³/hr</th>
-            <th>32.6 kW → m³/hr</th>
-            <th>100 kW → m³/hr</th>
-          </tr>
+          <tr><th>CV (MJ/m³)</th><th>m³/hr per kW</th><th>30 kW → m³/hr</th><th>32.6 kW → m³/hr</th><th>100 kW → m³/hr</th></tr>
         </thead>
         <tbody>
-          <tr><td>UK North East England</td><td>37.5</td><td><span class="cv-tag cv-low">Low</span></td><td>0.09389 m³/hr/kW</td><td>2.817 m³/hr</td><td>3.061 m³/hr</td><td>9.389 m³/hr</td></tr>
-          <tr><td>Scotland</td><td>38.0</td><td><span class="cv-tag cv-low">Below Avg</span></td><td>0.09264 m³/hr/kW</td><td>2.779 m³/hr</td><td>3.020 m³/hr</td><td>9.264 m³/hr</td></tr>
-          <tr><td>North West England</td><td>38.5</td><td><span class="cv-tag cv-low">Below Avg</span></td><td>0.09139 m³/hr/kW</td><td>2.742 m³/hr</td><td>2.979 m³/hr</td><td>9.139 m³/hr</td></tr>
-          <tr><td>Yorkshire & Humber</td><td>39.0</td><td><span class="cv-tag cv-avg">Average</span></td><td>0.09021 m³/hr/kW</td><td>2.706 m³/hr</td><td>2.941 m³/hr</td><td>9.021 m³/hr</td></tr>
-          <tr><td>Wales</td><td>39.0</td><td><span class="cv-tag cv-avg">Average</span></td><td>0.09021 m³/hr/kW</td><td>2.706 m³/hr</td><td>2.941 m³/hr</td><td>9.021 m³/hr</td></tr>
-          <tr class="hl"><td>🇬🇧 UK National Average</td><td>39.5</td><td><span class="cv-tag cv-avg">Avg</span></td><td>0.08912 m³/hr/kW</td><td>2.674 m³/hr</td><td>2.905 m³/hr</td><td>8.912 m³/hr</td></tr>
-          <tr><td>East Midlands</td><td>39.8</td><td><span class="cv-tag cv-avg">Average</span></td><td>0.08845 m³/hr/kW</td><td>2.654 m³/hr</td><td>2.883 m³/hr</td><td>8.845 m³/hr</td></tr>
-          <tr><td>South West England</td><td>40.0</td><td><span class="cv-tag cv-avg">Average</span></td><td>0.08800 m³/hr/kW</td><td>2.640 m³/hr</td><td>2.869 m³/hr</td><td>8.800 m³/hr</td></tr>
-          <tr><td>West Midlands</td><td>40.2</td><td><span class="cv-tag cv-avg">Above Avg</span></td><td>0.08756 m³/hr/kW</td><td>2.627 m³/hr</td><td>2.855 m³/hr</td><td>8.756 m³/hr</td></tr>
-          <tr><td>London & South East</td><td>40.5</td><td><span class="cv-tag cv-hi">Above Avg</span></td><td>0.08696 m³/hr/kW</td><td>2.609 m³/hr</td><td>2.834 m³/hr</td><td>8.696 m³/hr</td></tr>
-          <tr><td>East of England</td><td>41.0</td><td><span class="cv-tag cv-hi">High</span></td><td>0.08590 m³/hr/kW</td><td>2.577 m³/hr</td><td>2.800 m³/hr</td><td>8.590 m³/hr</td></tr>
-          <tr><td>Norway / North Sea Pipeline</td><td>41.5</td><td><span class="cv-tag cv-hi">High</span></td><td>0.08485 m³/hr/kW</td><td>2.546 m³/hr</td><td>2.766 m³/hr</td><td>8.485 m³/hr</td></tr>
-          <tr><td>Qatar LNG (Qatargas)</td><td>42.0</td><td><span class="cv-tag cv-lng">LNG</span></td><td>0.08381 m³/hr/kW</td><td>2.514 m³/hr</td><td>2.732 m³/hr</td><td>8.381 m³/hr</td></tr>
-          <tr><td>Australia LNG</td><td>44.5</td><td><span class="cv-tag cv-lng">LNG</span></td><td>0.07916 m³/hr/kW</td><td>2.375 m³/hr</td><td>2.581 m³/hr</td><td>7.916 m³/hr</td></tr>
-          <tr><td>USA Sabine Pass LNG</td><td>46.0</td><td><span class="cv-tag cv-lng">LNG</span></td><td>0.07653 m³/hr/kW</td><td>2.296 m³/hr</td><td>2.495 m³/hr</td><td>7.653 m³/hr</td></tr>
+          <tr><td>37.5</td><td>0.09387</td><td>2.816</td><td>3.060</td><td>9.387</td></tr>
+          <tr><td>38.5</td><td>0.09144</td><td>2.743</td><td>2.981</td><td>9.144</td></tr>
+          <tr><td>39.0</td><td>0.09026</td><td>2.708</td><td>2.943</td><td>9.026</td></tr>
+          <tr class="hl"><td>39.5 (common default)</td><td>0.08912</td><td>2.674</td><td>2.905</td><td>8.912</td></tr>
+          <tr><td>40.0</td><td>0.08801</td><td>2.640</td><td>2.869</td><td>8.801</td></tr>
+          <tr><td>40.5</td><td>0.08692</td><td>2.608</td><td>2.834</td><td>8.692</td></tr>
+          <tr><td>41.0</td><td>0.08586</td><td>2.576</td><td>2.799</td><td>8.586</td></tr>
+          <tr><td>42.0</td><td>0.08382</td><td>2.515</td><td>2.732</td><td>8.382</td></tr>
+          <tr><td>44.0</td><td>0.08001</td><td>2.400</td><td>2.608</td><td>8.001</td></tr>
+          <tr><td>46.0</td><td>0.07653</td><td>2.296</td><td>2.495</td><td>7.653</td></tr>
         </tbody>
       </table>
     </div>
-    <p style="font-size:0.78rem;color:var(--muted)">m³/hr per kW = 3.6 ÷ (CV × 1.02264). 30 kW column = direct input kW (100% efficiency). 32.6 kW column = 30 kW output ÷ 0.92 efficiency. Source: Xoserve, GIIGNL, National Grid 2026. CVs update quarterly — use contract CV for commercial engineering.</p>
+    <p style="font-size:0.78rem;color:var(--muted)">Example calorific values. m³/hr per kW = 3.6 ÷ (CV × 1.02264). The 32.6 kW column is a 30 kW output boiler at 92% efficiency.</p>
 
     <!-- FAQ -->
     <h2>Frequently Asked Questions</h2>
@@ -1052,66 +1039,66 @@ U6 meter capacity = 6.0 m³/hr  ✓ Adequate
   </aside>
 </div>
 
-<div class="auth-strip">
-  <div class="auth-inner">
-    <span class="auth-lbl">References:</span>
-    <a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem</a>
-    <a href="https://www.xoserve.com" target="_blank" rel="noopener">Xoserve CV Data</a>
-    <a href="https://www.gassaferegister.co.uk" target="_blank" rel="noopener">Gas Safe Register</a>
-    <a href="https://www.hse.gov.uk/gas" target="_blank" rel="noopener">HSE Gas Safety</a>
-    <a href="https://www.igem.org.uk" target="_blank" rel="noopener">IGEM Standards</a>
-    <a href="https://www.nationalgrid.com" target="_blank" rel="noopener">National Grid</a>
+
+<div class="authority-strip">
+  <div class="authority-inner">
+    <span class="authority-label">Trusted References:</span>
+    <a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem.gov.uk</a>
+    <a href="https://www.gov.uk/guidance/gas-and-electricity-meters" target="_blank" rel="noopener">GOV.UK Gas Meters</a>
+    <a href="https://www.britishgas.co.uk/energy/guides/gas-meter-reading.html" target="_blank" rel="noopener">British Gas Guide</a>
+    <a href="https://octopus.energy/help-and-faqs/categories/bills-and-statements/understanding-your-bill/" target="_blank" rel="noopener">Octopus Energy Help</a>
+    <a href="https://www.nationalgrid.com/gas-transmission" target="_blank" rel="noopener">National Grid Gas</a>
   </div>
 </div>
 
-<footer>
+<!-- FOOTER -->
+<footer class="site-footer">
   <div class="footer-grid">
-    <div class="fc">
+    <div class="footer-col">
       <span class="footer-logo">⚡ Energy<span>Converter</span></span>
-      <p>Free UK gas and energy unit converters. kW to m³/hr conversion uses Ofgem VCF 1.02264 with user-specified calorific value and boiler efficiency. Includes gas meter capacity reference and appliance demand guide for UK Gas Safe engineers and installers. Updated 2026.</p>
-      <p style="margin-top:12px;font-size:0.76rem;color:rgba(255,255,255,0.25)">⚠️ For reference and estimation purposes only. This tool does not replace a full BS 6891 pressure drop calculation or Gas Safe registered engineer assessment. Pipe and meter sizing must comply with current Gas Safety (Installation and Use) Regulations 1998 and applicable British Standards. Not affiliated with Ofgem, Gas Safe Register or any energy supplier.</p>
+      <p>Free UK gas unit conversion calculators. All tools use the Ofgem-mandated formula used by every UK energy supplier. No signup required.</p>
+      <p style="margin-top:10px;font-size:0.78rem">⚠️ For estimation purposes only. Always verify against your energy bill.</p>
     </div>
-    <div class="fc">
+    <div class="footer-col">
       <h5>Gas Calculators</h5>
       <ul>
-        <li><a href="/gas-m3-to-kwh-calculator">M3 to kWh</a></li>
-        <li><a href="/gas-kwh-to-m3-calculator">kWh to M3</a></li>
-        <li><a href="/gas-units-to-kwh-calculator">Units to kWh</a></li>
-        <li><a href="/gas-bill-calculator-uk">Gas Bill Calc</a></li>
-        <li><a href="/gas-usage-calculator">Usage Calc</a></li>
-        <li><a href="/gas-price-per-m3-uk">Price Per M3</a></li>
+        <li><a href="/gas-m3-to-kwh-calculator">M3 to kWh Calculator</a></li>
+        <li><a href="/gas-kwh-to-m3-calculator">kWh to M3 Calculator</a></li>
+        <li><a href="/gas-units-to-kwh-calculator">Gas Units to kWh</a></li>
+        <li><a href="/gas-bill-calculator-uk">Gas Bill Calculator</a></li>
+        <li><a href="/gas-usage-calculator">Gas Usage Calculator</a></li>
+        <li><a href="/gas-price-per-m3-uk">Gas Price Per M3</a></li>
       </ul>
     </div>
-    <div class="fc">
+    <div class="footer-col">
       <h5>Energy Converters</h5>
       <ul>
-        <li><a href="/btu-to-m3-converter">BTU to M3</a></li>
-        <li><a href="/mmbtu-to-m3-calculator">MMBTU to M3</a></li>
         <li><a href="/therms-to-kwh">Therms to kWh</a></li>
         <li><a href="/kwh-to-therms">kWh to Therms</a></li>
+        <li><a href="/mmbtu-to-m3-calculator">MMBTU to M3</a></li>
+        <li><a href="/btu-to-m3-converter">BTU to M3</a></li>
+        <li><a href="/cubic-feet-to-kwh-gas">Cubic Feet to kWh</a></li>
         <li><a href="/kw-to-m3-hr-gas">kW to M3/hr</a></li>
-        <li><a href="/cubic-feet-to-kwh-gas">ft³ to kWh</a></li>
       </ul>
     </div>
-    <div class="fc">
-      <h5>Guides & Links</h5>
+    <div class="footer-col">
+      <h5>Guides</h5>
       <ul>
-        <li><a href="/how-to-convert-gas-units-to-kwh">How-To Guide</a></li>
-        <li><a href="https://www.gassaferegister.co.uk" target="_blank" rel="noopener">Gas Safe Register ↗</a></li>
-        <li><a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem ↗</a></li>
-        <li><a href="https://www.hse.gov.uk/gas" target="_blank" rel="noopener">HSE Gas Safety ↗</a></li>
-        <li><a href="/">← Homepage</a></li>
+        <li><a href="/how-to-convert-gas-units-to-kwh">How to Convert Gas Units</a></li>
+        <li><a href="/cookie-policy">Cookie Policy</a></li>
+        <li><button type="button" class="footer-link-btn" data-cookie-settings>Cookie settings</button></li>
+        <li><a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem Official ↗</a></li>
+        <li><a href="https://www.gov.uk/guidance/gas-and-electricity-meters" target="_blank" rel="noopener">GOV.UK Meters ↗</a></li>
       </ul>
     </div>
   </div>
-  <div class="footer-bottom">© 2026 EnergyConverter.netlify.app &nbsp;·&nbsp; kW to M3/hr Gas Calculator &nbsp;·&nbsp; UK Boiler & Pipe Sizing Guide &nbsp;·&nbsp; Updated 2026</div>
+  <div class="footer-bottom">
+    © 2026 EnergyConverter.netlify.app — Free UK Gas Unit Conversion Tools. For estimation purposes only. Not affiliated with Ofgem, British Gas, or any energy supplier.
+  </div>
 </footer>
 
 <!-- ═══ JAVASCRIPT ═══ -->
 <script>
-  document.getElementById('hamburger').addEventListener('click', () => {
-    document.getElementById('main-nav').classList.toggle('open');
-  });
 
   let calcMode = 'kw';
 
@@ -1265,6 +1252,6 @@ U6 meter capacity = 6.0 m³/hr  ✓ Adequate
 
   (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+<script src="/site-chrome.js" defer></script>
 </body>
 </html>

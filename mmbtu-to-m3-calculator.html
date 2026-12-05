@@ -91,11 +91,11 @@
       },
       {
         "@type":"Question","name":"How many kWh is 1 MMBTU?",
-        "acceptedAnswer":{"@type":"Answer","text":"1 MMBTU = exactly 293.001 kWh. This is a fixed conversion (no calorific value needed) because both MMBTU and kWh are energy units. Formula: kWh = MMBTU × 293.001. Examples: 10 MMBTU = 2,930 kWh; 100 MMBTU = 29,300 kWh. The UK average annual domestic consumption of 11,500 kWh equals approximately 39.25 MMBTU (or 39.25 dekatherms)."}
+        "acceptedAnswer":{"@type":"Answer","text":"1 MMBTU = exactly 293.001 kWh. This is a fixed conversion (no calorific value needed) because both MMBTU and kWh are energy units. Formula: kWh = MMBTU × 293.001. Examples: 10 MMBTU = 2,930 kWh; 100 MMBTU = 29,300 kWh. Ofgem's medium annual domestic use of 9,500 kWh equals approximately 32.42 MMBTU (or 32.42 dekatherms)."}
       },
       {
         "@type":"Question","name":"Why does MMBTU to M3 conversion need the calorific value?",
-        "acceptedAnswer":{"@type":"Answer","text":"MMBTU is an energy unit; m3 is a volume unit. The relationship between them depends on how much energy is packed into each cubic metre of gas — which is the calorific value (CV). Different gas sources have different CVs: UK North Sea gas averages 38–41 MJ/m³, while LNG from Qatar or Australia may be 42–48 MJ/m³. Using the wrong CV will give an incorrect m3 result. If you're converting MMBTU to kWh (not m3), no CV is needed — it's always 293.001 kWh/MMBTU."}
+        "acceptedAnswer":{"@type":"Answer","text":"MMBTU is an energy unit; m3 is a volume unit. The relationship between them depends on how much energy is packed into each cubic metre of gas — which is the calorific value (CV). Different gas sources have different CVs: LNG can be higher than UK pipeline gas, so check your contract or delivery certificate. Using the wrong CV will give an incorrect m3 result. If you're converting MMBTU to kWh (not m3), no CV is needed — it's always 293.001 kWh/MMBTU."}
       },
       {
         "@type":"Question","name":"What is the current UK NBP gas price in MMBTU?",
@@ -122,16 +122,16 @@
       --radius:10px;--shadow:0 2px 12px rgba(0,0,0,0.07)
     }
     body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.7;font-size:16px}
-    header{background:var(--primary);position:sticky;top:0;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,0.2)}
-    .header-inner{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;height:62px}
-    .logo{font-family:'Poppins',sans-serif;font-weight:800;font-size:1.25rem;color:#fff;text-decoration:none}
-    .logo span{color:var(--amber)}
-    nav{display:flex;gap:6px;align-items:center}
-    nav a{color:rgba(255,255,255,0.85);text-decoration:none;font-size:0.88rem;font-weight:500;padding:6px 12px;border-radius:6px;transition:background 0.2s}
-    nav a:hover,nav a.active{background:rgba(255,255,255,0.12);color:#fff}
-    nav a.cta-nav{background:var(--accent);color:#fff;font-weight:600}
-    .hamburger{display:none;cursor:pointer;flex-direction:column;gap:5px}
-    .hamburger span{width:24px;height:2px;background:#fff;border-radius:2px}
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     .breadcrumb{background:#f0efea;border-bottom:1px solid var(--border);padding:10px 20px}
     .breadcrumb-inner{max-width:1200px;margin:0 auto;font-size:0.8rem;color:var(--muted);display:flex;align-items:center;gap:6px;flex-wrap:wrap}
     .breadcrumb-inner a{color:var(--accent);text-decoration:none;font-weight:500}
@@ -333,57 +333,57 @@
     .sb-cta a.s-ghost{background:rgba(255,255,255,0.1)}
     .sb-cta a.s-ghost:hover{background:rgba(255,255,255,0.18)}
 
-    /* FOOTER */
-    .auth-strip{background:var(--primary);padding:18px 20px}
-    .auth-inner{max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-    .auth-lbl{color:rgba(255,255,255,0.4);font-size:0.74rem;font-weight:700;text-transform:uppercase;letter-spacing:0.08em}
-    .auth-inner a{color:rgba(255,255,255,0.65);font-size:0.8rem;text-decoration:none;border:1px solid rgba(255,255,255,0.18);padding:4px 12px;border-radius:20px;transition:0.2s}
-    .auth-inner a:hover{background:rgba(255,255,255,0.1);color:#fff}
-    footer{background:#111120;color:rgba(255,255,255,0.6)}
-    .footer-grid{max-width:1200px;margin:0 auto;padding:48px 20px 32px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:36px}
-    .fc h5{font-family:'Poppins',sans-serif;color:rgba(255,255,255,0.85);font-size:0.82rem;font-weight:700;margin-bottom:14px;text-transform:uppercase;letter-spacing:0.06em}
-    .fc p{font-size:0.8rem;line-height:1.65;color:rgba(255,255,255,0.4)}
-    .fc ul{list-style:none;display:flex;flex-direction:column;gap:8px}
-    .fc ul a{color:rgba(255,255,255,0.55);text-decoration:none;font-size:0.82rem;transition:color 0.2s}
-    .fc ul a:hover{color:var(--amber)}
-    .footer-logo{font-family:'Poppins',sans-serif;font-size:1.15rem;font-weight:800;color:#fff;margin-bottom:10px;display:block}
-    .footer-logo span{color:var(--amber)}
-    .footer-bottom{border-top:1px solid rgba(255,255,255,0.08);padding:18px 20px;text-align:center;font-size:0.76rem;color:rgba(255,255,255,0.28);max-width:1200px;margin:0 auto}
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
 
-    @media(max-width:1000px){
+    @media(max-width:1000px) {
       .hero-inner,.content-wrap{grid-template-columns:1fr;gap:24px}
       .sidebar{position:static}
       .equiv-grid,.cv-grid{grid-template-columns:1fr 1fr}
       .ex-grid,.market-grid{grid-template-columns:1fr 1fr}
       .result-grid{grid-template-columns:1fr 1fr}
-      .footer-grid{grid-template-columns:1fr 1fr}
+      
     }
-    @media(max-width:640px){
+    @media(max-width:640px) {
       .equiv-grid,.cv-grid{grid-template-columns:1fr 1fr}
       .ex-grid,.market-grid{grid-template-columns:1fr}
       .result-grid{grid-template-columns:1fr 1fr}
       .result-banner{grid-template-columns:1fr}
-      nav{display:none;flex-direction:column;position:absolute;top:62px;left:0;right:0;background:var(--primary);padding:12px 20px;gap:4px}
-      nav.open{display:flex}
-      .hamburger{display:flex}
-      .footer-grid{grid-template-columns:1fr}
+      
+      
+      
+      
     }
   </style>
+  <link rel="stylesheet" href="/site-chrome.css">
 </head>
 <body>
 
-<header>
+<header class="site-header">
   <div class="header-inner">
     <a href="/" class="logo">⚡ Energy<span>Converter</span></a>
-    <nav id="main-nav">
-      <a href="/">Home</a>
-      <a href="/gas-m3-to-kwh-calculator">M3 → kWh</a>
-      <a href="/therms-to-kwh">Therms → kWh</a>
-      <a href="/mmbtu-to-m3-calculator" class="active">MMBTU → M3</a>
-      <a href="/btu-to-m3-converter">BTU → M3</a>
-      <a href="/#calculators" class="cta-nav">All Tools →</a>
+    <nav id="site-nav" aria-label="Main">
+      <a href="/gas-m3-to-kwh-calculator">M3 to kWh</a>
+      <a href="/gas-bill-calculator-uk">Bill Calc</a>
+      <a href="/gas-usage-calculator">Usage Calc</a>
+      <a href="/how-to-convert-gas-units-to-kwh">How-To Guide</a>
+      <a href="/gas-m3-to-kwh-calculator" class="cta-nav">Use Calculator →</a>
     </nav>
-    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    <button type="button" class="hamburger" aria-label="Menu" aria-controls="site-nav" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
   </div>
 </header>
 
@@ -441,7 +441,7 @@
         <div class="form-group">
           <label>Calorific Value <span class="badge badge-gray">MJ/m³</span></label>
           <input type="number" id="cv" value="39.5" min="30" max="55" step="0.1">
-          <span class="fn">UK avg 39.5 · LNG 42–48</span>
+          <span class="fn">UK avg 39.5 · LNG often higher</span>
         </div>
         <div class="form-group">
           <label>Vol. Correction <span class="badge badge-gray">VCF</span></label>
@@ -455,23 +455,15 @@
         <label>Gas Source Preset <span class="badge badge-gray">optional</span></label>
         <select id="cv-preset" onchange="applyPreset()">
           <option value="">— Select preset or enter CV manually —</option>
-          <optgroup label="UK Pipeline Gas">
-            <option value="38.5">UK North (CV 38.5 MJ/m³)</option>
-            <option value="39.5">UK National Average (CV 39.5 MJ/m³)</option>
-            <option value="40.5">UK South (CV 40.5 MJ/m³)</option>
-            <option value="41.0">UK South East (CV 41.0 MJ/m³)</option>
+          <optgroup label="UK pipeline gas examples">
+            <option value="38.5">Lower example (CV 38.5 MJ/m³)</option>
+            <option value="39.5">Common default (CV 39.5 MJ/m³)</option>
+            <option value="40.5">Higher example (CV 40.5 MJ/m³)</option>
           </optgroup>
-          <optgroup label="LNG Sources">
-            <option value="42.0">LNG — Qatar (CV 42.0 MJ/m³)</option>
-            <option value="43.5">LNG — Norway (CV 43.5 MJ/m³)</option>
-            <option value="44.5">LNG — Australia (CV 44.5 MJ/m³)</option>
-            <option value="46.0">LNG — USA Sabine Pass (CV 46.0 MJ/m³)</option>
-            <option value="47.5">LNG — Trinidad (CV 47.5 MJ/m³)</option>
-          </optgroup>
-          <optgroup label="Continental Europe">
-            <option value="40.0">Netherlands TTF (CV 40.0 MJ/m³)</option>
-            <option value="40.8">Germany NCG (CV 40.8 MJ/m³)</option>
-            <option value="36.0">H-Gas (High CV, 36.0 MJ/m³)</option>
+          <optgroup label="Higher-CV examples (e.g. LNG)">
+            <option value="42.0">Example CV 42.0 MJ/m³</option>
+            <option value="44.0">Example CV 44.0 MJ/m³</option>
+            <option value="46.0">Example CV 46.0 MJ/m³</option>
           </optgroup>
         </select>
         <span class="fn">Presets auto-fill the calorific value above</span>
@@ -605,11 +597,10 @@ US commercial:   "Monthly usage: 847 MMBTU"</div>
         <div class="sn">2</div>
         <div class="sb" id="step2">
           <h3>Find Your Calorific Value</h3>
-          <p>The calorific value (CV) of the gas must match your actual supply source. Check your gas contract, supplier data sheet or delivery certificate. Using the wrong CV — especially when mixing UK pipeline gas (CV ~39.5) with LNG (CV ~42–48) — will produce a meaningfully inaccurate result.</p>
-          <div class="step-eg">UK pipeline gas:    CV = 39.5 MJ/m³ (national avg)
-Qatar LNG:          CV = 42.0 MJ/m³
-USA Sabine Pass:    CV = 46.0 MJ/m³
-Contract stated:    Check section 3 of supply agreement</div>
+          <p>The calorific value (CV) of the gas must match your actual supply source. Check your gas contract, supplier data sheet or delivery certificate. Using the wrong CV — especially when mixing UK pipeline gas (CV ~39.5) with higher-CV LNG — will produce a meaningfully inaccurate result.</p>
+          <div class="step-eg">UK pipeline gas:    CV = 39.5 MJ/m³ (common default)
+Higher-CV supply:   e.g. CV = 42.0 MJ/m³
+Contract supply:    use the CV stated in your documents</div>
           <div class="step-tip">Use our Gas Source Preset dropdown in the calculator to quickly apply the correct CV for your supply source.</div>
         </div>
       </div>
@@ -660,13 +651,13 @@ m³ = 10 × 293.001 × 3.6 ÷ (39.5 × 1.02264)
         <div class="ex-calc">100 × 293.001 × 3.6<br>÷ (39.5 × 1.02264)<br>= 2,611 m³</div>
       </div>
       <div class="ex-card">
-        <div class="ex-label">Qatar LNG · CV 42.0</div>
+        <div class="ex-label">Higher CV · 42.0</div>
         <div class="ex-input">10 MMBTU</div>
         <div class="ex-result">245.6 m³</div>
         <div class="ex-calc">10 × 293.001 × 3.6<br>÷ (42.0 × 1.02264)<br>= 245.6 m³</div>
       </div>
       <div class="ex-card">
-        <div class="ex-label">USA LNG · CV 46.0</div>
+        <div class="ex-label">Higher CV · 46.0</div>
         <div class="ex-input">10 MMBTU</div>
         <div class="ex-result">224.2 m³</div>
         <div class="ex-calc">10 × 293.001 × 3.6<br>÷ (46.0 × 1.02264)<br>= 224.2 m³</div>
@@ -708,7 +699,7 @@ m³ = 10 × 293.001 × 3.6 ÷ (39.5 × 1.02264)
           <tr><td>5</td><td>130.6 m³</td><td>1,465 kWh</td><td>1.465 MWh</td><td>50</td><td>5.275 GJ</td></tr>
           <tr class="hl"><td>10</td><td>261.1 m³</td><td>2,930 kWh</td><td>2.930 MWh</td><td>100</td><td>10.55 GJ</td></tr>
           <tr><td>20</td><td>522.2 m³</td><td>5,860 kWh</td><td>5.860 MWh</td><td>200</td><td>21.10 GJ</td></tr>
-          <tr><td>39.25</td><td>1,024 m³</td><td>11,500 kWh</td><td>11.50 MWh</td><td>392.5</td><td>41.40 GJ</td></tr>
+          <tr><td>32.42</td><td>847 m³</td><td>9,499 kWh</td><td>9.50 MWh</td><td>324.2</td><td>34.20 GJ</td></tr>
           <tr class="hl"><td>50</td><td>1,306 m³</td><td>14,650 kWh</td><td>14.65 MWh</td><td>500</td><td>52.75 GJ</td></tr>
           <tr><td>100</td><td>2,611 m³</td><td>29,300 kWh</td><td>29.30 MWh</td><td>1,000</td><td>105.5 GJ</td></tr>
           <tr><td>200</td><td>5,222 m³</td><td>58,600 kWh</td><td>58.60 MWh</td><td>2,000</td><td>211.0 GJ</td></tr>
@@ -719,66 +710,31 @@ m³ = 10 × 293.001 × 3.6 ÷ (39.5 × 1.02264)
         </tbody>
       </table>
     </div>
-    <p style="font-size:0.78rem;color:var(--muted)">CV 39.5 MJ/m³, VCF 1.02264. Row showing 39.25 MMBTU = Ofgem medium annual UK domestic consumption (11,500 kWh). For LNG or other CVs, use the calculator above.</p>
+    <p style="font-size:0.78rem;color:var(--muted)">CV 39.5 MJ/m³, VCF 1.02264. Row showing 32.42 MMBTU ≈ Ofgem medium annual UK domestic consumption (9,500 kWh). For LNG or other CVs, use the calculator above.</p>
 
     <!-- CV BY SOURCE TABLE -->
-    <h2>M3 Per MMBTU by Gas Source & Calorific Value 2026</h2>
-    <p>Because MMBTU-to-m³ conversion depends on calorific value, the result varies significantly between UK pipeline gas and richer LNG sources. The table below shows how many m³ you get per MMBTU for the most common global gas sources used in UK supply contracts.</p>
-
-    <div class="cv-grid">
-      <div class="cv-card uk">
-        <span class="cv-badge uk">UK Pipeline</span>
-        <div class="cv-range">38.5–40.5<br><small style="font-size:0.7rem">MJ/m³</small></div>
-        <div class="cv-desc">North Sea gas · national grid supply</div>
-        <div class="cv-m3">≈ 25.45–26.83 m³/MMBTU</div>
-      </div>
-      <div class="cv-card uk">
-        <span class="cv-badge uk">Norway</span>
-        <div class="cv-range">40.0–43.5<br><small style="font-size:0.7rem">MJ/m³</small></div>
-        <div class="cv-desc">Norwegian Continental Shelf · LNG &amp; pipeline</div>
-        <div class="cv-m3">≈ 22.61–24.55 m³/MMBTU</div>
-      </div>
-      <div class="cv-card lng">
-        <span class="cv-badge lng">Qatar LNG</span>
-        <div class="cv-range">41.5–42.5<br><small style="font-size:0.7rem">MJ/m³</small></div>
-        <div class="cv-desc">Qatargas · South Hook Terminal UK</div>
-        <div class="cv-m3">≈ 24.39–25.01 m³/MMBTU</div>
-      </div>
-      <div class="cv-card lng">
-        <span class="cv-badge lng">USA LNG</span>
-        <div class="cv-range">45.0–47.0<br><small style="font-size:0.7rem">MJ/m³</small></div>
-        <div class="cv-desc">Sabine Pass · Freeport · Corpus Christi</div>
-        <div class="cv-m3">≈ 20.97–21.94 m³/MMBTU</div>
-      </div>
-    </div>
+    <h2>M3 Per MMBTU by Calorific Value 2026</h2>
+    <p>Because MMBTU is energy and m³ is volume, the answer depends on calorific value. LNG can have a higher calorific value than UK pipeline gas, so use the figure on your contract or delivery certificate.</p>
 
     <div class="table-wrap">
       <table>
         <thead>
-          <tr>
-            <th>Gas Source</th>
-            <th>CV (MJ/m³)</th>
-            <th>Band</th>
-            <th>m³ per MMBTU</th>
-            <th>MMBTU per 1,000 m³</th>
-            <th>kWh per m³</th>
-          </tr>
+          <tr><th>CV (MJ/m³)</th><th>m³ per MMBTU</th><th>MMBTU per 1,000 m³</th><th>kWh per m³</th></tr>
         </thead>
         <tbody>
-          <tr><td>UK North (pipeline)</td><td>38.5</td><td><span class="cv-tag cv-low">Low UK</span></td><td>26.83 m³</td><td>37.27</td><td>10.87 kWh</td></tr>
-          <tr class="hl"><td>🇬🇧 UK National Average</td><td>39.5</td><td><span class="cv-tag cv-avg">UK Avg</span></td><td>26.11 m³</td><td>38.30</td><td>11.22 kWh</td></tr>
-          <tr><td>UK South (pipeline)</td><td>40.5</td><td><span class="cv-tag cv-hi">High UK</span></td><td>25.45 m³</td><td>39.29</td><td>11.47 kWh</td></tr>
-          <tr><td>Netherlands TTF</td><td>40.0</td><td><span class="cv-tag cv-avg">EU Avg</span></td><td>25.77 m³</td><td>38.80</td><td>11.32 kWh</td></tr>
-          <tr><td>Germany NCG</td><td>40.8</td><td><span class="cv-tag cv-hi">EU High</span></td><td>25.26 m³</td><td>39.58</td><td>11.56 kWh</td></tr>
-          <tr><td>Norway LNG/pipeline</td><td>43.5</td><td><span class="cv-tag cv-lng">LNG</span></td><td>23.70 m³</td><td>42.19</td><td>12.32 kWh</td></tr>
-          <tr><td>Qatar LNG (Qatargas)</td><td>42.0</td><td><span class="cv-tag cv-lng">LNG</span></td><td>24.54 m³</td><td>40.74</td><td>11.90 kWh</td></tr>
-          <tr><td>Australia LNG</td><td>44.5</td><td><span class="cv-tag cv-lng">LNG</span></td><td>23.18 m³</td><td>43.13</td><td>12.60 kWh</td></tr>
-          <tr><td>USA Sabine Pass LNG</td><td>46.0</td><td><span class="cv-tag cv-lng">LNG</span></td><td>22.42 m³</td><td>44.61</td><td>13.03 kWh</td></tr>
-          <tr><td>Trinidad LNG</td><td>47.5</td><td><span class="cv-tag cv-lng">LNG</span></td><td>21.71 m³</td><td>46.07</td><td>13.46 kWh</td></tr>
+          <tr><td>37.5</td><td>27.51 m³</td><td>36.36</td><td>10.65 kWh</td></tr>
+          <tr><td>38.5</td><td>26.79 m³</td><td>37.33</td><td>10.94 kWh</td></tr>
+          <tr><td>39.0</td><td>26.45 m³</td><td>37.81</td><td>11.08 kWh</td></tr>
+          <tr class="hl"><td>39.5 (common default)</td><td>26.11 m³</td><td>38.30</td><td>11.22 kWh</td></tr>
+          <tr><td>40.0</td><td>25.79 m³</td><td>38.78</td><td>11.36 kWh</td></tr>
+          <tr><td>40.5</td><td>25.47 m³</td><td>39.27</td><td>11.50 kWh</td></tr>
+          <tr><td>41.0</td><td>25.16 m³</td><td>39.75</td><td>11.65 kWh</td></tr>
+          <tr><td>43.0</td><td>23.99 m³</td><td>41.69</td><td>12.21 kWh</td></tr>
+          <tr><td>46.0</td><td>22.42 m³</td><td>44.60</td><td>13.07 kWh</td></tr>
         </tbody>
       </table>
     </div>
-    <p style="font-size:0.78rem;color:var(--muted)">m³/MMBTU = MMBTU × 293.001 × 3.6 ÷ (CV × 1.02264). MMBTU per 1,000 m³ = 1,000 × CV × 1.02264 ÷ 3.6 ÷ 293.001. Source: Xoserve, GIIGNL, IEA 2026.</p>
+    <p style="font-size:0.78rem;color:var(--muted)">Example calorific values. m³/MMBTU = 293.001 × 3.6 ÷ (CV × 1.02264).</p>
 
     <!-- CTA BLOCK -->
     <div class="cta-block">
@@ -808,7 +764,6 @@ m³ = 10 × 293.001 × 3.6 ÷ (39.5 × 1.02264)
         <div class="m-row"><span>Day-ahead range</span><span class="m-val">~80–120 p/therm</span></div>
         <div class="m-row"><span>MMBTU equivalent</span><span class="m-val">p/therm × 10</span></div>
         <div class="m-row"><span>Annual demand</span><span class="m-val">~2,600 TWh (~8.9 bn MMBTU)</span></div>
-        <div class="m-row"><span>Primary source 2026</span><span class="m-val">Norway pipeline + LNG</span></div>
       </div>
       <div class="market-card">
         <h4>🌍 Global LNG Market 2026</h4>
@@ -820,36 +775,7 @@ m³ = 10 × 293.001 × 3.6 ÷ (39.5 × 1.02264)
       </div>
     </div>
 
-    <!-- REGIONAL CV TABLE -->
-    <h2>UK Regional Calorific Values 2026</h2>
-    <p>For UK pipeline gas MMBTU-to-m³ conversions, use the regional CV relevant to your supply point. The difference between the UK's lowest and highest CV regions affects the m³ result by approximately 5% — significant for large commercial volumes.</p>
-
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr>
-            <th>UK Region</th>
-            <th>CV Range (MJ/m³)</th>
-            <th>Band</th>
-            <th>m³ per MMBTU</th>
-            <th>MMBTU per 1,000 m³</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr class="hl"><td>🇬🇧 UK National Average</td><td>38.5 – 40.5</td><td><span class="cv-tag cv-avg">Average</span></td><td>25.45 – 26.83 m³</td><td>37.3 – 39.3</td></tr>
-          <tr><td>London & South East</td><td>39.0 – 41.5</td><td><span class="cv-tag cv-hi">Above Avg</span></td><td>25.01 – 26.52 m³</td><td>37.7 – 40.0</td></tr>
-          <tr><td>South West England</td><td>38.8 – 41.0</td><td><span class="cv-tag cv-avg">Average</span></td><td>25.29 – 26.65 m³</td><td>37.5 – 39.5</td></tr>
-          <tr><td>East Midlands</td><td>39.0 – 40.8</td><td><span class="cv-tag cv-avg">Average</span></td><td>25.38 – 26.52 m³</td><td>37.7 – 39.4</td></tr>
-          <tr><td>West Midlands</td><td>38.5 – 40.5</td><td><span class="cv-tag cv-avg">Average</span></td><td>25.45 – 26.83 m³</td><td>37.3 – 39.3</td></tr>
-          <tr><td>Yorkshire & Humber</td><td>38.0 – 40.2</td><td><span class="cv-tag cv-avg">Average</span></td><td>25.70 – 27.19 m³</td><td>36.8 – 38.9</td></tr>
-          <tr><td>North West England</td><td>37.8 – 40.0</td><td><span class="cv-tag cv-low">Below Avg</span></td><td>25.77 – 27.33 m³</td><td>36.6 – 38.8</td></tr>
-          <tr><td>North East England</td><td>37.5 – 39.8</td><td><span class="cv-tag cv-low">Below Avg</span></td><td>25.95 – 27.55 m³</td><td>36.3 – 38.6</td></tr>
-          <tr><td>Scotland</td><td>37.2 – 40.0</td><td><span class="cv-tag cv-low">Below Avg</span></td><td>25.77 – 27.77 m³</td><td>36.0 – 38.8</td></tr>
-          <tr><td>Wales</td><td>38.0 – 40.2</td><td><span class="cv-tag cv-avg">Average</span></td><td>25.70 – 27.19 m³</td><td>36.8 – 38.9</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p style="font-size:0.78rem;color:var(--muted)">m³/MMBTU calculated using mid-range CV, VCF 1.02264. Source: National Grid / Xoserve 2026. CVs update quarterly — always use your contract's stated value for commercial accuracy.</p>
+    
 
     <!-- FAQ -->
     <h2>Frequently Asked Questions</h2>
@@ -860,7 +786,7 @@ m³ = 10 × 293.001 × 3.6 ÷ (39.5 × 1.02264)
       </details>
       <details>
         <summary>How many m3 is 1 MMBTU?</summary>
-        <div class="faq-ans">At the UK national average CV of 39.5 MJ/m³: <strong>1 MMBTU ≈ 26.11 m³</strong>. The exact value depends on calorific value: CV 38.5 → 26.83 m³; CV 39.5 → 26.11 m³; CV 42.0 (Qatar LNG) → 24.54 m³; CV 46.0 (USA LNG) → 22.42 m³. Use the <a href="#calculator">calculator above</a> with your specific CV for accurate results.</div>
+        <div class="faq-ans">At the UK national average CV of 39.5 MJ/m³: <strong>1 MMBTU ≈ 26.11 m³</strong>. The exact value depends on calorific value: CV 38.5 → 26.83 m³; CV 39.5 → 26.11 m³; CV 42.0 → 24.54 m³; CV 46.0 → 22.42 m³. Use the <a href="#calculator">calculator above</a> with your specific CV for accurate results.</div>
       </details>
       <details>
         <summary>How do I convert MMBTU to m3?</summary>
@@ -872,11 +798,11 @@ m³ = 10 × 293.001 × 3.6 ÷ (39.5 × 1.02264)
       </details>
       <details>
         <summary>How many kWh is 1 MMBTU?</summary>
-        <div class="faq-ans"><strong>1 MMBTU = exactly 293.001 kWh</strong>. This is a fixed conversion — no calorific value needed — because both MMBTU and kWh are energy units. To convert MMBTU to kWh, multiply by 293.001. The UK annual average domestic consumption of 11,500 kWh = 39.25 MMBTU.</div>
+        <div class="faq-ans"><strong>1 MMBTU = exactly 293.001 kWh</strong>. This is a fixed conversion — no calorific value needed — because both MMBTU and kWh are energy units. To convert MMBTU to kWh, multiply by 293.001. The Ofgem medium annual use of 9,500 kWh = 32.42 MMBTU.</div>
       </details>
       <details>
         <summary>Why does MMBTU to m3 need a calorific value but MMBTU to kWh doesn't?</summary>
-        <div class="faq-ans">MMBTU and kWh are both <em>energy units</em>, so their conversion is a fixed constant (293.001). However, m³ is a <em>volume unit</em> — the same volume of gas can contain more or less energy depending on its composition (calorific value). UK North Sea gas (CV ~39.5) and Qatar LNG (CV ~42.0) have very different energy densities per cubic metre, so the same MMBTU amount corresponds to a different volume of each.</div>
+        <div class="faq-ans">MMBTU and kWh are both <em>energy units</em>, so their conversion is a fixed constant (293.001). However, m³ is a <em>volume unit</em> — the same volume of gas can contain more or less energy depending on its composition (calorific value). UK North Sea gas (CV ~39.5) and a supply with CV 42.0 have very different energy densities per cubic metre, so the same MMBTU amount corresponds to a different volume of each.</div>
       </details>
       <details>
         <summary>What is the difference between MMBTU and MBtu?</summary>
@@ -915,7 +841,7 @@ m³ = 10 × 293.001 × 3.6 ÷ (39.5 × 1.02264)
       <div class="s-row"><span>1 MMBTU (CV 42.0)</span><span class="s-val">≈ 24.54 m³</span></div>
       <div class="s-row"><span>1 MMBTU (CV 46.0)</span><span class="s-val">≈ 22.42 m³</span></div>
       <div class="s-row"><span>1,000 m³ (CV 39.5)</span><span class="s-val">≈ 38.30 MMBTU</span></div>
-      <div class="s-row"><span>UK avg/year</span><span class="s-val">≈ 39.25 MMBTU</span></div>
+      <div class="s-row"><span>Ofgem medium/yr</span><span class="s-val">≈ 32.42 MMBTU</span></div>
     </div>
 
     <div class="sb-box">
@@ -942,66 +868,66 @@ m³ = 10 × 293.001 × 3.6 ÷ (39.5 × 1.02264)
   </aside>
 </div>
 
-<div class="auth-strip">
-  <div class="auth-inner">
-    <span class="auth-lbl">References:</span>
-    <a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem</a>
-    <a href="https://www.xoserve.com" target="_blank" rel="noopener">Xoserve CV Data</a>
-    <a href="https://www.giignl.org" target="_blank" rel="noopener">GIIGNL (LNG)</a>
-    <a href="https://www.nationalgrid.com" target="_blank" rel="noopener">National Grid</a>
-    <a href="https://www.eia.gov" target="_blank" rel="noopener">US EIA</a>
-    <a href="https://www.iea.org" target="_blank" rel="noopener">IEA</a>
+
+<div class="authority-strip">
+  <div class="authority-inner">
+    <span class="authority-label">Trusted References:</span>
+    <a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem.gov.uk</a>
+    <a href="https://www.gov.uk/guidance/gas-and-electricity-meters" target="_blank" rel="noopener">GOV.UK Gas Meters</a>
+    <a href="https://www.britishgas.co.uk/energy/guides/gas-meter-reading.html" target="_blank" rel="noopener">British Gas Guide</a>
+    <a href="https://octopus.energy/help-and-faqs/categories/bills-and-statements/understanding-your-bill/" target="_blank" rel="noopener">Octopus Energy Help</a>
+    <a href="https://www.nationalgrid.com/gas-transmission" target="_blank" rel="noopener">National Grid Gas</a>
   </div>
 </div>
 
-<footer>
+<!-- FOOTER -->
+<footer class="site-footer">
   <div class="footer-grid">
-    <div class="fc">
+    <div class="footer-col">
       <span class="footer-logo">⚡ Energy<span>Converter</span></span>
-      <p>Free UK gas unit conversion calculators. MMBTU to m3 conversion uses Ofgem VCF of 1.02264 with user-specified calorific value. Supports UK pipeline gas, LNG and European supply sources. Updated 2026.</p>
-      <p style="margin-top:12px;font-size:0.76rem;color:rgba(255,255,255,0.25)">⚠️ For estimation purposes only. Market prices shown are indicative ranges only — not live data. Not affiliated with Ofgem, ICE or any energy supplier.</p>
+      <p>Free UK gas unit conversion calculators. All tools use the Ofgem-mandated formula used by every UK energy supplier. No signup required.</p>
+      <p style="margin-top:10px;font-size:0.78rem">⚠️ For estimation purposes only. Always verify against your energy bill.</p>
     </div>
-    <div class="fc">
+    <div class="footer-col">
       <h5>Gas Calculators</h5>
       <ul>
-        <li><a href="/gas-m3-to-kwh-calculator">M3 to kWh</a></li>
-        <li><a href="/gas-kwh-to-m3-calculator">kWh to M3</a></li>
-        <li><a href="/gas-units-to-kwh-calculator">Units to kWh</a></li>
-        <li><a href="/gas-bill-calculator-uk">Gas Bill Calc</a></li>
-        <li><a href="/gas-usage-calculator">Usage Calc</a></li>
-        <li><a href="/gas-price-per-m3-uk">Price Per M3</a></li>
+        <li><a href="/gas-m3-to-kwh-calculator">M3 to kWh Calculator</a></li>
+        <li><a href="/gas-kwh-to-m3-calculator">kWh to M3 Calculator</a></li>
+        <li><a href="/gas-units-to-kwh-calculator">Gas Units to kWh</a></li>
+        <li><a href="/gas-bill-calculator-uk">Gas Bill Calculator</a></li>
+        <li><a href="/gas-usage-calculator">Gas Usage Calculator</a></li>
+        <li><a href="/gas-price-per-m3-uk">Gas Price Per M3</a></li>
       </ul>
     </div>
-    <div class="fc">
+    <div class="footer-col">
       <h5>Energy Converters</h5>
       <ul>
-        <li><a href="/mmbtu-to-m3-calculator">MMBTU to M3</a></li>
-        <li><a href="/btu-to-m3-converter">BTU to M3</a></li>
         <li><a href="/therms-to-kwh">Therms to kWh</a></li>
         <li><a href="/kwh-to-therms">kWh to Therms</a></li>
+        <li><a href="/mmbtu-to-m3-calculator">MMBTU to M3</a></li>
+        <li><a href="/btu-to-m3-converter">BTU to M3</a></li>
+        <li><a href="/cubic-feet-to-kwh-gas">Cubic Feet to kWh</a></li>
         <li><a href="/kw-to-m3-hr-gas">kW to M3/hr</a></li>
-        <li><a href="/cubic-feet-to-kwh-gas">ft³ to kWh</a></li>
       </ul>
     </div>
-    <div class="fc">
+    <div class="footer-col">
       <h5>Guides</h5>
       <ul>
-        <li><a href="/how-to-convert-gas-units-to-kwh">How to Convert Guide</a></li>
-        <li><a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem ↗</a></li>
-        <li><a href="https://www.giignl.org" target="_blank" rel="noopener">GIIGNL LNG ↗</a></li>
-        <li><a href="https://www.eia.gov" target="_blank" rel="noopener">US EIA ↗</a></li>
-        <li><a href="/">← Homepage</a></li>
+        <li><a href="/how-to-convert-gas-units-to-kwh">How to Convert Gas Units</a></li>
+        <li><a href="/cookie-policy">Cookie Policy</a></li>
+        <li><button type="button" class="footer-link-btn" data-cookie-settings>Cookie settings</button></li>
+        <li><a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem Official ↗</a></li>
+        <li><a href="https://www.gov.uk/guidance/gas-and-electricity-meters" target="_blank" rel="noopener">GOV.UK Meters ↗</a></li>
       </ul>
     </div>
   </div>
-  <div class="footer-bottom">© 2026 EnergyConverter.netlify.app &nbsp;·&nbsp; MMBTU to M3 Calculator &nbsp;·&nbsp; UK Pipeline &amp; LNG Converter &nbsp;·&nbsp; Updated 2026</div>
+  <div class="footer-bottom">
+    © 2026 EnergyConverter.netlify.app — Free UK Gas Unit Conversion Tools. For estimation purposes only. Not affiliated with Ofgem, British Gas, or any energy supplier.
+  </div>
 </footer>
 
 <!-- ═══ JAVASCRIPT ═══ -->
 <script>
-  document.getElementById('hamburger').addEventListener('click',()=>{
-    document.getElementById('main-nav').classList.toggle('open');
-  });
 
   // ── Mode ──
   let calcMode = 'mmbtu'; // 'mmbtu' = MMBTU→M3 | 'm3' = M3→MMBTU
@@ -1117,6 +1043,6 @@ m³ = 10 × 293.001 × 3.6 ÷ (39.5 × 1.02264)
 
   (adsbygoogle=window.adsbygoogle||[]).push({});
 </script>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+<script src="/site-chrome.js" defer></script>
 </body>
 </html>

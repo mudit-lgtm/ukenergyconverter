@@ -1,0 +1,49 @@
+/* Shared header, footer and cookie banner for every page */
+.site-header{background:#1a1a2e;position:sticky;top:0;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.site-header .header-inner{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;height:62px}
+.site-header .logo{font-family:'Poppins',sans-serif;font-weight:800;font-size:1.25rem;color:#fff;text-decoration:none;display:flex;align-items:center;gap:8px}
+.site-header .logo span,.site-footer .footer-logo span{color:#f5a623}
+.site-header nav{display:flex;gap:6px;align-items:center}
+.site-header nav a{color:rgba(255,255,255,.85);text-decoration:none;font-size:.88rem;font-weight:500;line-height:1.7;padding:6px 12px;border-radius:6px;transition:background .2s}
+.site-header nav a:hover,.site-header nav a.active{background:rgba(255,255,255,.12);color:#fff}
+.site-header nav a.cta-nav{background:#e84040;color:#fff;font-weight:600}
+.site-header nav a.cta-nav:hover{background:#c73333}
+.site-header .hamburger{display:none;cursor:pointer;flex-direction:column;gap:5px;background:none;border:0;padding:8px}
+.site-header .hamburger span{display:block;width:24px;height:2px;background:#fff;border-radius:2px}
+.authority-strip{background:#1a1a2e;padding:24px 20px}
+.authority-inner{max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.authority-label{color:rgba(255,255,255,.5);font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;margin-right:8px}
+.authority-inner a{color:rgba(255,255,255,.75);text-decoration:none;font-size:.82rem;border:1px solid rgba(255,255,255,.2);padding:5px 12px;border-radius:20px;transition:.2s}
+.authority-inner a:hover{background:rgba(255,255,255,.1);color:#fff}
+.site-footer{background:#111120;color:rgba(255,255,255,.6);font-size:.85rem;line-height:1.7}
+.site-footer .footer-grid{max-width:1200px;margin:0 auto;padding:48px 20px 32px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:36px}
+.site-footer .footer-col h5{font-family:'Poppins',sans-serif;color:rgba(255,255,255,.85);font-size:.85rem;font-weight:700;margin:0 0 14px;text-transform:uppercase;letter-spacing:.06em}
+.site-footer .footer-col p{font-size:.82rem;line-height:1.65;color:rgba(255,255,255,.55)}
+.site-footer .footer-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.site-footer .footer-col ul a,.site-footer .footer-link-btn{color:rgba(255,255,255,.65);text-decoration:none;font-size:.83rem;transition:color .2s}
+.site-footer .footer-link-btn{background:none;border:0;padding:0;cursor:pointer;font-family:inherit}
+.site-footer .footer-col ul a:hover,.site-footer .footer-link-btn:hover{color:#f5a623}
+.site-footer .footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding:18px 20px;text-align:center;font-size:.78rem;color:rgba(255,255,255,.45);max-width:1200px;margin:0 auto}
+.site-footer .footer-logo{font-family:'Poppins',sans-serif;font-size:1.2rem;font-weight:800;color:#fff;margin-bottom:10px;display:block}
+.cookie-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:1000;max-width:760px;margin:0 auto;background:#fff;color:#2c2c2c;border:1px solid #e2e2da;border-radius:10px;box-shadow:0 8px 32px rgba(0,0,0,.25);padding:18px 20px;font:14px/1.6 'Inter',sans-serif}
+.cookie-banner p{margin:0 0 12px}
+.cookie-banner a{color:#1a1a2e;font-weight:600}
+.cookie-actions{display:flex;gap:10px;flex-wrap:wrap}
+.cookie-actions button{flex:1 1 140px;cursor:pointer;font:600 14px 'Inter',sans-serif;padding:10px 18px;border-radius:8px;border:1px solid #1a1a2e;background:#1a1a2e;color:#fff}
+.cookie-actions button:focus-visible{outline:3px solid #f5a623;outline-offset:2px}
+@media(max-width:900px){.site-footer .footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){
+.site-header nav{display:none;flex-direction:column;align-items:stretch;position:absolute;top:62px;left:0;right:0;background:#1a1a2e;padding:12px 20px}
+.site-header nav.open{display:flex}
+.site-header .hamburger{display:flex}
+}
+@media(max-width:600px){.site-footer .footer-grid{grid-template-columns:1fr}}
+/* Stop wide content from stretching narrow screens */
+.content-wrap>*{min-width:0}
+.table-wrap{max-width:100%;overflow-x:auto}
+@media(max-width:760px){
+.main-content{overflow-wrap:break-word}
+.formula-box,.step-eg,.r-formula{overflow-x:auto}
+.content-wrap{grid-template-columns:minmax(0,1fr)!important}
+.step>*{min-width:0}
+}
