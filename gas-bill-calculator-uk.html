@@ -3,110 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Gas Bill Calculator UK — Estimate Your Gas Cost in Pounds (2026)</title>
-  <meta name="description" content="Calculate your UK gas bill instantly. Enter meter readings or kWh usage, unit rate and standing charge to get a full cost breakdown including VAT. Works with all UK suppliers — British Gas, Octopus, EDF and more.">
-  <meta name="robots" content="index, follow">
+  <title>Gas Bill Calculator UK: Estimate Your Cost (2026)</title>
+  <meta name="description" content="Estimate a UK gas bill from meter readings or kWh, with unit rate, standing charge and 5% VAT. Pre-filled with the Oct–Dec 2026 price cap.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://energyconverter.netlify.app/gas-bill-calculator-uk">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Energy Converter UK">
-  <meta property="og:title" content="Gas Bill Calculator UK — Estimate Your Gas Cost in Pounds (2026)">
-  <meta property="og:description" content="Calculate your UK gas bill with full breakdown: energy cost, standing charge, VAT and total. Works with meter readings or direct kWh input.">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Gas Bill Calculator UK: Estimate Your Cost (2026)">
+  <meta property="og:description" content="Estimate a UK gas bill from meter readings or kWh, with unit rate, standing charge and 5% VAT. Pre-filled with the Oct–Dec 2026 price cap.">
   <meta property="og:url" content="https://energyconverter.netlify.app/gas-bill-calculator-uk">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Gas Bill Calculator UK 2026 — Full Cost Breakdown">
-  <meta name="twitter:description" content="Calculate your exact UK gas bill cost including unit rate, standing charge and VAT. Free, instant, no signup.">
+  <meta property="og:image" content="https://energyconverter.netlify.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Energy Converter UK: free gas and energy calculators">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gas Bill Calculator UK: Estimate Your Cost (2026)">
+  <meta name="twitter:description" content="Estimate a UK gas bill from meter readings or kWh, with unit rate, standing charge and 5% VAT. Pre-filled with the Oct–Dec 2026 price cap.">
+  <meta name="twitter:image" content="https://energyconverter.netlify.app/og-image.png">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Schema: BreadcrumbList -->
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
-    {"@type":"ListItem","position":1,"name":"Home","item":"https://energyconverter.netlify.app/"},
-    {"@type":"ListItem","position":2,"name":"Gas Calculators","item":"https://energyconverter.netlify.app/#calculators"},
-    {"@type":"ListItem","position":3,"name":"Gas Bill Calculator UK","item":"https://energyconverter.netlify.app/gas-bill-calculator-uk"}
-  ]}
-  </script>
-
-  <!-- Schema: SoftwareApplication -->
-  <script type="application/ld+json">
-  {
-    "@context":"https://schema.org","@type":"SoftwareApplication",
-    "name":"Gas Bill Calculator UK",
-    "url":"https://energyconverter.netlify.app/gas-bill-calculator-uk",
-    "applicationCategory":"UtilitiesApplication",
-    "operatingSystem":"Any",
-    "browserRequirements":"Requires JavaScript",
-    "description":"Free UK gas bill calculator. Enter meter readings or kWh usage with your unit rate and standing charge to get a full cost breakdown including 5% VAT. Works with all UK energy suppliers.",
-    "offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"}
-  }
-  </script>
-
-  <!-- Schema: HowTo -->
-  <script type="application/ld+json">
-  {
-    "@context":"https://schema.org","@type":"HowTo",
-    "name":"How to Calculate Your UK Gas Bill",
-    "description":"Step-by-step guide to calculating your UK gas bill from meter readings, including unit rate, standing charge and VAT.",
-    "totalTime":"PT3M",
-    "estimatedCost":{"@type":"MonetaryAmount","currency":"GBP","value":"0"},
-    "tool":[
-      {"@type":"HowToTool","name":"Gas meter readings (current and previous)"},
-      {"@type":"HowToTool","name":"Gas bill (for unit rate and standing charge)"},
-      {"@type":"HowToTool","name":"Gas Bill Calculator UK"}
-    ],
-    "step":[
-      {"@type":"HowToStep","position":1,"name":"Find your gas usage in kWh","text":"Either enter your current and previous meter readings in m³ (the calculator converts automatically using the Ofgem formula), or enter your kWh usage directly from your bill.","url":"https://energyconverter.netlify.app/gas-bill-calculator-uk#step1"},
-      {"@type":"HowToStep","position":2,"name":"Enter your unit rate","text":"Find your unit rate (pence per kWh) on your gas bill. Under the Oct–Dec 2026 cap it is about 7.59p/kWh before VAT but your exact rate will be on your bill or in your supplier's app.","url":"https://energyconverter.netlify.app/gas-bill-calculator-uk#step2"},
-      {"@type":"HowToStep","position":3,"name":"Enter standing charge and billing days","text":"Find your daily standing charge on your bill (about 28.27p/day before VAT under the current cap) and enter the number of days in your billing period — typically 28–31 days for monthly bills or 90 days for quarterly.","url":"https://energyconverter.netlify.app/gas-bill-calculator-uk#step3"},
-      {"@type":"HowToStep","position":4,"name":"Select VAT rate","text":"Domestic gas in the UK has 5% VAT. Business and commercial accounts pay 20% VAT. Select the appropriate rate — most households use 5%.","url":"https://energyconverter.netlify.app/gas-bill-calculator-uk#step4"},
-      {"@type":"HowToStep","position":5,"name":"Read your full bill breakdown","text":"The calculator shows energy cost (kWh × unit rate), standing charge total, subtotal before VAT, VAT amount, and total bill in pounds. Compare this to your actual bill to verify accuracy or spot billing errors.","url":"https://energyconverter.netlify.app/gas-bill-calculator-uk#step5"}
-    ]
-  }
-  </script>
-
-  <!-- Schema: FAQPage -->
-  <script type="application/ld+json">
-  {
-    "@context":"https://schema.org","@type":"FAQPage",
-    "mainEntity":[
-      {
-        "@type":"Question","name":"How is a UK gas bill calculated?",
-        "acceptedAnswer":{"@type":"Answer","text":"UK gas bills are calculated in four steps: (1) Convert meter reading from m³ to kWh using the Ofgem formula (m³ × CV × 1.02264 ÷ 3.6). (2) Multiply kWh by unit rate in pence/kWh. (3) Add standing charge (pence/day × days in period). (4) Add 5% VAT to the subtotal. The result is your total gas bill for the period."}
-      },
-      {
-        "@type":"Question","name":"What is the Ofgem price cap for gas in 2026?",
-        "acceptedAnswer":{"@type":"Answer","text":"Ofgem's price cap for 1 October to 31 December 2026 averages 7.97p per kWh with a 29.68p daily standing charge (Direct Debit, including 5% VAT). Rates vary by region and payment method, and the cap is reviewed every quarter."}
-      },
-      {
-        "@type":"Question","name":"What is a standing charge on a gas bill?",
-        "acceptedAnswer":{"@type":"Answer","text":"A standing charge is a fixed daily fee charged regardless of how much gas you use. Under the October to December 2026 cap it averages 29.68p per day including VAT (£8.90 per 30 days)."}
-      },
-      {
-        "@type":"Question","name":"How much VAT is charged on a UK gas bill?",
-        "acceptedAnswer":{"@type":"Answer","text":"Domestic household gas in the UK is charged at 5% VAT (reduced rate). This applies to both the energy unit charges and the standing charge. Business and commercial gas customers pay 20% standard rate VAT. The 5% domestic rate has applied since 1997 when it was reduced from the standard rate to help with household energy costs."}
-      },
-      {
-        "@type":"Question","name":"Why is my gas bill higher than expected?",
-        "acceptedAnswer":{"@type":"Answer","text":"Common reasons for unexpectedly high gas bills include: estimated meter readings (your supplier guessed your usage rather than using an actual reading), a price cap change mid-billing period, an inefficient boiler, poor home insulation, a higher calorific value than assumed, or a billing error. Use this calculator to manually verify your bill's arithmetic — if our result differs significantly from your bill, contact your supplier."}
-      },
-      {
-        "@type":"Question","name":"What is a unit rate for gas in the UK?",
-        "acceptedAnswer":{"@type":"Answer","text":"The unit rate is the price per kilowatt hour (kWh) of gas used. Ofgem's price cap for 1 October to 31 December 2026 averages 7.97p per kWh with a 29.68p daily standing charge (Direct Debit, including 5% VAT). Your own rate is shown on your bill."}
-      },
-      {
-        "@type":"Question","name":"How do I calculate my gas bill from meter readings?",
-        "acceptedAnswer":{"@type":"Answer","text":"Step 1: Subtract previous meter reading from current reading to get m³ used. Step 2: Convert to kWh using: kWh = m³ × calorific value × 1.02264 ÷ 3.6. Step 3: Multiply kWh by unit rate in pence. Step 4: Add standing charge × number of days. Step 5: Add 5% VAT. Use the Gas Bill Calculator on this page to automate all five steps instantly."}
-      },
-      {
-        "@type":"Question","name":"How much is the average UK gas bill per month in 2026?",
-        "acceptedAnswer":{"@type":"Answer","text":"At Oct–Dec 2026 cap rates, Ofgem's medium use of 9,500 kWh a year costs about £865 a year, or £72 a month averaged over 12 months, including standing charge and VAT. Winter months cost more and summer months less."}
-      }
-    ]
-  }
-  </script>
-
-  <style>
+<style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
       --primary: #1a1a2e; --accent: #e84040; --amber: #f5a623;
@@ -341,6 +264,224 @@
     }
   </style>
   <link rel="stylesheet" href="/site-chrome.css">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://energyconverter.netlify.app/#organization",
+   "name": "Energy Converter UK",
+   "url": "https://energyconverter.netlify.app/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://energyconverter.netlify.app/icon-512.png",
+    "width": 512,
+    "height": 512
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://energyconverter.netlify.app/#website",
+   "url": "https://energyconverter.netlify.app/",
+   "name": "Energy Converter UK",
+   "inLanguage": "en-GB",
+   "publisher": {
+    "@id": "https://energyconverter.netlify.app/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://energyconverter.netlify.app/gas-bill-calculator-uk#webpage",
+   "url": "https://energyconverter.netlify.app/gas-bill-calculator-uk",
+   "name": "Gas Bill Calculator UK: Estimate Your Cost (2026)",
+   "description": "Estimate a UK gas bill from meter readings or kWh, with unit rate, standing charge and 5% VAT. Pre-filled with the Oct–Dec 2026 price cap.",
+   "inLanguage": "en-GB",
+   "isPartOf": {
+    "@id": "https://energyconverter.netlify.app/#website"
+   },
+   "dateModified": "2026-12-05",
+   "breadcrumb": {
+    "@id": "https://energyconverter.netlify.app/gas-bill-calculator-uk#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://energyconverter.netlify.app/gas-bill-calculator-uk#app"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://energyconverter.netlify.app/gas-bill-calculator-uk#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://energyconverter.netlify.app/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Gas Calculators",
+     "item": "https://energyconverter.netlify.app/#calculators"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Gas Bill Calculator UK",
+     "item": "https://energyconverter.netlify.app/gas-bill-calculator-uk"
+    }
+   ]
+  },
+  {
+   "@type": "WebApplication",
+   "name": "Gas Bill Calculator UK",
+   "url": "https://energyconverter.netlify.app/gas-bill-calculator-uk",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "Requires JavaScript",
+   "description": "Estimate a UK gas bill from meter readings or kWh, with unit rate, standing charge and 5% VAT. Pre-filled with the Oct–Dec 2026 price cap.",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "GBP"
+   },
+   "@id": "https://energyconverter.netlify.app/gas-bill-calculator-uk#app"
+  },
+  {
+   "@type": "HowTo",
+   "name": "How to Calculate Your UK Gas Bill",
+   "description": "Step-by-step guide to calculating your UK gas bill from meter readings, including unit rate, standing charge and VAT.",
+   "totalTime": "PT3M",
+   "estimatedCost": {
+    "@type": "MonetaryAmount",
+    "currency": "GBP",
+    "value": "0"
+   },
+   "tool": [
+    {
+     "@type": "HowToTool",
+     "name": "Gas meter readings (current and previous)"
+    },
+    {
+     "@type": "HowToTool",
+     "name": "Gas bill (for unit rate and standing charge)"
+    },
+    {
+     "@type": "HowToTool",
+     "name": "Gas Bill Calculator UK"
+    }
+   ],
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Find your gas usage in kWh",
+     "text": "Either enter your current and previous meter readings in m³ (the calculator converts automatically using the Ofgem formula), or enter your kWh usage directly from your bill.",
+     "url": "https://energyconverter.netlify.app/gas-bill-calculator-uk#step1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Enter your unit rate",
+     "text": "Find your unit rate (pence per kWh) on your gas bill. Under the Oct–Dec 2026 cap it is about 7.59p/kWh before VAT but your exact rate will be on your bill or in your supplier's app.",
+     "url": "https://energyconverter.netlify.app/gas-bill-calculator-uk#step2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Enter standing charge and billing days",
+     "text": "Find your daily standing charge on your bill (about 28.27p/day before VAT under the current cap) and enter the number of days in your billing period — typically 28–31 days for monthly bills or 90 days for quarterly.",
+     "url": "https://energyconverter.netlify.app/gas-bill-calculator-uk#step3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Select VAT rate",
+     "text": "Domestic gas in the UK has 5% VAT. Business and commercial accounts pay 20% VAT. Select the appropriate rate — most households use 5%.",
+     "url": "https://energyconverter.netlify.app/gas-bill-calculator-uk#step4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Read your full bill breakdown",
+     "text": "The calculator shows energy cost (kWh × unit rate), standing charge total, subtotal before VAT, VAT amount, and total bill in pounds. Compare this to your actual bill to verify accuracy or spot billing errors.",
+     "url": "https://energyconverter.netlify.app/gas-bill-calculator-uk#step5"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://energyconverter.netlify.app/gas-bill-calculator-uk#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How is a UK gas bill calculated?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Your gas bill has four components: (1) Energy charge — convert meter reading from m³ to kWh (using the Ofgem formula ), then multiply kWh × unit rate in pence. (2) Standing charge — daily standing charge × days in billing period. (3) Subtotal — add energy charge + standing charge. (4) VAT — add 5% (domestic) or 20% (business). Use the calculator above to automate all four steps."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the Ofgem price cap for gas in 2026?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ofgem's price cap for 1 October to 31 December 2026 averages 7.97p per kWh with a 29.68p daily standing charge (Direct Debit, including 5% VAT). At 9,500 kWh a year that is about £865. Check Ofgem for your region."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is a standing charge on a gas bill?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A fixed daily fee charged regardless of usage. At 29.68p/day including VAT it is £8.90 per 30 days or £108.33 a year."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much VAT is charged on a UK gas bill?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Domestic household gas is charged at 5% VAT (reduced rate). This applies to both the energy charge and the standing charge. For a household paying £72/month, VAT is about £3.40 of that. Business and commercial gas customers pay 20% standard rate VAT. Select the correct VAT rate in the calculator above — if you're a household, use 5%."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why is my gas bill higher than expected?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Common causes: (1) Estimated reading — your supplier estimated your usage rather than using an actual reading, and may have underestimated previously and is now correcting. (2) Price cap change — the unit rate increased at a quarterly boundary mid-billing period. (3) Higher usage — colder weather, an extra occupant, or a faulty boiler. (4) Billing error — use this calculator to manually verify. If our result differs from your bill by more than £5, contact your supplier with the breakdown from this calculator as evidence."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the unit rate for gas in the UK?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The price per kWh of gas used. Ofgem's price cap for 1 October to 31 December 2026 averages 7.97p per kWh with a 29.68p daily standing charge (Direct Debit, including 5% VAT). Your own rate is on your bill."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I calculate my gas bill from meter readings?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use the \"From Meter Readings\" mode in the calculator above. It: (1) subtracts previous from current reading to get m³ used, (2) converts m³ to kWh using CV × 1.02264 ÷ 3.6, (3) multiplies kWh by unit rate, (4) adds standing charge × days, (5) adds VAT. All in one step. Alternatively, see our dedicated M3 to kWh calculator for the energy conversion step only."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the average UK gas bill per month in 2026?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "At Oct–Dec 2026 cap rates, Ofgem's medium use of 9,500 kWh a year costs about £865 a year, or £72 a month averaged over 12 months, including standing charge and VAT. Winter months cost more and summer months less."
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
 </head>
 <body>
 
@@ -362,11 +503,11 @@
 </header>
 
 <!-- BREADCRUMB -->
-<div class="breadcrumb">
+<div class="breadcrumb" role="navigation" aria-label="Breadcrumb">
   <div class="breadcrumb-inner">
-    <a href="/">Home</a><span>›</span>
-    <a href="/#calculators">Gas Calculators</a><span>›</span>
-    <span>Gas Bill Calculator UK</span>
+    <a href="/">Home</a><span aria-hidden="true">›</span>
+    <a href="/#calculators">Gas Calculators</a><span aria-hidden="true">›</span>
+    <span aria-current="page">Gas Bill Calculator UK</span>
   </div>
 </div>
 
@@ -613,7 +754,7 @@
         <div class="sn">4</div>
         <div class="sb">
           <h3>Calculate Subtotal and Add VAT</h3>
-          <p>Add energy cost and standing charge to get the subtotal. Then add 5% VAT for domestic customers (20% for business accounts). Example: £73.24 + £8.48 = £81.72 subtotal. VAT: £81.72 × 5% = £4.09. <strong>Total bill: £85.81</strong>. Note: some prepayment meter customers and those on certain benefits may be eligible for the Warm Home Discount which reduces the annual bill by £150.</p>
+          <p>Add energy cost and standing charge to get the subtotal. Then add 5% VAT for domestic customers (20% for business accounts). Example: £73.24 + £8.48 = £81.72 subtotal. VAT: £81.72 × 5% = £4.09. <strong>Total bill: £85.81</strong>. Eligible households may also get the <a href="https://www.gov.uk/the-warm-home-discount-scheme" target="_blank" rel="noopener">Warm Home Discount</a>, a one-off £150 off the electricity bill (not the gas bill).</p>
         </div>
       </div>
       <div class="step">
@@ -710,7 +851,7 @@
       <li><strong>Insulate</strong> — its estimates are about £190 a year for insulating an empty loft and £200 for cavity walls; see the <a href="/gas-usage-calculator">usage calculator tips</a></li>
       <li><strong>Service your boiler regularly</strong> — use a Gas Safe registered engineer</li>
       <li><strong>Compare tariffs regularly</strong> — use Ofgem's <a href="https://www.ofgem.gov.uk/information-for-household-consumers/energy-bills/energy-price-cap" target="_blank" rel="noopener">price comparison guidance</a> to find deals below the price cap</li>
-      <li><strong>Check for benefit entitlements</strong> — the Warm Home Discount and Winter Fuel Payment may apply</li>
+      <li><strong>Check for benefit entitlements</strong> — the Warm Home Discount (applied to electricity bills) and Winter Fuel Payment may apply</li>
     </ul>
 
     <h3>Gas Bill Calculation for British Gas Customers</h3>
@@ -802,7 +943,7 @@
       <h4>🌐 Official Sources</h4>
       <ul class="sb-links">
         <li><a href="https://www.ofgem.gov.uk/check-if-energy-price-cap-affects-you" target="_blank" rel="noopener">Ofgem Price Cap ↗</a></li>
-        <li><a href="https://www.gov.uk/guidance/gas-and-electricity-meters" target="_blank" rel="noopener">GOV.UK Gas Meters ↗</a></li>
+        <li><a href="https://www.gov.uk/guidance/gas-meter-readings-and-bill-calculation" target="_blank" rel="noopener">GOV.UK Gas Meters ↗</a></li>
         <li><a href="https://www.britishgas.co.uk" target="_blank" rel="noopener">British Gas ↗</a></li>
         <li><a href="https://octopus.energy" target="_blank" rel="noopener">Octopus Energy ↗</a></li>
       </ul>
@@ -821,7 +962,7 @@
   <div class="authority-inner">
     <span class="authority-label">Trusted References:</span>
     <a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem.gov.uk</a>
-    <a href="https://www.gov.uk/guidance/gas-and-electricity-meters" target="_blank" rel="noopener">GOV.UK Gas Meters</a>
+    <a href="https://www.gov.uk/guidance/gas-meter-readings-and-bill-calculation" target="_blank" rel="noopener">GOV.UK Gas Meters</a>
     <a href="https://www.britishgas.co.uk/energy/guides/gas-meter-reading.html" target="_blank" rel="noopener">British Gas Guide</a>
     <a href="https://octopus.energy/help-and-faqs/categories/bills-and-statements/understanding-your-bill/" target="_blank" rel="noopener">Octopus Energy Help</a>
     <a href="https://www.nationalgrid.com/gas-transmission" target="_blank" rel="noopener">National Grid Gas</a>
@@ -862,10 +1003,11 @@
       <h5>Guides</h5>
       <ul>
         <li><a href="/how-to-convert-gas-units-to-kwh">How to Convert Gas Units</a></li>
+        <li><a href="/privacy-policy">Privacy Policy</a></li>
         <li><a href="/cookie-policy">Cookie Policy</a></li>
         <li><button type="button" class="footer-link-btn" data-cookie-settings>Cookie settings</button></li>
         <li><a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem Official ↗</a></li>
-        <li><a href="https://www.gov.uk/guidance/gas-and-electricity-meters" target="_blank" rel="noopener">GOV.UK Meters ↗</a></li>
+        <li><a href="https://www.gov.uk/guidance/gas-meter-readings-and-bill-calculation" target="_blank" rel="noopener">GOV.UK Meters ↗</a></li>
       </ul>
     </div>
   </div>

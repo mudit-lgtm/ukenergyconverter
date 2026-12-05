@@ -47,3 +47,9 @@
 .content-wrap{grid-template-columns:minmax(0,1fr)!important}
 .step>*{min-width:0}
 }
+
+/* Breadcrumb */
+.breadcrumb{background:#f0efea;border-bottom:1px solid #e2e2da;padding:10px 20px}
+.breadcrumb-inner{max-width:1200px;margin:0 auto;font-size:.8rem;color:#555;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.breadcrumb-inner a{color:#c22f2f;text-decoration:none;font-weight:500}
+.breadcrumb .breadcrumb-inner span[aria-current]{color:#555}

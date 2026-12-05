@@ -3,114 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>kW to M3/hr Gas Calculator — Convert Kilowatts to Gas Flow Rate 2026</title>
-  <meta name="description" content="Convert kW to m3/hr gas flow rate and m3/hr to kW. Free UK gas engineer calculator for boiler sizing, pipe sizing, meter capacity and appliance gas demand. Updated 2026.">
-  <meta name="robots" content="index, follow">
+  <title>kW to M3/hr Gas Flow Rate Calculator</title>
+  <meta name="description" content="Convert boiler or appliance kW to gas flow in m³/hr and back, allowing for efficiency and calorific value. Includes U6 meter checks.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://energyconverter.netlify.app/kw-to-m3-hr-gas">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Energy Converter UK">
-  <meta property="og:title" content="kW to M3/hr Gas Calculator — Boiler & Pipe Sizing 2026">
-  <meta property="og:description" content="Free kW to m3/hr gas flow rate calculator. Convert boiler kW rating to gas consumption in cubic metres per hour. Includes pipe sizing reference, meter capacity table and appliance demand guide. Updated 2026.">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="kW to M3/hr Gas Flow Rate Calculator">
+  <meta property="og:description" content="Convert boiler or appliance kW to gas flow in m³/hr and back, allowing for efficiency and calorific value. Includes U6 meter checks.">
   <meta property="og:url" content="https://energyconverter.netlify.app/kw-to-m3-hr-gas">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="kW to M3/hr Gas Flow Calculator 2026 — UK Engineer Tool">
-  <meta name="twitter:description" content="Convert kW gas ratings to m3/hr flow rate for boiler sizing, pipe sizing and meter capacity checks. Free UK gas engineer calculator.">
+  <meta property="og:image" content="https://energyconverter.netlify.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Energy Converter UK: free gas and energy calculators">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="kW to M3/hr Gas Flow Rate Calculator">
+  <meta name="twitter:description" content="Convert boiler or appliance kW to gas flow in m³/hr and back, allowing for efficiency and calorific value. Includes U6 meter checks.">
+  <meta name="twitter:image" content="https://energyconverter.netlify.app/og-image.png">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Schema: BreadcrumbList -->
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
-    {"@type":"ListItem","position":1,"name":"Home","item":"https://energyconverter.netlify.app/"},
-    {"@type":"ListItem","position":2,"name":"Energy Converters","item":"https://energyconverter.netlify.app/#calculators"},
-    {"@type":"ListItem","position":3,"name":"kW to M3/hr Gas Calculator","item":"https://energyconverter.netlify.app/kw-to-m3-hr-gas"}
-  ]}
-  </script>
-
-  <!-- Schema: SoftwareApplication -->
-  <script type="application/ld+json">
-  {
-    "@context":"https://schema.org","@type":"SoftwareApplication",
-    "name":"kW to M3/hr Gas Flow Rate Calculator",
-    "url":"https://energyconverter.netlify.app/kw-to-m3-hr-gas",
-    "applicationCategory":"UtilitiesApplication",
-    "operatingSystem":"Any",
-    "browserRequirements":"Requires JavaScript",
-    "description":"Free dual-mode kW to m3/hr gas flow rate calculator for UK gas engineers, boiler installers and M&E consultants. Converts boiler kW output to gas consumption in m3/hr with custom CV, efficiency, and multi-appliance diversity factor. Includes gas meter capacity reference and pipe sizing guide.",
-    "offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"}
-  }
-  </script>
-
-  <!-- Schema: HowTo -->
-  <script type="application/ld+json">
-  {
-    "@context":"https://schema.org","@type":"HowTo",
-    "name":"How to Convert kW to M3/hr Gas Flow Rate",
-    "description":"Step-by-step guide for gas engineers to convert a boiler or appliance kW rating to gas flow rate in cubic metres per hour (m3/hr), used for pipe sizing, meter capacity checks and multi-appliance gas demand calculations.",
-    "totalTime":"PT3M",
-    "estimatedCost":{"@type":"MonetaryAmount","currency":"GBP","value":"0"},
-    "supply":[
-      {"@type":"HowToSupply","name":"Appliance kW input rating (not output)"},
-      {"@type":"HowToSupply","name":"Gas calorific value (MJ/m³) — from contract or use 39.5 for UK avg"},
-      {"@type":"HowToSupply","name":"Boiler efficiency % (for output-to-input conversion)"}
-    ],
-    "tool":[{"@type":"HowToTool","name":"kW to M3/hr Gas Flow Rate Calculator"}],
-    "step":[
-      {"@type":"HowToStep","position":1,"name":"Determine the kW input rating","text":"Gas pipe sizing and meter capacity checks must use the appliance INPUT rating — the amount of gas energy entering the appliance — not the output (heat delivered). For boilers, divide the output kW by the efficiency: input kW = output kW ÷ efficiency. Example: 30 kW output boiler at 92% efficiency → input = 30 ÷ 0.92 = 32.6 kW input. The kW figure on most UK boiler plates is the rated output — always check the data plate for 'Max input' if available.","url":"https://energyconverter.netlify.app/kw-to-m3-hr-gas#step1"},
-      {"@type":"HowToStep","position":2,"name":"Apply the kW to m3/hr formula","text":"Formula: m³/hr = kW × 3.6 ÷ (CV × VCF). At UK average CV 39.5 MJ/m³ and VCF 1.02264: m³/hr = kW × 3.6 ÷ 40.394 = kW × 0.08912. Example: 32.6 kW input × 0.08912 = 2.906 m³/hr. This is the instantaneous gas flow at full load — the rate required at the gas meter and in the supply pipe at peak demand.","url":"https://energyconverter.netlify.app/kw-to-m3-hr-gas#step2"},
-      {"@type":"HowToStep","position":3,"name":"Apply diversity factor for multiple appliances","text":"When multiple gas appliances are connected to the same supply, a diversity factor reduces the calculated total demand. Not all appliances run simultaneously at full load. BS 6400 and IGE/UP/2 provide diversity factors: for domestic installations with a boiler plus cooker, typical diversity is 0.75–0.90. For commercial, use IGE/UP/2 tables. Multiply the sum of individual appliance m³/hr by the appropriate diversity factor to get design flow rate.","url":"https://energyconverter.netlify.app/kw-to-m3-hr-gas#step3"},
-      {"@type":"HowToStep","position":4,"name":"Check against meter and pipe capacity","text":"Compare your calculated m³/hr against: (1) Gas meter capacity — a U6 domestic meter handles up to 6 m³/hr; U16 handles 16 m³/hr. (2) Pipe capacity — 15mm copper can carry approximately 0.8–1.5 m³/hr at normal domestic pressure (21 mbar); 22mm up to 3–5 m³/hr depending on pipe length and fittings. If your calculated demand exceeds the meter or pipe capacity, upsize accordingly. Always verify with full BS 6891 or IGEM/UP/2 pressure drop calculations for the actual installation.","url":"https://energyconverter.netlify.app/kw-to-m3-hr-gas#step4"}
-    ]
-  }
-  </script>
-
-  <!-- Schema: FAQPage -->
-  <script type="application/ld+json">
-  {
-    "@context":"https://schema.org","@type":"FAQPage",
-    "mainEntity":[
-      {
-        "@type":"Question","name":"How do I convert kW to m3/hr for gas?",
-        "acceptedAnswer":{"@type":"Answer","text":"Formula: m³/hr = kW × 3.6 ÷ (CV × VCF). At UK average CV 39.5 MJ/m³ and VCF 1.02264: m³/hr = kW × 0.08912. Example: a 30 kW boiler requires 30 × 0.08912 = 2.674 m³/hr gas flow. Important: use the INPUT kW rating, not output. For output kW, divide by efficiency first: input kW = output kW ÷ efficiency (e.g. 30 ÷ 0.92 = 32.6 kW input → 2.906 m³/hr)."}
-      },
-      {
-        "@type":"Question","name":"How many m3/hr is a 24kW boiler?",
-        "acceptedAnswer":{"@type":"Answer","text":"A 24 kW boiler (output) at 92% efficiency has an input of 24 ÷ 0.92 = 26.1 kW. Gas flow: 26.1 × 3.6 ÷ (39.5 × 1.02264) = 26.1 × 0.08912 = 2.326 m³/hr. If working from the rated output directly (no efficiency adjustment): 24 × 0.08912 = 2.139 m³/hr. Always use the data plate input rating if available for accurate pipe and meter sizing."}
-      },
-      {
-        "@type":"Question","name":"What is the formula for kW to m3/hr gas?",
-        "acceptedAnswer":{"@type":"Answer","text":"The formula to convert kW to m3/hr of natural gas is: m³/hr = kW × 3.6 ÷ (CV × VCF). Where CV = calorific value in kWh/m³ (UK average 39.5) and VCF = volume correction factor (Ofgem standard 1.02264). The 3.6 factor converts kWh to MJ. At CV 39.5: m³/hr = kW × 3.6 ÷ 40.394 = kW × 0.08912. Reverse formula: kW = m³/hr × CV × VCF ÷ 3.6 = m³/hr × 11.221 (at CV 39.5)."}
-      },
-      {
-        "@type":"Question","name":"How many m3/hr does a 35kW boiler use?",
-        "acceptedAnswer":{"@type":"Answer","text":"A 35 kW output boiler at 92% efficiency: input = 35 ÷ 0.92 = 38.04 kW. Gas flow = 38.04 × 0.08912 = 3.391 m³/hr. At 94% efficiency: input = 37.23 kW → 3.319 m³/hr. Working from rated output directly: 35 × 0.08912 = 3.119 m³/hr (at CV 39.5). A 35 kW boiler is typically used in 4-bedroom houses and requires at minimum a 15mm supply pipe — verify with a full pressure drop calculation."}
-      },
-      {
-        "@type":"Question","name":"What gas meter do I need for a 30kW boiler?",
-        "acceptedAnswer":{"@type":"Answer","text":"A 30 kW output boiler at 92% efficiency requires approximately 2.91 m³/hr gas input. A standard domestic U6 meter (capacity 6 m³/hr) is sufficient for a single boiler of this size. If you are adding a gas hob (0.27–0.45 m³/hr) and gas fire (0.36–0.54 m³/hr), total demand with diversity may reach 3.5–4.0 m³/hr — still within the U6 meter capacity of 6 m³/hr. A U16 meter (16 m³/hr capacity) is needed for commercial-scale installations or multiple large appliances."}
-      },
-      {
-        "@type":"Question","name":"How do I calculate total gas demand for multiple appliances?",
-        "acceptedAnswer":{"@type":"Answer","text":"Step 1: Convert each appliance's kW input to m³/hr using m³/hr = kW × 0.08912. Step 2: Sum all appliance m³/hr values. Step 3: Apply a diversity factor (typically 0.75–0.90 for domestic per BS 6400) to account for non-simultaneous operation. Example: 30 kW boiler (2.67 m³/hr) + 5 kW hob (0.45 m³/hr) + 4 kW fire (0.36 m³/hr) = 3.48 m³/hr total. With diversity factor 0.80: design flow = 3.48 × 0.80 = 2.78 m³/hr."}
-      },
-      {
-        "@type":"Question","name":"What pipe size do I need for a 30kW gas boiler?",
-        "acceptedAnswer":{"@type":"Answer","text":"For a 30 kW output boiler requiring approximately 2.67–2.91 m³/hr gas input, the minimum pipe size depends on pipe length and pressure drop. As a general guide: 15mm copper handles 0.8–1.5 m³/hr for runs under 6 metres; 22mm copper handles 2–4 m³/hr for typical domestic runs; 28mm copper handles 4–8 m³/hr. For a 30 kW boiler, 22mm copper pipe is typically adequate for most domestic layouts. Always perform a full BS 6891 pressure drop calculation for the specific installation length and fitting count — this calculator gives flow rate only."}
-      },
-      {
-        "@type":"Question","name":"How do I convert m3/hr to kW for gas?",
-        "acceptedAnswer":{"@type":"Answer","text":"Reverse formula: kW = m³/hr × CV × VCF ÷ 3.6. At UK average CV 39.5 MJ/m³ and VCF 1.02264: kW = m³/hr × 11.221. Example: a gas meter showing 3 m³/hr flow = 3 × 11.221 = 33.66 kW gas input. To get boiler output kW, multiply by efficiency: 33.66 × 0.92 = 30.97 kW output. Use the M3/hr → kW mode in the calculator above for any flow rate and CV."}
-      },
-      {
-        "@type":"Question","name":"What is the difference between kW input and kW output for a gas boiler?",
-        "acceptedAnswer":{"@type":"Answer","text":"kW output (also called heat output or useful output) is the heat actually delivered to the heating system or hot water. kW input is the rate of gas energy consumed. The difference is accounted for by boiler efficiency: output kW = input kW × efficiency. Modern A-rated condensing boilers: 91–94% efficient. Older non-condensing boilers: 65–80% efficient. For gas pipe sizing and meter capacity checks, you must use the INPUT kW — divide the output kW by the efficiency to get input kW, then convert to m³/hr."}
-      }
-    ]
-  }
-  </script>
-
-  <style>
+<style>
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
     :root{
       --primary:#1a1a2e;--amber:#f5a623;
@@ -401,6 +320,231 @@
     }
   </style>
   <link rel="stylesheet" href="/site-chrome.css">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://energyconverter.netlify.app/#organization",
+   "name": "Energy Converter UK",
+   "url": "https://energyconverter.netlify.app/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://energyconverter.netlify.app/icon-512.png",
+    "width": 512,
+    "height": 512
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://energyconverter.netlify.app/#website",
+   "url": "https://energyconverter.netlify.app/",
+   "name": "Energy Converter UK",
+   "inLanguage": "en-GB",
+   "publisher": {
+    "@id": "https://energyconverter.netlify.app/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://energyconverter.netlify.app/kw-to-m3-hr-gas#webpage",
+   "url": "https://energyconverter.netlify.app/kw-to-m3-hr-gas",
+   "name": "kW to M3/hr Gas Flow Rate Calculator",
+   "description": "Convert boiler or appliance kW to gas flow in m³/hr and back, allowing for efficiency and calorific value. Includes U6 meter checks.",
+   "inLanguage": "en-GB",
+   "isPartOf": {
+    "@id": "https://energyconverter.netlify.app/#website"
+   },
+   "dateModified": "2026-12-05",
+   "breadcrumb": {
+    "@id": "https://energyconverter.netlify.app/kw-to-m3-hr-gas#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://energyconverter.netlify.app/kw-to-m3-hr-gas#app"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://energyconverter.netlify.app/kw-to-m3-hr-gas#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://energyconverter.netlify.app/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Energy Converters",
+     "item": "https://energyconverter.netlify.app/#calculators"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "kW to M3/hr Gas Calculator",
+     "item": "https://energyconverter.netlify.app/kw-to-m3-hr-gas"
+    }
+   ]
+  },
+  {
+   "@type": "WebApplication",
+   "name": "kW to M3/hr Gas Flow Rate Calculator",
+   "url": "https://energyconverter.netlify.app/kw-to-m3-hr-gas",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "Requires JavaScript",
+   "description": "Convert boiler or appliance kW to gas flow in m³/hr and back, allowing for efficiency and calorific value. Includes U6 meter checks.",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "GBP"
+   },
+   "@id": "https://energyconverter.netlify.app/kw-to-m3-hr-gas#app"
+  },
+  {
+   "@type": "HowTo",
+   "name": "How to Convert kW to M3/hr Gas Flow Rate",
+   "description": "Step-by-step guide for gas engineers to convert a boiler or appliance kW rating to gas flow rate in cubic metres per hour (m3/hr), used for pipe sizing, meter capacity checks and multi-appliance gas demand calculations.",
+   "totalTime": "PT3M",
+   "estimatedCost": {
+    "@type": "MonetaryAmount",
+    "currency": "GBP",
+    "value": "0"
+   },
+   "supply": [
+    {
+     "@type": "HowToSupply",
+     "name": "Appliance kW input rating (not output)"
+    },
+    {
+     "@type": "HowToSupply",
+     "name": "Gas calorific value (MJ/m³) — from contract or use 39.5 for UK avg"
+    },
+    {
+     "@type": "HowToSupply",
+     "name": "Boiler efficiency % (for output-to-input conversion)"
+    }
+   ],
+   "tool": [
+    {
+     "@type": "HowToTool",
+     "name": "kW to M3/hr Gas Flow Rate Calculator"
+    }
+   ],
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Determine the kW input rating",
+     "text": "Gas pipe sizing and meter capacity checks must use the appliance INPUT rating — the amount of gas energy entering the appliance — not the output (heat delivered). For boilers, divide the output kW by the efficiency: input kW = output kW ÷ efficiency. Example: 30 kW output boiler at 92% efficiency → input = 30 ÷ 0.92 = 32.6 kW input. The kW figure on most UK boiler plates is the rated output — always check the data plate for 'Max input' if available.",
+     "url": "https://energyconverter.netlify.app/kw-to-m3-hr-gas#step1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Apply the kW to m3/hr formula",
+     "text": "Formula: m³/hr = kW × 3.6 ÷ (CV × VCF). At UK average CV 39.5 MJ/m³ and VCF 1.02264: m³/hr = kW × 3.6 ÷ 40.394 = kW × 0.08912. Example: 32.6 kW input × 0.08912 = 2.906 m³/hr. This is the instantaneous gas flow at full load — the rate required at the gas meter and in the supply pipe at peak demand.",
+     "url": "https://energyconverter.netlify.app/kw-to-m3-hr-gas#step2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Apply diversity factor for multiple appliances",
+     "text": "Add together the flow of every appliance on the same supply. Apply a diversity factor only if the applicable design standard supports it; otherwise use the full total.",
+     "url": "https://energyconverter.netlify.app/kw-to-m3-hr-gas#step3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Check against meter and pipe capacity",
+     "text": "Compare the total with the badged capacity of the meter (6 m³/hr for a U6 meter). Pipe size depends on run length, fittings and permitted pressure drop, so size it with the BS 6891 method or ask a Gas Safe registered engineer.",
+     "url": "https://energyconverter.netlify.app/kw-to-m3-hr-gas#step4"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://energyconverter.netlify.app/kw-to-m3-hr-gas#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I convert kW to m3/hr for gas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Formula: m³/hr = kW(input) × 3.6 ÷ (CV × VCF). At UK average CV 39.5 and VCF 1.02264, this simplifies to m³/hr = kW × 0.08912. Example: 30 kW input × 0.08912 = 2.674 m³/hr. If you have an output kW rating, divide by efficiency first: 30 kW output ÷ 0.92 = 32.6 kW input → 32.6 × 0.08912 = 2.906 m³/hr. Use the calculator above for any appliance, CV or efficiency value."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many m3/hr is a 24kW boiler?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A 24 kW output boiler at 92% efficiency has a gas input of 26.09 kW. Flow rate = 26.09 × 0.08912 = 2.325 m³/hr at CV 39.5. If the data plate gives an input rating, use that instead. This is within the 6 m³/hr badged capacity of a U6 meter, but pipe size depends on run length and fittings, so have it checked against BS 6891."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the formula for kW to m3/hr gas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The formula to convert kW to m³/hr of natural gas is: m³/hr = kW × 3.6 ÷ (CV × VCF). Where CV = calorific value in kWh/m³ (UK average 39.5), VCF = volume correction factor (Ofgem standard 1.02264), and the 3.6 factor converts kWh to MJ. Simplified at CV 39.5: m³/hr = kW × 0.08912. Reverse formula: kW = m³/hr × CV × VCF ÷ 3.6 = m³/hr × 11.221 at CV 39.5."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many m3/hr does a 35kW boiler use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A 35 kW output boiler at 92% efficiency has an input of 35 ÷ 0.92 = 38.04 kW, so flow is about 3.39 m³/hr at CV 39.5. At 94% efficiency it is about 3.32 m³/hr. That is within the 6 m³/hr capacity of a U6 meter, but add your other appliances and have pipe size checked against BS 6891."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What gas meter do I need for a 30kW boiler?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A 30 kW output boiler at 92% efficiency needs about 2.906 m³/hr. That is within the 6 m³/hr capacity of a U6 meter. Add the input ratings of every other appliance on the supply to check the total, and ask a Gas Safe registered engineer to confirm meter and pipe sizing."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I calculate total gas demand for multiple appliances?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Convert each appliance with m³/hr = input kW × 0.08912, then add them. Example: a boiler with 32.6 kW input (2.906 m³/hr), a 3 kW hob (0.267) and a 4 kW fire (0.357) total 3.530 m³/hr with everything on at once. Apply a diversity factor only if the applicable design standard supports it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What pipe size do I need for a 30kW gas boiler?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There is no single answer from the kW rating alone. Pipe size depends on the gas flow, the length of the run, the number of fittings and the permitted pressure drop. For a boiler needing about 2.9 m³/hr, a Gas Safe registered engineer should size the pipe using BS 6891 and the manufacturer's instructions. This calculator gives the flow rate only."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I convert m3/hr to kW for gas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Reverse formula: kW(input) = m³/hr × CV × VCF ÷ 3.6. At CV 39.5: kW = m³/hr × 11.221. Example: gas meter reading showing 3 m³/hr flow = 3 × 11.221 = 33.66 kW gas input. To find boiler output kW, multiply by efficiency: 33.66 × 0.92 = 30.97 kW output. Switch to M3/hr → kW mode in the calculator above for an instant result with your actual CV and efficiency values."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the difference between kW input and kW output for a gas boiler?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "kW output is the useful heat delivered. kW input is the rate of gas energy used, which is higher. Output = input × efficiency. For pipe and meter sizing use input kW. Modern condensing boilers are typically around 90% efficient or higher, while older non-condensing boilers can be as low as 60–70% (see British Gas on boiler efficiency )."
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
 </head>
 <body>
 
@@ -420,11 +564,11 @@
   </div>
 </header>
 
-<div class="breadcrumb">
+<div class="breadcrumb" role="navigation" aria-label="Breadcrumb">
   <div class="breadcrumb-inner">
-    <a href="/">Home</a><span>›</span>
-    <a href="/#calculators">Energy Converters</a><span>›</span>
-    <span>kW to M3/hr Gas Calculator</span>
+    <a href="/">Home</a><span aria-hidden="true">›</span>
+    <a href="/#calculators">Energy Converters</a><span aria-hidden="true">›</span>
+    <span aria-current="page">kW to M3/hr Gas Calculator</span>
   </div>
 </div>
 
@@ -509,7 +653,7 @@
         <div class="form-group">
           <label>Boiler Efficiency <span class="badge badge-gray">%</span></label>
           <input type="number" id="efficiency" value="92" min="50" max="100" step="1">
-          <span class="fn">A-rated condensing: 91–94% · Older non-condensing: 65–80% · Use 100% for input kW</span>
+          <span class="fn">Condensing: about 90%+ · Older non-condensing: can be 60–70% · Use 100% for input kW</span>
         </div>
       </div>
       <div class="efficiency-note" id="eff-note">
@@ -669,10 +813,10 @@
       <div class="fb-main">kW(input) = kW(output) ÷ efficiency</div>
       <div class="fb-sub">→ 30 kW output ÷ 0.92 = 32.61 kW input → 32.61 × 0.08912 = 2.906 m³/hr</div>
       <div class="fb-vars">
-        <div class="fb-var" style="background:rgba(230,81,0,0.07);border-color:rgba(230,81,0,0.2)"><strong>A-rated (ErP A)</strong><span>91–94% typical 2026</span></div>
+        <div class="fb-var" style="background:rgba(230,81,0,0.07);border-color:rgba(230,81,0,0.2)"><strong>Condensing</strong><span>about 90% or higher</span></div>
         <div class="fb-var" style="background:rgba(230,81,0,0.07);border-color:rgba(230,81,0,0.2)"><strong>B-rated</strong><span>86–90%</span></div>
         <div class="fb-var" style="background:rgba(230,81,0,0.07);border-color:rgba(230,81,0,0.2)"><strong>D-rated</strong><span>78–85%</span></div>
-        <div class="fb-var" style="background:rgba(230,81,0,0.07);border-color:rgba(230,81,0,0.2)"><strong>G-rated (old)</strong><span>65–78%</span></div>
+        <div class="fb-var" style="background:rgba(230,81,0,0.07);border-color:rgba(230,81,0,0.2)"><strong>G-rated (old)</strong><span>under 70%</span></div>
       </div>
     </div>
 
@@ -707,7 +851,7 @@ Gas flow  = 32.61 × 3.6 ÷ (39.5 × 1.02264)
         <div class="sn">3</div>
         <div class="sb" id="step3">
           <h3>Apply Diversity Factor for Multiple Appliances</h3>
-          <p>For installations with multiple gas appliances, calculate m³/hr for each individually, sum them, then multiply by the appropriate diversity factor from BS 6400 (domestic) or IGE/UP/2 (commercial). Diversity factors reflect that not all appliances run simultaneously at full load.</p>
+          <p>For installations with several gas appliances, calculate m³/hr for each and add them. The calculator lets you apply a diversity factor, because appliances do not always run at full load together. Use 1.0 unless a competent designer has justified a lower figure from the applicable standard.</p>
           <div class="step-eg">Domestic example:
 30 kW boiler input (32.6 kW)  → 2.906 m³/hr
 5 kW gas hob (input, 100%)    → 0.446 m³/hr
@@ -715,7 +859,7 @@ Gas flow  = 32.61 × 3.6 ÷ (39.5 × 1.02264)
 Total undiversified:            3.709 m³/hr
 Diversity factor (0.80):      × 0.80
 Design flow rate:               2.967 m³/hr</div>
-          <div class="step-tip">BS 6400 diversity factors for domestic: single appliance = 1.0; boiler + one other = 0.85–0.95; boiler + two others = 0.75–0.85. Always confirm with current edition of the standard.</div>
+          <div class="step-tip">The 0.80 factor here is only an illustration of the arithmetic, not a recommended design value.</div>
         </div>
       </div>
       <div class="step">
@@ -725,8 +869,8 @@ Design flow rate:               2.967 m³/hr</div>
           <p>Compare your design flow rate against the installed gas meter capacity and pipe carrying capacity. A standard UK domestic U6 meter handles up to 6 m³/hr. Pipe capacity depends on diameter, length, fittings and operating pressure — use BS 6891 pressure drop tables for detailed sizing.</p>
           <div class="step-eg">Design flow = 2.967 m³/hr
 U6 meter capacity = 6.0 m³/hr  ✓ Adequate
-22mm copper, 10m run ≈ 3.5 m³/hr capacity ✓
-15mm copper, 10m run ≈ 1.2 m³/hr ✗ Insufficient</div>
+Pipe size: check BS 6891 tables for
+your run length and fittings</div>
           <div class="step-warn">This calculator provides flow rate only — it does not replace a full BS 6891 pressure drop calculation. Always verify pipe sizing for the specific installation using measured pipe lengths and fitting counts.</div>
         </div>
       </div>
@@ -795,7 +939,7 @@ U6 meter capacity = 6.0 m³/hr  ✓ Adequate
 
     <!-- GAS METER CAPACITY -->
     <h2>UK Gas Meter Capacity Reference 2026</h2>
-    <p>UK domestic and commercial gas meters are classified by their maximum flow capacity in m³/hr. Selecting the correct meter is a regulatory requirement — an undersized meter will restrict gas flow and cause appliance lockout. Meter selection is also a function of minimum flow (meters have a minimum operating rate, typically 2% of maximum).</p>
+    <p>Gas meters are sized by their maximum flow in m³/hr. Most homes have a U6 meter (G4 or E6 types are the 6 m³/hr equivalents). The meter size is usually printed near the dial, sometimes as Q max. A meter that is too small for the connected load can restrict supply, so changes should go through the supplier and a Gas Safe registered engineer.</p>
 
     <div class="meter-visual">
       <div class="mv-card u6">
@@ -834,7 +978,6 @@ U6 meter capacity = 6.0 m³/hr  ✓ Adequate
         </thead>
         <tbody>
           <tr><td>U6</td><td>6 m³/hr</td><td>67.3 kW</td><td>61.9 kW</td><td>Standard domestic, single boiler</td></tr>
-          <tr class="hl"><td>U6 (with cooker)</td><td>6 m³/hr</td><td>67.3 kW</td><td>61.9 kW</td><td>30 kW boiler + hob + fire — marginal</td></tr>
           <tr><td>U16</td><td>16 m³/hr</td><td>179.5 kW</td><td>165.1 kW</td><td>Large homes, light commercial</td></tr>
           <tr><td>U25</td><td>25 m³/hr</td><td>280.5 kW</td><td>258.1 kW</td><td>Small commercial premises</td></tr>
           <tr><td>U40</td><td>40 m³/hr</td><td>448.9 kW</td><td>413.0 kW</td><td>Medium commercial / industrial</td></tr>
@@ -843,7 +986,7 @@ U6 meter capacity = 6.0 m³/hr  ✓ Adequate
         </tbody>
       </table>
     </div>
-    <p style="font-size:0.78rem;color:var(--muted)">kW input = m³/hr × CV × VCF ÷ 3.6 at CV 39.5,VCF 1.02264. Output kW assumes 92% boiler efficiency. Meter selection must comply with current Gas Industry Unsafe Situations Procedure (GIUSP) and be specified by a Gas Safe registered engineer.</p>
+    <p style="font-size:0.78rem;color:var(--muted)">kW input = m³/hr × CV × VCF ÷ 3.6 at CV 39.5, VCF 1.02264. Output kW assumes 92% boiler efficiency. This table is arithmetic from the badged capacity, not a design check. Ask a Gas Safe registered engineer to confirm meter and pipe sizing.</p>
 
     <!-- AD: In-article 2 -->
     <div class="ad-slot ad-inline">
@@ -894,7 +1037,7 @@ U6 meter capacity = 6.0 m³/hr  ✓ Adequate
         </tbody>
       </table>
     </div>
-    <p style="font-size:0.78rem;color:var(--muted)">Formula: m³/hr = kW × 3.6 ÷ (CV × 1.02264). Highlighted rows show common boiler output ratings converted to input kW at 92% efficiency. For non-condensing boilers at 70–80% efficiency, actual m³/hr will be 15–30% higher than values shown for same output kW.</p>
+    <p style="font-size:0.78rem;color:var(--muted)">Formula: m³/hr = kW × 3.6 ÷ (CV × 1.02264). Highlighted rows show common boiler output ratings converted to input kW at 92% efficiency. A less efficient boiler needs more gas for the same output: at 70% efficiency, m³/hr is about 31% higher than at 92%.</p>
 
     <!-- CTA BLOCK -->
     <div class="cta-block">
@@ -942,7 +1085,7 @@ U6 meter capacity = 6.0 m³/hr  ✓ Adequate
       </details>
       <details>
         <summary>How many m3/hr is a 24kW boiler?</summary>
-        <div class="faq-ans">A <strong>24 kW output combi boiler at 92% efficiency</strong> has a gas input of 26.09 kW. Flow rate = 26.09 × 0.08912 = <strong>2.326 m³/hr</strong> at UK average CV. If reading from the boiler data plate input rating directly, use that figure instead. A U6 domestic meter (6 m³/hr capacity) comfortably handles a 24 kW boiler plus additional domestic appliances. Standard 22mm copper pipework is adequate for this flow rate in typical domestic layouts.</div>
+        <div class="faq-ans">A <strong>24 kW output boiler at 92% efficiency</strong> has a gas input of 26.09 kW. Flow rate = 26.09 × 0.08912 = <strong>2.325 m³/hr</strong> at CV 39.5. If the data plate gives an input rating, use that instead. This is within the 6 m³/hr badged capacity of a U6 meter, but pipe size depends on run length and fittings, so have it checked against BS 6891.</div>
       </details>
       <details>
         <summary>What is the formula for kW to m3/hr gas?</summary>
@@ -950,19 +1093,19 @@ U6 meter capacity = 6.0 m³/hr  ✓ Adequate
       </details>
       <details>
         <summary>How many m3/hr does a 35kW boiler use?</summary>
-        <div class="faq-ans">A <strong>35 kW output boiler at 92% efficiency</strong>: input = 35 ÷ 0.92 = 38.04 kW → flow = 38.04 × 0.08912 = <strong>3.391 m³/hr</strong>. At 93% efficiency: 35 ÷ 0.93 = 37.63 kW → 3.354 m³/hr. At 94%: 3.319 m³/hr. A 35 kW boiler is typical for a 4-bedroom house. A U6 meter (6 m³/hr) remains adequate for a single boiler of this size even with a gas hob added. 22mm supply pipework is usually sufficient depending on pipe run length — verify with BS 6891 pressure drop calculation.</div>
+        <div class="faq-ans">A <strong>35 kW output boiler at 92% efficiency</strong> has an input of 35 ÷ 0.92 = 38.04 kW, so flow is about <strong>3.39 m³/hr</strong> at CV 39.5. At 94% efficiency it is about 3.32 m³/hr. That is within the 6 m³/hr capacity of a U6 meter, but add your other appliances and have pipe size checked against BS 6891.</div>
       </details>
       <details>
         <summary>What gas meter do I need for a 30kW boiler?</summary>
-        <div class="faq-ans">A 30 kW output boiler at 92% efficiency requires approximately <strong>2.906 m³/hr</strong> gas flow. A standard <strong>U6 domestic meter (6 m³/hr capacity)</strong> is adequate for a single 30 kW boiler — even with additional domestic appliances (gas hob ≈ 0.27 m³/hr, gas fire ≈ 0.36 m³/hr), the diversified total remains within 4 m³/hr. A U16 meter is only needed if total undiversified appliance demand exceeds 6 m³/hr, which would require approximately 67+ kW of simultaneous gas input — uncommon in standard UK homes.</div>
+        <div class="faq-ans">A 30 kW output boiler at 92% efficiency needs about <strong>2.906 m³/hr</strong>. That is within the 6 m³/hr capacity of a U6 meter. Add the input ratings of every other appliance on the supply to check the total, and ask a Gas Safe registered engineer to confirm meter and pipe sizing.</div>
       </details>
       <details>
         <summary>How do I calculate total gas demand for multiple appliances?</summary>
-        <div class="faq-ans">Step 1: Convert each appliance to m³/hr using m³/hr = kW(input) × 0.08912. Step 2: Sum all values. Step 3: Apply diversity factor per BS 6400. Example: <strong>30 kW boiler</strong> (32.6 kW input → 2.906 m³/hr) + <strong>gas hob</strong> (3 kW input → 0.267 m³/hr) + <strong>gas fire</strong> (4 kW input → 0.357 m³/hr) = 3.530 m³/hr total. Diversity factor 0.80 → design flow = <strong>2.824 m³/hr</strong>. U6 meter adequate ✓. Enter multiple values manually in the <a href="#calculator">calculator above</a> by summing kW inputs before applying diversity.</div>
+        <div class="faq-ans">Convert each appliance with m³/hr = input kW × 0.08912, then add them. Example: a boiler with 32.6 kW input (2.906 m³/hr), a 3 kW hob (0.267) and a 4 kW fire (0.357) total <strong>3.530 m³/hr</strong> with everything on at once. Apply a diversity factor only if the applicable design standard supports it.</div>
       </details>
       <details>
         <summary>What pipe size do I need for a 30kW gas boiler?</summary>
-        <div class="faq-ans">For a 30 kW output boiler requiring ≈ 2.9 m³/hr gas input, general guidance per BS 6891: <strong>22mm copper</strong> is the standard minimum for most domestic boiler connections. 15mm copper handles ≈ 0.8–1.2 m³/hr (adequate for gas hob only, not a boiler). 28mm copper handles 4–8 m³/hr (only needed for very long runs or multiple large appliances). Always perform a full BS 6891 pressure drop calculation using actual pipe length, number of fittings and available pressure — this calculator provides flow rate only and does not replace engineering calculations.</div>
+        <div class="faq-ans">There is no single answer from the kW rating alone. Pipe size depends on the gas flow, the length of the run, the number of fittings and the permitted pressure drop. For a boiler needing about 2.9 m³/hr, a Gas Safe registered engineer should size the pipe using BS 6891 and the manufacturer's instructions. This calculator gives the flow rate only.</div>
       </details>
       <details>
         <summary>How do I convert m3/hr to kW for gas?</summary>
@@ -970,7 +1113,7 @@ U6 meter capacity = 6.0 m³/hr  ✓ Adequate
       </details>
       <details>
         <summary>What is the difference between kW input and kW output for a gas boiler?</summary>
-        <div class="faq-ans"><strong>kW output</strong> is the useful heat delivered to the heating system or hot water cylinder. <strong>kW input</strong> is the rate of gas energy consumed — always higher than output. The difference is the boiler's efficiency: output = input × efficiency. For pipe sizing and meter capacity, always use input kW. Modern ErP A-rated condensing boilers in 2026: 91–94% efficient. Older non-condensing boilers: 65–80%. A poorly maintained G-rated boiler consumes 30–40% more gas than a modern A-rated equivalent to deliver the same output kW — its m³/hr demand will be proportionally higher.</div>
+        <div class="faq-ans"><strong>kW output</strong> is the useful heat delivered. <strong>kW input</strong> is the rate of gas energy used, which is higher. Output = input × efficiency. For pipe and meter sizing use input kW. Modern condensing boilers are typically around 90% efficient or higher, while older non-condensing boilers can be as low as 60–70% (see <a href="https://www.britishgas.co.uk/heating/guides/boiler-efficiency.html" target="_blank" rel="noopener">British Gas on boiler efficiency</a>).</div>
       </details>
     </div>
 
@@ -1008,10 +1151,8 @@ U6 meter capacity = 6.0 m³/hr  ✓ Adequate
 
     <div class="sb-box">
       <h4>⚙ Boiler Efficiency Guide</h4>
-      <div class="s-row"><span><span class="eff-tag eff-a">ErP A rated</span></span><span class="s-val">91–94%</span></div>
-      <div class="s-row"><span><span class="eff-tag eff-b">B rated</span></span><span class="s-val">86–90%</span></div>
-      <div class="s-row"><span><span class="eff-tag eff-d">D rated</span></span><span class="s-val">78–85%</span></div>
-      <div class="s-row"><span><span class="eff-tag eff-g">G rated (old)</span></span><span class="s-val">65–78%</span></div>
+      <div class="s-row"><span><span class="eff-tag eff-a">ErP A rated</span></span><span class="s-val">90%+</span></div>
+      <div class="s-row"><span><span class="eff-tag eff-g">G rated (old)</span></span><span class="s-val">under 70%</span></div>
       <div class="s-row"><span>Assume unknown</span><span class="s-val">92%</span></div>
     </div>
 
@@ -1044,7 +1185,7 @@ U6 meter capacity = 6.0 m³/hr  ✓ Adequate
   <div class="authority-inner">
     <span class="authority-label">Trusted References:</span>
     <a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem.gov.uk</a>
-    <a href="https://www.gov.uk/guidance/gas-and-electricity-meters" target="_blank" rel="noopener">GOV.UK Gas Meters</a>
+    <a href="https://www.gov.uk/guidance/gas-meter-readings-and-bill-calculation" target="_blank" rel="noopener">GOV.UK Gas Meters</a>
     <a href="https://www.britishgas.co.uk/energy/guides/gas-meter-reading.html" target="_blank" rel="noopener">British Gas Guide</a>
     <a href="https://octopus.energy/help-and-faqs/categories/bills-and-statements/understanding-your-bill/" target="_blank" rel="noopener">Octopus Energy Help</a>
     <a href="https://www.nationalgrid.com/gas-transmission" target="_blank" rel="noopener">National Grid Gas</a>
@@ -1085,10 +1226,11 @@ U6 meter capacity = 6.0 m³/hr  ✓ Adequate
       <h5>Guides</h5>
       <ul>
         <li><a href="/how-to-convert-gas-units-to-kwh">How to Convert Gas Units</a></li>
+        <li><a href="/privacy-policy">Privacy Policy</a></li>
         <li><a href="/cookie-policy">Cookie Policy</a></li>
         <li><button type="button" class="footer-link-btn" data-cookie-settings>Cookie settings</button></li>
         <li><a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem Official ↗</a></li>
-        <li><a href="https://www.gov.uk/guidance/gas-and-electricity-meters" target="_blank" rel="noopener">GOV.UK Meters ↗</a></li>
+        <li><a href="https://www.gov.uk/guidance/gas-meter-readings-and-bill-calculation" target="_blank" rel="noopener">GOV.UK Meters ↗</a></li>
       </ul>
     </div>
   </div>

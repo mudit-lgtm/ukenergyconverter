@@ -3,135 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cubic Feet to kWh Gas Calculator UK — Imperial Gas Meter Converter 2026</title>
-  <meta name="description" content="Convert cubic feet (ft³) or hundreds of cubic feet (Hcf) to kWh for UK imperial gas meters. Uses the official Ofgem formula. Free, instant, works with all UK suppliers including British Gas. Updated 2026.">
-  <meta name="robots" content="index, follow">
+  <title>Cubic Feet to kWh Gas Calculator (Imperial Meters)</title>
+  <meta name="description" content="Convert cubic feet or hundreds of cubic feet from an imperial gas meter to kWh. Includes the formula, dial reading steps and a table.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://energyconverter.netlify.app/cubic-feet-to-kwh-gas">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Energy Converter UK">
-  <meta property="og:title" content="Cubic Feet to kWh Gas Calculator UK — Imperial Gas Meter 2026">
-  <meta property="og:description" content="Free UK calculator to convert cubic feet (ft³) or Hcf to kWh from an imperial gas meter. Full Ofgem formula with CV, VCF and worked examples.">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Cubic Feet to kWh Gas Calculator (Imperial Meters)">
+  <meta property="og:description" content="Convert cubic feet or hundreds of cubic feet from an imperial gas meter to kWh. Includes the formula, dial reading steps and a table.">
   <meta property="og:url" content="https://energyconverter.netlify.app/cubic-feet-to-kwh-gas">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Cubic Feet to kWh Gas Calculator UK 2026">
-  <meta name="twitter:description" content="Convert ft³ or Hcf to kWh for UK imperial gas meters. Ofgem formula, instant results, free.">
+  <meta property="og:image" content="https://energyconverter.netlify.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Energy Converter UK: free gas and energy calculators">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cubic Feet to kWh Gas Calculator (Imperial Meters)">
+  <meta name="twitter:description" content="Convert cubic feet or hundreds of cubic feet from an imperial gas meter to kWh. Includes the formula, dial reading steps and a table.">
+  <meta name="twitter:image" content="https://energyconverter.netlify.app/og-image.png">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Schema: BreadcrumbList -->
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
-    {"@type":"ListItem","position":1,"name":"Home","item":"https://energyconverter.netlify.app/"},
-    {"@type":"ListItem","position":2,"name":"Gas Calculators","item":"https://energyconverter.netlify.app/#calculators"},
-    {"@type":"ListItem","position":3,"name":"Cubic Feet to kWh Gas Calculator","item":"https://energyconverter.netlify.app/cubic-feet-to-kwh-gas"}
-  ]}
-  </script>
-
-  <!-- Schema: SoftwareApplication -->
-  <script type="application/ld+json">
-  {
-    "@context":"https://schema.org","@type":"SoftwareApplication",
-    "name":"Cubic Feet to kWh Gas Calculator",
-    "url":"https://energyconverter.netlify.app/cubic-feet-to-kwh-gas",
-    "applicationCategory":"UtilitiesApplication",
-    "operatingSystem":"Any",
-    "browserRequirements":"Requires JavaScript",
-    "description":"Free UK calculator to convert cubic feet (ft³) or hundreds of cubic feet (Hcf) from an imperial gas meter to kilowatt hours (kWh) using the official Ofgem formula.",
-    "offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"}
-  }
-  </script>
-
-  <!-- Schema: HowTo -->
-  <script type="application/ld+json">
-  {
-    "@context":"https://schema.org","@type":"HowTo",
-    "name":"How to Convert Cubic Feet to kWh for UK Imperial Gas Meters",
-    "description":"Step-by-step guide to converting cubic feet (ft³) from a UK imperial gas meter to kilowatt hours (kWh) using the official Ofgem formula.",
-    "totalTime":"PT3M",
-    "estimatedCost":{"@type":"MonetaryAmount","currency":"GBP","value":"0"},
-    "tool":[
-      {"@type":"HowToTool","name":"Imperial gas meter (ft³ or Hcf readings)"},
-      {"@type":"HowToTool","name":"Gas bill (for calorific value)"},
-      {"@type":"HowToTool","name":"Cubic Feet to kWh Calculator"}
-    ],
-    "step":[
-      {
-        "@type":"HowToStep","position":1,
-        "name":"Read your imperial gas meter",
-        "text":"Note down your current meter reading in cubic feet (ft³) or hundreds of cubic feet (Hcf). Subtract your previous reading to find units used. For dial meters, read each dial left to right, taking the lower number when the needle sits between two digits. Ignore any red dials.",
-        "url":"https://energyconverter.netlify.app/cubic-feet-to-kwh-gas#step1"
-      },
-      {
-        "@type":"HowToStep","position":2,
-        "name":"Convert Hcf to ft³ if needed",
-        "text":"If your meter shows Hcf (hundreds of cubic feet), multiply by 100 to get ft³. Example: 43 Hcf × 100 = 4,300 ft³. If your meter already shows ft³, skip this step.",
-        "url":"https://energyconverter.netlify.app/cubic-feet-to-kwh-gas#step2"
-      },
-      {
-        "@type":"HowToStep","position":3,
-        "name":"Convert cubic feet to cubic metres",
-        "text":"Multiply your ft³ reading by 0.0283168 to convert to cubic metres (m³). Example: 430 ft³ × 0.0283168 = 12.176 m³. This is required because the Ofgem formula works in cubic metres.",
-        "url":"https://energyconverter.netlify.app/cubic-feet-to-kwh-gas#step3"
-      },
-      {
-        "@type":"HowToStep","position":4,
-        "name":"Multiply by calorific value and volume correction factor",
-        "text":"Multiply m³ by your calorific value (from your bill, UK average 39.5 MJ/m³) then by 1.02264 (Ofgem volume correction factor). Example: 12.176 × 39.5 × 1.02264 = 491.84.",
-        "url":"https://energyconverter.netlify.app/cubic-feet-to-kwh-gas#step4"
-      },
-      {
-        "@type":"HowToStep","position":5,
-        "name":"Divide by 3.6 to get kWh",
-        "text":"Divide by 3.6 to convert to kilowatt hours. Example: 491.84 ÷ 3.6 = 136.62 kWh. This is the energy used figure that should match your gas bill.",
-        "url":"https://energyconverter.netlify.app/cubic-feet-to-kwh-gas#step5"
-      }
-    ]
-  }
-  </script>
-
-  <!-- Schema: FAQPage -->
-  <script type="application/ld+json">
-  {
-    "@context":"https://schema.org","@type":"FAQPage",
-    "mainEntity":[
-      {
-        "@type":"Question","name":"How do you convert cubic feet of gas to kWh in the UK?",
-        "acceptedAnswer":{"@type":"Answer","text":"Use the Ofgem formula: kWh = ft³ × 0.0283168 × Calorific Value × 1.02264 ÷ 3.6. First convert ft³ to m³ by multiplying by 0.0283168, then multiply by your calorific value (UK average 39.5 MJ/m³, found on your gas bill), multiply by 1.02264 (volume correction factor), and divide by 3.6. Use our free cubic feet to kWh calculator for an instant result."}
-      },
-      {
-        "@type":"Question","name":"How many kWh is 1 cubic foot of gas?",
-        "acceptedAnswer":{"@type":"Answer","text":"1 cubic foot (ft³) of natural gas equals approximately 0.317 kWh using the UK average calorific value of 39.5 MJ/m³. The full calculation is: (1 × 0.0283168 × 39.5 × 1.02264) ÷ 3.6 = 0.317 kWh. This value varies slightly by UK region — Northern areas may get 0.309 kWh/ft³ while Southern England may get 0.324 kWh/ft³."}
-      },
-      {
-        "@type":"Question","name":"What is an Hcf gas meter reading?",
-        "acceptedAnswer":{"@type":"Answer","text":"Hcf stands for Hundreds of Cubic Feet. Some older UK imperial gas meters measure and display gas in hundreds of cubic feet rather than individual cubic feet. To convert Hcf to cubic feet, simply multiply by 100. Example: 43 Hcf = 4,300 ft³. Then apply the standard cubic feet to kWh formula. Our calculator handles Hcf directly — just select the Hcf input mode."}
-      },
-      {
-        "@type":"Question","name":"How do I read an imperial gas meter with dials?",
-        "acceptedAnswer":{"@type":"Answer","text":"Read each dial from left to right, noting the number the pointer has just passed (the lower number when the needle is between two digits). If the pointer appears exactly on a number, check the next dial to the right — if it shows less than 9, write down that exact number; if it shows 9 or 0, write the number below. Ignore any red dials. Read only 4 dials for standard imperial meters. The result is your reading in ft³ or Hcf depending on the meter model."}
-      },
-      {
-        "@type":"Question","name":"Is my home likely to have an imperial or metric gas meter?",
-        "acceptedAnswer":{"@type":"Answer","text":"UK homes built or renovated since the mid-1990s almost always have metric (m³) meters. Homes built before 1990 — particularly pre-1970s terrace houses, Victorian-era properties, older flats and maisonettes — are more likely to have imperial (ft³ or Hcf) meters. If you're unsure, check the label on your meter or look at your gas bill — it will state whether usage is measured in m³ or ft³."}
-      },
-      {
-        "@type":"Question","name":"Why does my gas bill show kWh but my imperial meter shows cubic feet?",
-        "acceptedAnswer":{"@type":"Answer","text":"All UK gas bills charge in kilowatt hours (kWh) regardless of your meter type. Your supplier reads your cubic feet figure, converts it to kWh using the Ofgem formula (ft³ × 0.0283168 × CV × 1.02264 ÷ 3.6), and charges you for the energy (kWh) not the volume (ft³). This ensures you're billed for the actual heat energy delivered, which is fairer than charging by volume alone since gas energy content varies slightly."}
-      },
-      {
-        "@type":"Question","name":"Should I get my imperial meter replaced with a metric one?",
-        "acceptedAnswer":{"@type":"Answer","text":"Imperial gas meters are still fully functional and legal for billing. However, they are older and harder to read accurately. The UK government's smart meter rollout means that if you request a smart meter, your imperial meter will automatically be replaced with a modern metric smart meter at no cost. Smart meters eliminate estimated bills and show your usage in kWh in real time on an In-Home Display. Contact your energy supplier to arrange a free smart meter installation."}
-      },
-      {
-        "@type":"Question","name":"How accurate is the cubic feet to kWh conversion?",
-        "acceptedAnswer":{"@type":"Answer","text":"When using your bill's exact calorific value, the conversion is highly accurate — within 1–3 kWh on a typical monthly bill. The main source of variation is the calorific value, which changes quarterly. Dial meters can also introduce small reading errors if dials are misread. For maximum accuracy: read your dial meter carefully, use your bill's stated CV (not the UK average), and compare your result to the kWh figure on your bill — they should match within 1–2%."}
-      }
-    ]
-  }
-  </script>
-
-  <style>
+<style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     :root {
       --primary: #1a1a2e; --accent: #e84040; --amber: #f5a623;
@@ -373,6 +271,224 @@
     }
   </style>
   <link rel="stylesheet" href="/site-chrome.css">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://energyconverter.netlify.app/#organization",
+   "name": "Energy Converter UK",
+   "url": "https://energyconverter.netlify.app/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://energyconverter.netlify.app/icon-512.png",
+    "width": 512,
+    "height": 512
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://energyconverter.netlify.app/#website",
+   "url": "https://energyconverter.netlify.app/",
+   "name": "Energy Converter UK",
+   "inLanguage": "en-GB",
+   "publisher": {
+    "@id": "https://energyconverter.netlify.app/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://energyconverter.netlify.app/cubic-feet-to-kwh-gas#webpage",
+   "url": "https://energyconverter.netlify.app/cubic-feet-to-kwh-gas",
+   "name": "Cubic Feet to kWh Gas Calculator (Imperial Meters)",
+   "description": "Convert cubic feet or hundreds of cubic feet from an imperial gas meter to kWh. Includes the formula, dial reading steps and a table.",
+   "inLanguage": "en-GB",
+   "isPartOf": {
+    "@id": "https://energyconverter.netlify.app/#website"
+   },
+   "dateModified": "2026-12-05",
+   "breadcrumb": {
+    "@id": "https://energyconverter.netlify.app/cubic-feet-to-kwh-gas#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://energyconverter.netlify.app/cubic-feet-to-kwh-gas#app"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://energyconverter.netlify.app/cubic-feet-to-kwh-gas#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://energyconverter.netlify.app/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Gas Calculators",
+     "item": "https://energyconverter.netlify.app/#calculators"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Cubic Feet to kWh Calculator",
+     "item": "https://energyconverter.netlify.app/cubic-feet-to-kwh-gas"
+    }
+   ]
+  },
+  {
+   "@type": "WebApplication",
+   "name": "Cubic Feet to kWh Gas Calculator",
+   "url": "https://energyconverter.netlify.app/cubic-feet-to-kwh-gas",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "Requires JavaScript",
+   "description": "Convert cubic feet or hundreds of cubic feet from an imperial gas meter to kWh. Includes the formula, dial reading steps and a table.",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "GBP"
+   },
+   "@id": "https://energyconverter.netlify.app/cubic-feet-to-kwh-gas#app"
+  },
+  {
+   "@type": "HowTo",
+   "name": "How to Convert Cubic Feet to kWh for UK Imperial Gas Meters",
+   "description": "Step-by-step guide to converting cubic feet (ft³) from a UK imperial gas meter to kilowatt hours (kWh) using the official Ofgem formula.",
+   "totalTime": "PT3M",
+   "estimatedCost": {
+    "@type": "MonetaryAmount",
+    "currency": "GBP",
+    "value": "0"
+   },
+   "tool": [
+    {
+     "@type": "HowToTool",
+     "name": "Imperial gas meter (ft³ or Hcf readings)"
+    },
+    {
+     "@type": "HowToTool",
+     "name": "Gas bill (for calorific value)"
+    },
+    {
+     "@type": "HowToTool",
+     "name": "Cubic Feet to kWh Calculator"
+    }
+   ],
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Read your imperial gas meter",
+     "text": "Note down your current meter reading in cubic feet (ft³) or hundreds of cubic feet (Hcf). Subtract your previous reading to find units used. For dial meters, read each dial left to right, taking the lower number when the needle sits between two digits. Ignore any red dials.",
+     "url": "https://energyconverter.netlify.app/cubic-feet-to-kwh-gas#step1"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Convert Hcf to ft³ if needed",
+     "text": "If your meter shows Hcf (hundreds of cubic feet), multiply by 100 to get ft³. Example: 43 Hcf × 100 = 4,300 ft³. If your meter already shows ft³, skip this step.",
+     "url": "https://energyconverter.netlify.app/cubic-feet-to-kwh-gas#step2"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Convert cubic feet to cubic metres",
+     "text": "Multiply your ft³ reading by 0.0283168 to convert to cubic metres (m³). Example: 430 ft³ × 0.0283168 = 12.176 m³. This is required because the Ofgem formula works in cubic metres.",
+     "url": "https://energyconverter.netlify.app/cubic-feet-to-kwh-gas#step3"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Multiply by calorific value and volume correction factor",
+     "text": "Multiply m³ by your calorific value (from your bill, UK average 39.5 MJ/m³) then by 1.02264 (Ofgem volume correction factor). Example: 12.176 × 39.5 × 1.02264 = 491.84.",
+     "url": "https://energyconverter.netlify.app/cubic-feet-to-kwh-gas#step4"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Divide by 3.6 to get kWh",
+     "text": "Divide by 3.6 to convert to kilowatt hours. Example: 491.84 ÷ 3.6 = 136.62 kWh. This is the energy used figure that should match your gas bill.",
+     "url": "https://energyconverter.netlify.app/cubic-feet-to-kwh-gas#step5"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://energyconverter.netlify.app/cubic-feet-to-kwh-gas#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do you convert cubic feet of gas to kWh in the UK?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use the Ofgem formula: kWh = ft³ × 0.0283168 × Calorific Value × 1.02264 ÷ 3.6. First convert ft³ to m³ (× 0.0283168), multiply by your CV from your bill (UK average 39.5 MJ/m³), multiply by the VCF (1.02264), then divide by 3.6. Or use the free calculator above — select ft³ or Hcf mode and enter your readings for an instant result."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many kWh is 1 cubic foot of gas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "At a calorific value of 39.5 MJ/m³, 1 ft³ is about 0.317 kWh : (1 × 0.0283168 × 39.5 × 1.02264) ÷ 3.6. The figure changes with the calorific value, so use the one on your bill."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is an Hcf gas meter reading?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Hcf means Hundreds of Cubic Feet. Some older UK imperial meters display in Hcf rather than individual ft³. To convert: multiply Hcf × 100 to get ft³, then apply the standard formula. Example: 43 Hcf × 100 = 4,300 ft³. Our calculator handles Hcf directly — select \"Hcf\" mode and enter your Hcf reading. The calculator multiplies by 100 automatically before applying the Ofgem formula."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I read an imperial dial gas meter?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Read each dial left to right. For each dial, write the number the pointer has just passed (the lower number when between two digits). If a pointer appears exactly on a digit, check the next dial to the right — if it shows less than 9, write the exact number; if it shows 9, subtract 1. Ignore all red dials. The resulting 4-digit number is your meter reading in ft³ or Hcf. See the dial reading guide above for visual examples."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is my home likely to have an imperial or metric gas meter?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Check the meter itself. Imperial meters are marked ft³, CF, cubic feet or hundreds of cubic feet; metric meters are marked m³. The age of the building is not a reliable guide because meters get replaced. Your bill also shows the unit used. If unsure, use our gas units to kWh calculator, which supports both types."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does my bill show kWh when my meter shows cubic feet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "All UK gas bills charge in kWh regardless of meter type. Your supplier converts your ft³ reading to kWh using the Ofgem formula before calculating your bill. kWh billing is fairer than ft³ billing because the same volume of gas can contain different amounts of heat energy depending on composition, temperature and pressure. By charging in kWh, your bill reflects the actual energy delivered to your home."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I get my imperial meter replaced with a smart meter?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It can be worth asking. A smart meter can send readings automatically, which reduces estimated bills, and comes with an in-home display. Contact your gas supplier to find out whether your property is eligible and when it can be fitted."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How accurate is the cubic feet to kWh conversion?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Using your bill's exact CV, the conversion is accurate to within 1–3 kWh on a typical monthly bill. The main sources of error are: (1) using the wrong CV — always use your bill's stated value, not the UK average; (2) dial misreading — one misread dial introduces a 100-unit / ~317 kWh error; (3) mid-period CV changes. If your result consistently differs from your bill by more than 5 kWh, check for dial misreads or contact your supplier to verify the CV applied."
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
 </head>
 <body>
 
@@ -394,11 +510,11 @@
 </header>
 
 <!-- BREADCRUMB -->
-<div class="breadcrumb">
+<div class="breadcrumb" role="navigation" aria-label="Breadcrumb">
   <div class="breadcrumb-inner">
-    <a href="/">Home</a><span>›</span>
-    <a href="/#calculators">Gas Calculators</a><span>›</span>
-    <span>Cubic Feet to kWh Gas Calculator</span>
+    <a href="/">Home</a><span aria-hidden="true">›</span>
+    <a href="/#calculators">Gas Calculators</a><span aria-hidden="true">›</span>
+    <span aria-current="page">Cubic Feet to kWh Calculator</span>
   </div>
 </div>
 
@@ -520,8 +636,8 @@
 
     <!-- WHAT IS AN IMPERIAL GAS METER -->
     <h2>What Is a UK Imperial Gas Meter?</h2>
-    <p>An imperial gas meter measures gas volume in cubic feet (ft³) rather than cubic metres (m³). All meters installed in UK homes before the mid-1990s were imperial — and many remain in service today, particularly in pre-war terrace houses, Victorian-era flats and older semi-detached properties. If your gas meter shows four main digits labelled ft³, CF, cubic feet or Hcf (hundreds of cubic feet), you have an imperial meter and this is the correct calculator for you.</p>
-    <p>Despite measuring in cubic feet, your energy bill will still show kilowatt hours (kWh) — because all UK suppliers are legally required to convert to kWh before charging you. The conversion uses the <a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem</a>-mandated formula, which first converts ft³ to m³ (by multiplying by 0.0283168), then applies the same calorific value and correction factor used for metric meters. Our calculator above does all of this automatically.</p>
+    <p>An imperial gas meter measures gas volume in cubic feet (ft³) rather than cubic metres (m³). New meters register in cubic metres, but <a href="https://www.gov.uk/guidance/gas-meter-readings-and-bill-calculation" target="_blank" rel="noopener">imperial meters are still used for billing</a>. If your meter is labelled ft³, CF, cubic feet or hundreds of cubic feet, this is the calculator for you.</p>
+    <p>Although the meter measures cubic feet, your bill shows kilowatt hours (kWh). The conversion first turns ft³ into m³ (multiply by 0.0283168), then applies the same calorific value and 1.02264 correction factor used for metric meters. The calculator above does both steps.</p>
 
     <!-- THE FORMULA -->
     <h2>The Ofgem Formula: Cubic Feet to kWh</h2>
@@ -761,10 +877,10 @@ Example (ft³ meter):
     <h2>Imperial Gas Meters in the UK</h2>
 
     <h3>Are Imperial Meters Still Legal in the UK?</h3>
-    <p>Yes — imperial gas meters are still fully legal and approved for use in the UK. There is no requirement to replace a working imperial meter simply because it measures in cubic feet. Ofgem requires all suppliers to be capable of billing from both imperial and metric readings. However, imperial meters are older technology and may be less accurate than modern metric or smart meters. If your meter is over 20 years old, it may benefit from testing — contact your supplier or National Grid's meter helpline.</p>
+    <p>A working imperial meter can still be used for billing. If you think your meter is reading incorrectly, contact your gas supplier, who can arrange for it to be checked.</p>
 
     <h3>Getting a Smart Meter to Replace Your Imperial Meter</h3>
-    <p>Under the UK government's smart meter rollout, every household is entitled to a free smart meter installation. When you request a smart meter, your old imperial meter is removed and replaced with a modern SMETS2 smart meter — which measures in cubic metres and transmits readings automatically every 30 minutes. You'll also receive a free In-Home Display showing your gas usage in kWh and cost in real time. To arrange a free replacement, contact your energy supplier directly. Most major suppliers including <a href="https://www.britishgas.co.uk" target="_blank" rel="noopener">British Gas</a> and <a href="https://octopus.energy" target="_blank" rel="noopener">Octopus Energy</a> offer online booking.</p>
+    <p>If you ask your supplier about a smart meter, an imperial meter would be replaced with a metric smart meter that can send readings automatically. Availability and installation dates depend on your supplier and property.</p>
 
     <h3>Why Imperial Meter Readings Sometimes Differ From Your Bill</h3>
     <ul>
@@ -784,7 +900,7 @@ Example (ft³ meter):
       </details>
       <details>
         <summary>How many kWh is 1 cubic foot of gas?</summary>
-        <div class="faq-ans">At the UK average calorific value of 39.5 MJ/m³, <strong>1 ft³ = approximately 0.317 kWh</strong>. Full calculation: (1 × 0.0283168 × 39.5 × 1.02264) ÷ 3.6 = 0.317 kWh. This varies by region — see the <a href="#cv-table">calorific value table above</a>. Northern Scotland averages ~0.309 kWh/ft³; London can reach 0.333 kWh/ft³.</div>
+        <div class="faq-ans">At a calorific value of 39.5 MJ/m³, <strong>1 ft³ is about 0.317 kWh</strong>: (1 × 0.0283168 × 39.5 × 1.02264) ÷ 3.6. The figure changes with the calorific value, so use the one on your bill.</div>
       </details>
       <details>
         <summary>What is an Hcf gas meter reading?</summary>
@@ -796,7 +912,7 @@ Example (ft³ meter):
       </details>
       <details>
         <summary>Is my home likely to have an imperial or metric gas meter?</summary>
-        <div class="faq-ans">UK homes <strong>built or renovated since the mid-1990s</strong> almost always have metric (m³) meters. Pre-1990 homes — particularly Victorian terraces, older semi-detached properties and pre-war flats — are more likely to have imperial (ft³ or Hcf) meters. Check your meter label for ft³, CF or Hcf (imperial) or m³, M, ³ (metric). Your gas bill will also state the unit type. If unsure, use our <a href="/gas-units-to-kwh-calculator">gas units to kWh calculator</a> which supports both types.</div>
+        <div class="faq-ans">Check the meter itself. Imperial meters are marked ft³, CF, cubic feet or hundreds of cubic feet; metric meters are marked m³. The age of the building is not a reliable guide because meters get replaced. Your bill also shows the unit used. If unsure, use our <a href="/gas-units-to-kwh-calculator">gas units to kWh calculator</a>, which supports both types.</div>
       </details>
       <details>
         <summary>Why does my bill show kWh when my meter shows cubic feet?</summary>
@@ -804,7 +920,7 @@ Example (ft³ meter):
       </details>
       <details>
         <summary>Should I get my imperial meter replaced with a smart meter?</summary>
-        <div class="faq-ans">A smart meter replacement is <strong>free</strong> and worth requesting if you have an imperial meter. Benefits include: no more dial reading errors, automatic submissions to your supplier, real-time usage display in kWh and £, no estimated bills, and a newer more accurate meter. Contact your energy supplier to book — <a href="https://www.britishgas.co.uk" target="_blank" rel="noopener">British Gas</a>, <a href="https://octopus.energy" target="_blank" rel="noopener">Octopus</a> and all major UK suppliers offer free online booking for smart meter upgrades.</div>
+        <div class="faq-ans">It can be worth asking. A smart meter can send readings automatically, which reduces estimated bills, and comes with an in-home display. Contact your gas supplier to find out whether your property is eligible and when it can be fitted.</div>
       </details>
       <details>
         <summary>How accurate is the cubic feet to kWh conversion?</summary>
@@ -893,7 +1009,7 @@ Example (ft³ meter):
   <div class="authority-inner">
     <span class="authority-label">Trusted References:</span>
     <a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem.gov.uk</a>
-    <a href="https://www.gov.uk/guidance/gas-and-electricity-meters" target="_blank" rel="noopener">GOV.UK Gas Meters</a>
+    <a href="https://www.gov.uk/guidance/gas-meter-readings-and-bill-calculation" target="_blank" rel="noopener">GOV.UK Gas Meters</a>
     <a href="https://www.britishgas.co.uk/energy/guides/gas-meter-reading.html" target="_blank" rel="noopener">British Gas Guide</a>
     <a href="https://octopus.energy/help-and-faqs/categories/bills-and-statements/understanding-your-bill/" target="_blank" rel="noopener">Octopus Energy Help</a>
     <a href="https://www.nationalgrid.com/gas-transmission" target="_blank" rel="noopener">National Grid Gas</a>
@@ -934,10 +1050,11 @@ Example (ft³ meter):
       <h5>Guides</h5>
       <ul>
         <li><a href="/how-to-convert-gas-units-to-kwh">How to Convert Gas Units</a></li>
+        <li><a href="/privacy-policy">Privacy Policy</a></li>
         <li><a href="/cookie-policy">Cookie Policy</a></li>
         <li><button type="button" class="footer-link-btn" data-cookie-settings>Cookie settings</button></li>
         <li><a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem Official ↗</a></li>
-        <li><a href="https://www.gov.uk/guidance/gas-and-electricity-meters" target="_blank" rel="noopener">GOV.UK Meters ↗</a></li>
+        <li><a href="https://www.gov.uk/guidance/gas-meter-readings-and-bill-calculation" target="_blank" rel="noopener">GOV.UK Meters ↗</a></li>
       </ul>
     </div>
   </div>

@@ -3,179 +3,33 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Gas Units to kWh Calculator UK — Imperial & Metric Meter Converter (Free)</title>
-  <meta name="description" content="Convert gas units to kWh for imperial (cubic feet) and metric (cubic metres) UK gas meters. Uses Ofgem's official formula. Works with British Gas, Octopus & all UK suppliers. Free, instant, no signup.">
-  <meta name="robots" content="index, follow">
+  <title>Gas Units to kWh Calculator: Metric &amp; Imperial</title>
+  <meta name="description" content="Turn gas meter units into kWh for metric (m³) or imperial (ft³) meters. Identify your meter type, see both formulas and check worked examples.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="https://energyconverter.netlify.app/gas-units-to-kwh-calculator">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Energy Converter UK">
-  <meta property="og:title" content="Gas Units to kWh Calculator UK — Imperial & Metric Converter">
-  <meta property="og:description" content="Convert gas units to kWh for both imperial and metric UK gas meters. Ofgem-formula compliant. Free, instant, no signup required.">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Gas Units to kWh Calculator: Metric &amp; Imperial">
+  <meta property="og:description" content="Turn gas meter units into kWh for metric (m³) or imperial (ft³) meters. Identify your meter type, see both formulas and check worked examples.">
   <meta property="og:url" content="https://energyconverter.netlify.app/gas-units-to-kwh-calculator">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Gas Units to kWh Calculator UK — Imperial & Metric Converter">
-  <meta name="twitter:description" content="Convert gas units to kWh for both imperial and metric UK gas meters. Free Ofgem-compliant calculator.">
+  <meta property="og:image" content="https://energyconverter.netlify.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Energy Converter UK: free gas and energy calculators">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gas Units to kWh Calculator: Metric &amp; Imperial">
+  <meta name="twitter:description" content="Turn gas meter units into kWh for metric (m³) or imperial (ft³) meters. Identify your meter type, see both formulas and check worked examples.">
+  <meta name="twitter:image" content="https://energyconverter.netlify.app/og-image.png">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Schema: BreadcrumbList -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {"@type":"ListItem","position":1,"name":"Home","item":"https://energyconverter.netlify.app/"},
-      {"@type":"ListItem","position":2,"name":"Gas Calculators","item":"https://energyconverter.netlify.app/#calculators"},
-      {"@type":"ListItem","position":3,"name":"Gas Units to kWh Calculator","item":"https://energyconverter.netlify.app/gas-units-to-kwh-calculator"}
-    ]
-  }
-  </script>
-
-  <!-- Schema: SoftwareApplication -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "Gas Units to kWh Calculator",
-    "url": "https://energyconverter.netlify.app/gas-units-to-kwh-calculator",
-    "applicationCategory": "UtilitiesApplication",
-    "operatingSystem": "Any",
-    "browserRequirements": "Requires JavaScript",
-    "description": "Free UK calculator that converts gas units to kWh for both imperial (cubic feet) and metric (cubic metres) gas meters using the official Ofgem formula.",
-    "offers": {"@type":"Offer","price":"0","priceCurrency":"GBP"}
-  }
-  </script>
-
-  <!-- Schema: HowTo -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "HowTo",
-    "name": "How to Convert Gas Units to kWh",
-    "description": "Step-by-step guide to converting gas units (cubic feet or cubic metres) to kilowatt hours for UK gas meters using the official Ofgem formula.",
-    "totalTime": "PT3M",
-    "estimatedCost": {"@type":"MonetaryAmount","currency":"GBP","value":"0"},
-    "tool": [
-      {"@type":"HowToTool","name":"Gas meter reading (current and previous)"},
-      {"@type":"HowToTool","name":"Gas bill (for calorific value)"},
-      {"@type":"HowToTool","name":"Gas Units to kWh Calculator"}
-    ],
-    "step": [
-      {
-        "@type": "HowToStep",
-        "position": 1,
-        "name": "Identify your meter type",
-        "text": "Check whether you have a metric (m³) or imperial (ft³/CF) gas meter. Metric meters show 'm3' or a superscript ³ symbol. Imperial meters show 'ft³', 'CF', or 'cubic feet'. Older UK homes (pre-1990) often have imperial meters.",
-        "url": "https://energyconverter.netlify.app/gas-units-to-kwh-calculator#identify-meter"
-      },
-      {
-        "@type": "HowToStep",
-        "position": 2,
-        "name": "Read your meter and note units used",
-        "text": "Record your current gas meter reading and subtract your previous reading to find the units consumed in the billing period. For metric meters units are in m³; for imperial meters units are in ft³.",
-        "url": "https://energyconverter.netlify.app/gas-units-to-kwh-calculator#read-meter"
-      },
-      {
-        "@type": "HowToStep",
-        "position": 3,
-        "name": "Find your calorific value",
-        "text": "Locate the calorific value (CV) on your gas bill — typically 37.5–43.0 MJ/m³ in the UK with a national average of 39.5 MJ/m³. If your bill shows MJ/m³, divide by 3.6 to convert to kWh/m³.",
-        "url": "https://energyconverter.netlify.app/gas-units-to-kwh-calculator#calorific-value"
-      },
-      {
-        "@type": "HowToStep",
-        "position": 4,
-        "name": "Select meter type and enter readings",
-        "text": "Choose 'Metric (m³)' or 'Imperial (ft³)' in the calculator, enter your units used and calorific value. For imperial meters the calculator automatically applies the ft³ to m³ conversion factor (0.0283168) before the Ofgem formula.",
-        "url": "https://energyconverter.netlify.app/gas-units-to-kwh-calculator#calculator"
-      },
-      {
-        "@type": "HowToStep",
-        "position": 5,
-        "name": "Read your kWh result and verify",
-        "text": "Your result in kWh should closely match the kWh figure on your gas bill. Minor differences arise from CV rounding. Use the Gas Bill Calculator to multiply kWh by your unit rate (pence/kWh) and add standing charges to get your total cost in pounds.",
-        "url": "https://energyconverter.netlify.app/gas-units-to-kwh-calculator#result"
-      }
-    ]
-  }
-  </script>
-
-  <!-- Schema: FAQPage -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "How do I convert gas units to kWh?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "For metric meters: kWh = units (m³) × Calorific Value × 1.02264 ÷ 3.6. For imperial meters: kWh = units (ft³) × 0.0283168 × Calorific Value × 1.02264 ÷ 3.6. Use the calculator above — select your meter type, enter units used and calorific value for an instant result."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What is 1 unit of gas in kWh?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "For metric meters: 1 unit = 1 m³ ≈ 11.22 kWh (at UK average CV of 39.5 MJ/m³). For imperial meters: 1 unit = 1 ft³ ≈ 0.317 kWh. The exact value depends on your calorific value, which is printed on your gas bill."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Do I have an imperial or metric gas meter?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Metric meters (installed since ~1990) show 'm3', 'M' or ³ on the display and readings in the hundreds or low thousands. Imperial meters (older properties) show 'ft³', 'CF' or 'cubic feet' and readings in the tens of thousands. If unsure, check your gas bill — it should state the meter type or show a conversion factor applied."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How many kWh is 100 gas units?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "For metric meters: 100 m³ ≈ 1,122 kWh (at CV 39.5 MJ/m³). For imperial meters: 100 ft³ ≈ 31.7 kWh (at CV 39.5 MJ/m³). At the Oct–Dec 2026 cap average of 7.97p/kWh including VAT, 100 metric units cost about £89.43 before the standing charge."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Why do imperial and metric gas meters give such different readings?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Because the units measure very different volumes. 1 cubic metre (metric) = 35.315 cubic feet (imperial). So an imperial meter reading of 35,315 ft³ equals the same gas as a metric reading of 1,000 m³. Both convert to the same kWh figure when the correct formula is applied."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How do I convert gas units to kWh for British Gas?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "British Gas uses the same Ofgem formula as all UK suppliers. Find the calorific value on your British Gas bill (usually 39.2–40.8 MJ/m³). For metric meters: multiply your units by the CV, then by 1.02264, then divide by 3.6. Or use the calculator above — it handles both metric and imperial British Gas meters."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "What is the gas unit conversion formula used by Ofgem?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Ofgem's official formula for metric meters is: kWh = m³ × Calorific Value × 1.02264 ÷ 3.6. For imperial meters, first multiply ft³ by 0.0283168 to convert to m³, then apply the same formula. The 1.02264 is the volume correction factor and 3.6 converts MJ to kWh."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "How many gas units does a UK home use per month?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Ofgem's medium consumption value from 1 July 2026 is 9,500 kWh of gas a year. On a metric meter that is about 847 m³ a year, or 71 m³ a month on average; on an imperial meter it is about 2,490 ft³ a month. Real monthly use is much higher in winter than in summer."
-        }
-      }
-    ]
-  }
-  </script>
-
-  <style>
+<style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
@@ -463,6 +317,223 @@
     }
   </style>
   <link rel="stylesheet" href="/site-chrome.css">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://energyconverter.netlify.app/#organization",
+   "name": "Energy Converter UK",
+   "url": "https://energyconverter.netlify.app/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://energyconverter.netlify.app/icon-512.png",
+    "width": 512,
+    "height": 512
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://energyconverter.netlify.app/#website",
+   "url": "https://energyconverter.netlify.app/",
+   "name": "Energy Converter UK",
+   "inLanguage": "en-GB",
+   "publisher": {
+    "@id": "https://energyconverter.netlify.app/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://energyconverter.netlify.app/gas-units-to-kwh-calculator#webpage",
+   "url": "https://energyconverter.netlify.app/gas-units-to-kwh-calculator",
+   "name": "Gas Units to kWh Calculator: Metric & Imperial",
+   "description": "Turn gas meter units into kWh for metric (m³) or imperial (ft³) meters. Identify your meter type, see both formulas and check worked examples.",
+   "inLanguage": "en-GB",
+   "isPartOf": {
+    "@id": "https://energyconverter.netlify.app/#website"
+   },
+   "dateModified": "2026-12-05",
+   "breadcrumb": {
+    "@id": "https://energyconverter.netlify.app/gas-units-to-kwh-calculator#breadcrumb"
+   },
+   "mainEntity": {
+    "@id": "https://energyconverter.netlify.app/gas-units-to-kwh-calculator#app"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://energyconverter.netlify.app/gas-units-to-kwh-calculator#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://energyconverter.netlify.app/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Gas Calculators",
+     "item": "https://energyconverter.netlify.app/#calculators"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Gas Units to kWh Calculator",
+     "item": "https://energyconverter.netlify.app/gas-units-to-kwh-calculator"
+    }
+   ]
+  },
+  {
+   "@type": "WebApplication",
+   "name": "Gas Units to kWh Calculator",
+   "url": "https://energyconverter.netlify.app/gas-units-to-kwh-calculator",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Any",
+   "browserRequirements": "Requires JavaScript",
+   "description": "Turn gas meter units into kWh for metric (m³) or imperial (ft³) meters. Identify your meter type, see both formulas and check worked examples.",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "GBP"
+   },
+   "@id": "https://energyconverter.netlify.app/gas-units-to-kwh-calculator#app"
+  },
+  {
+   "@type": "HowTo",
+   "name": "How to Convert Gas Units to kWh",
+   "description": "Step-by-step guide to converting gas units (cubic feet or cubic metres) to kilowatt hours for UK gas meters using the official Ofgem formula.",
+   "totalTime": "PT3M",
+   "estimatedCost": {
+    "@type": "MonetaryAmount",
+    "currency": "GBP",
+    "value": "0"
+   },
+   "tool": [
+    {
+     "@type": "HowToTool",
+     "name": "Gas meter reading (current and previous)"
+    },
+    {
+     "@type": "HowToTool",
+     "name": "Gas bill (for calorific value)"
+    },
+    {
+     "@type": "HowToTool",
+     "name": "Gas Units to kWh Calculator"
+    }
+   ],
+   "step": [
+    {
+     "@type": "HowToStep",
+     "position": 1,
+     "name": "Identify your meter type",
+     "text": "Check whether you have a metric (m³) or imperial (ft³/CF) gas meter. Metric meters show 'm3' or a superscript ³ symbol. Imperial meters show 'ft³', 'CF', or 'cubic feet'. Imperial meters are an older type that is still in use.",
+     "url": "https://energyconverter.netlify.app/gas-units-to-kwh-calculator#identify-meter"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 2,
+     "name": "Read your meter and note units used",
+     "text": "Record your current gas meter reading and subtract your previous reading to find the units consumed in the billing period. For metric meters units are in m³; for imperial meters units are in ft³.",
+     "url": "https://energyconverter.netlify.app/gas-units-to-kwh-calculator#read-meter"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 3,
+     "name": "Find your calorific value",
+     "text": "Locate the calorific value (CV) on your gas bill — typically 37.5–43.0 MJ/m³ in the UK with a national average of 39.5 MJ/m³. If your bill shows MJ/m³, divide by 3.6 to convert to kWh/m³.",
+     "url": "https://energyconverter.netlify.app/gas-units-to-kwh-calculator#calorific-value"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 4,
+     "name": "Select meter type and enter readings",
+     "text": "Choose 'Metric (m³)' or 'Imperial (ft³)' in the calculator, enter your units used and calorific value. For imperial meters the calculator automatically applies the ft³ to m³ conversion factor (0.0283168) before the Ofgem formula.",
+     "url": "https://energyconverter.netlify.app/gas-units-to-kwh-calculator#calculator"
+    },
+    {
+     "@type": "HowToStep",
+     "position": 5,
+     "name": "Read your kWh result and verify",
+     "text": "Your result in kWh should closely match the kWh figure on your gas bill. Minor differences arise from CV rounding. Use the Gas Bill Calculator to multiply kWh by your unit rate (pence/kWh) and add standing charges to get your total cost in pounds."
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://energyconverter.netlify.app/gas-units-to-kwh-calculator#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I convert gas units to kWh?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Metric meters (m³): kWh = units × Calorific Value × 1.02264 ÷ 3.6 Imperial meters (ft³): kWh = units × 0.0283168 × Calorific Value × 1.02264 ÷ 3.6 Or use the calculator above — select your meter type, enter current and previous readings, and get your kWh instantly. The UK average calorific value is 39.5 MJ/m³ if you don't have your bill to hand."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is 1 unit of gas in kWh?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For metric meters : 1 unit = 1 m³ ≈ 11.22 kWh (at UK average CV 39.5 MJ/m³) For imperial meters : 1 unit = 1 ft³ ≈ 0.317 kWh (at UK average CV 39.5 MJ/m³) The exact value depends on your calorific value, which is printed on your gas bill."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I have an imperial or metric gas meter?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Metric meters (newer meters): display shows \"m³\", \"M\" or ³ symbol. Readings are typically in the hundreds or low thousands. Imperial meters (older properties): display shows \"ft³\", \"CF\" or \"cubic feet\". Readings are typically in the tens of thousands. If still unsure, check your gas bill — it should state your meter type, or show a conversion factor of 0.0283168 applied (confirming imperial). Your gas supplier can also confirm from your account."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many kWh is 100 gas units?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Metric (100 m³): 100 × 39.5 × 1.02264 ÷ 3.6 = 1,122.1 kWh ≈ £89.43 at 7.97p/kWh Imperial (100 ft³): 100 × 0.0283168 × 39.5 × 1.02264 ÷ 3.6 = 31.77 kWh ≈ £2.53 at 7.97p/kWh The vast difference is why identifying your meter type correctly is essential before calculating your bill."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why are imperial and metric readings so different?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Because the units represent very different volumes of gas. 1 cubic metre = 35.315 cubic feet. So 1,000 m³ of gas on a metric meter would show as approximately 35,315 ft³ on an imperial meter measuring the same gas. Both convert to exactly the same kWh figure when the correct formula is used — metric calculators apply the ft³ → m³ conversion (× 0.0283168) automatically."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I convert gas units to kWh for British Gas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "British Gas uses the same Ofgem formula as all UK suppliers. To match your British Gas bill exactly: find the calorific value shown on your bill (it varies by area and billing period), select your meter type in the calculator above, enter your units and CV, and click calculate. Our result will match British Gas's billing calculation to within rounding tolerance."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the Ofgem formula for converting gas units?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Metric: kWh = m³ × CV × 1.02264 ÷ 3.6 Imperial: kWh = ft³ × 0.0283168 × CV × 1.02264 ÷ 3.6 Where: CV = Calorific Value (MJ/m³, typically 39.5) · 1.02264 = Volume Correction Factor (adjusts for temperature/pressure) · ÷ 3.6 = converts MJ to kWh. This formula is mandated by Ofgem for all UK gas billing."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many gas units does a UK home use per month?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ofgem's medium consumption value from 1 July 2026 is 9,500 kWh of gas a year. On a metric meter that is about 847 m³ a year, or 71 m³ a month on average; on an imperial meter it is about 2,490 ft³ a month. Real monthly use is much higher in winter than in summer."
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
 </head>
 <body>
 
@@ -484,13 +555,11 @@
 </header>
 
 <!-- BREADCRUMB -->
-<div class="breadcrumb">
+<div class="breadcrumb" role="navigation" aria-label="Breadcrumb">
   <div class="breadcrumb-inner">
-    <a href="/">Home</a>
-    <span>›</span>
-    <a href="/#calculators">Gas Calculators</a>
-    <span>›</span>
-    <span>Gas Units to kWh Calculator</span>
+    <a href="/">Home</a><span aria-hidden="true">›</span>
+    <a href="/#calculators">Gas Calculators</a><span aria-hidden="true">›</span>
+    <span aria-current="page">Gas Units to kWh Calculator</span>
   </div>
 </div>
 
@@ -525,7 +594,7 @@
           </button>
           <button class="meter-btn" id="btn-imperial" onclick="setMeterType('imperial')">
             🏚️ Imperial (ft³ / CF)
-            <small>Older meters · Pre-1990 homes</small>
+            <small>Older meters marked ft³</small>
           </button>
         </div>
       </div>
@@ -624,7 +693,7 @@
       <div class="meter-type-card metric-card">
         <div class="mtc-header">
           <span class="mtc-icon">📊</span>
-          <div class="mtc-title">Metric Meter (m³)<small>Most UK homes since ~1990</small></div>
+          <div class="mtc-title">Metric Meter (m³)<small>Newer meters, marked m³</small></div>
         </div>
         <div class="mtc-detail">Display shows "m³", "M" or superscript ³</div>
         <div class="mtc-detail">Readings typically 0 – 9,999 m³</div>
@@ -636,7 +705,7 @@
       <div class="meter-type-card imperial-card">
         <div class="mtc-header">
           <span class="mtc-icon">🏚️</span>
-          <div class="mtc-title">Imperial Meter (ft³)<small>Older UK homes, pre-1990</small></div>
+          <div class="mtc-title">Imperial Meter (ft³)<small>Older meters, marked ft³</small></div>
         </div>
         <div class="mtc-detail">Display shows "ft³", "CF" or "cubic feet"</div>
         <div class="mtc-detail">Readings typically 0 – 99,999 ft³</div>
@@ -672,7 +741,7 @@
         <div class="step-num">3</div>
         <div class="step-body">
           <h3 id="calorific-value">Find Your Calorific Value</h3>
-          <p>The calorific value (CV) is the amount of energy in each cubic metre of your gas supply. Find it in the usage breakdown section of your gas bill — look for "CV", "calorific value", or "energy content". It may be shown as MJ/m³: divide by 3.6 to get kWh/m³. Can't find it? Use the <strong>UK average of 39.5 MJ/m³</strong>. See the <a href="#cv-table">calorific value table below</a> for typical values by area.</p>
+          <p>The calorific value (CV) is the amount of energy in each cubic metre of your gas supply. Find it in the usage breakdown section of your gas bill — look for "CV", "calorific value", or "energy content". It may be shown as MJ/m³: divide by 3.6 to get kWh/m³. Can't find it? <strong>39.5 MJ/m³</strong> is a common default.</p>
         </div>
       </div>
       <div class="step-item">
@@ -781,33 +850,28 @@
     <p style="font-size:0.78rem;color:var(--muted)">All calculations use CV 39.5 MJ/m³, VCF 1.02264, unit rate 7.97p/kWh including VAT (Oct–Dec 2026). Costs exclude the standing charge. Use the <a href="/gas-bill-calculator-uk">gas bill calculator</a> for a full cost breakdown.</p>
 
     <!-- CV TABLE -->
-    <h2 id="cv-table">Calorific Value and kWh per M3</h2>
-    <p>Calorific value changes the result of every volume conversion. Find the figure on your bill, then compare it with the examples below.</p>
-
+    <h2 id="cv-table">The Same Energy on Metric and Imperial Meters</h2>
+    <p>This table works backwards from energy to meter units. It shows why imperial readings move much faster than metric ones for the same gas.</p>
     <div class="table-wrap">
       <table>
-        <thead>
-          <tr><th>CV (MJ/m³)</th><th>1 m³ in kWh</th><th>86 m³ in kWh</th></tr>
-        </thead>
+        <thead><tr><th>Energy used (kWh)</th><th>Metric units (m³)</th><th>Imperial units (ft³)</th><th>Imperial units (hundreds of ft³)</th></tr></thead>
         <tbody>
-          <tr><td>37.5</td><td>10.65 kWh</td><td>916.1 kWh</td></tr>
-          <tr><td>38.5</td><td>10.94 kWh</td><td>940.5 kWh</td></tr>
-          <tr><td>39.0</td><td>11.08 kWh</td><td>952.8 kWh</td></tr>
-          <tr class="metric-row highlight-row"><td>39.5 (common default)</td><td>11.22 kWh</td><td>965.0 kWh</td></tr>
-          <tr><td>40.0</td><td>11.36 kWh</td><td>977.2 kWh</td></tr>
-          <tr><td>40.5</td><td>11.50 kWh</td><td>989.4 kWh</td></tr>
-          <tr><td>41.0</td><td>11.65 kWh</td><td>1,001.6 kWh</td></tr>
-          <tr><td>43.0</td><td>12.21 kWh</td><td>1,050.5 kWh</td></tr>
+          <tr><td>100</td><td>8.9</td><td>315</td><td>3.15</td></tr>
+          <tr><td>250</td><td>22.3</td><td>787</td><td>7.87</td></tr>
+          <tr><td>500</td><td>44.6</td><td>1,574</td><td>15.74</td></tr>
+          <tr><td>1,000</td><td>89.1</td><td>3,147</td><td>31.47</td></tr>
+          <tr><td>2,000</td><td>178.2</td><td>6,295</td><td>62.95</td></tr>
+          <tr><td>5,000</td><td>445.6</td><td>15,737</td><td>157.37</td></tr>
         </tbody>
       </table>
     </div>
-    <p style="font-size:0.78rem;color:var(--muted)">These are example calorific values, not regional averages. The figure applied to your bill depends on your gas distribution zone and changes over time, so use the one printed on your bill.</p>
+    <p style="font-size:0.78rem;color:var(--muted)">At CV 39.5 MJ/m³ and VCF 1.02264. Use the calorific value on your bill for your own figures. For a side-by-side table of kWh per m³ at different calorific values, see the <a href="/gas-m3-to-kwh-calculator">gas m³ to kWh calculator</a>.</p>
 
     <!-- SEO CONTENT -->
     <h2>Gas Units to kWh: Complete UK Guide</h2>
 
     <h3>What Is a "Gas Unit" in the UK?</h3>
-    <p>A gas unit simply means one increment on your gas meter display — but what that increment represents depends on your meter type. For the approximately 80% of UK homes with a <strong>metric meter</strong>, one unit = one cubic metre (m³) of gas. For the remaining 20% (mostly older properties) with an <strong>imperial meter</strong>, one unit = one cubic foot (ft³) of gas.</p>
+    <p>A gas unit is one increment on your meter display, and what it represents depends on the meter. On a <strong>metric meter</strong> one unit is one cubic metre (m³) of gas. On an <strong>imperial meter</strong> the unit is based on cubic feet, often shown in hundreds of cubic feet, so check the label on the meter or your bill.</p>
     <p>Since 1 cubic metre = 35.315 cubic feet, a metric meter reading of 1,000 m³ is exactly the same volume of gas as an imperial meter reading of 35,315 ft³. Both convert to the same kWh figure when the correct formula is applied — the unit on your bill is always kWh regardless of which meter type you have. This is explained in detail in our <a href="/how-to-convert-gas-units-to-kwh">complete guide to converting gas units</a>.</p>
 
     <h3>Why Don't Gas Suppliers Just Put kWh on the Meter?</h3>
@@ -820,7 +884,7 @@
     <p>All UK regulated gas suppliers — <a href="https://www.britishgas.co.uk" target="_blank" rel="noopener">British Gas</a>, <a href="https://octopus.energy" target="_blank" rel="noopener">Octopus Energy</a>, <a href="https://www.edfenergy.com" target="_blank" rel="noopener">EDF</a>, Scottish Power, E.ON, and others — use exactly the same Ofgem formula to convert your meter reading to kWh. The only thing that varies between suppliers and billing periods is the calorific value, which they must display on your bill. If you're comparing quotes between suppliers, make sure you're comparing like-for-like kWh figures rather than unit readings.</p>
 
     <h3>Smart Meters and Gas Units</h3>
-    <p>Smart meters send automatic readings to your supplier and typically display both your raw meter reading (m³ or ft³) and a calculated kWh figure. If your smart meter shows kWh directly, there's nothing to calculate — that's already the final figure for billing. If it shows m³ or ft³, use our calculator above to convert. Note that smart meter displays refresh every 30 minutes, so readings taken at different times of day will show slightly different consumption figures.</p>
+    <p>Smart meters send automatic readings to your supplier and typically display both your raw meter reading (m³ or ft³) and a calculated kWh figure. If your smart meter shows kWh directly, there's nothing to calculate — that's already the final figure for billing. If it shows m³ or ft³, use our calculator above to convert.</p>
 
     <h3>Related Gas Conversion Tools</h3>
     <p>Once you have your kWh figure, explore these related calculators: <a href="/gas-m3-to-kwh-calculator">gas m3 to kWh calculator</a> (dedicated metric converter with calorific value table), <a href="/cubic-feet-to-kwh-gas">cubic feet to kWh calculator</a> (dedicated imperial converter), <a href="/gas-bill-calculator-uk">gas bill calculator UK</a> (converts kWh to pounds including VAT), <a href="/gas-usage-calculator">gas usage calculator</a> (daily/monthly/annual projections), and our <a href="/gas-m3-to-kwh-calculator">complete M3 to kWh conversion guide</a>.</p>
@@ -841,13 +905,13 @@
         <div class="faq-answer">
           For <strong>metric meters</strong>: 1 unit = 1 m³ ≈ <strong>11.22 kWh</strong> (at UK average CV 39.5 MJ/m³)<br>
           For <strong>imperial meters</strong>: 1 unit = 1 ft³ ≈ <strong>0.317 kWh</strong> (at UK average CV 39.5 MJ/m³)<br><br>
-          The exact value depends on your calorific value — see your gas bill or the <a href="#cv-table">calorific value table above</a>.
+          The exact value depends on your calorific value, which is printed on your gas bill.
         </div>
       </details>
       <details>
         <summary>Do I have an imperial or metric gas meter?</summary>
         <div class="faq-answer">
-          <strong>Metric meters</strong> (most homes since ~1990): display shows "m³", "M" or ³ symbol. Readings are typically in the hundreds or low thousands.<br><br>
+          <strong>Metric meters</strong> (newer meters): display shows "m³", "M" or ³ symbol. Readings are typically in the hundreds or low thousands.<br><br>
           <strong>Imperial meters</strong> (older properties): display shows "ft³", "CF" or "cubic feet". Readings are typically in the tens of thousands.<br><br>
           If still unsure, check your gas bill — it should state your meter type, or show a conversion factor of 0.0283168 applied (confirming imperial). Your gas supplier can also confirm from your account.
         </div>
@@ -869,7 +933,7 @@
       <details>
         <summary>How do I convert gas units to kWh for British Gas?</summary>
         <div class="faq-answer">
-          British Gas uses the same Ofgem formula as all UK suppliers. To match your British Gas bill exactly: find the calorific value shown on your bill (typically 39.2–40.8 MJ/m³), select your meter type in the calculator above, enter your units and CV, and click calculate. Our result will match British Gas's billing calculation to within rounding tolerance.
+          British Gas uses the same Ofgem formula as all UK suppliers. To match your British Gas bill exactly: find the calorific value shown on your bill (it varies by area and billing period), select your meter type in the calculator above, enter your units and CV, and click calculate. Our result will match British Gas's billing calculation to within rounding tolerance.
         </div>
       </details>
       <details>
@@ -936,7 +1000,7 @@
       <h4>🌐 Official Resources</h4>
       <ul class="sidebar-link-list">
         <li><a href="https://www.ofgem.gov.uk/information-for-household-consumers/energy-bills" target="_blank" rel="noopener">Ofgem Energy Bills ↗</a></li>
-        <li><a href="https://www.gov.uk/guidance/gas-and-electricity-meters" target="_blank" rel="noopener">GOV.UK Gas Meters ↗</a></li>
+        <li><a href="https://www.gov.uk/guidance/gas-meter-readings-and-bill-calculation" target="_blank" rel="noopener">GOV.UK Gas Meters ↗</a></li>
         <li><a href="https://www.nationalgrid.com/gas-transmission" target="_blank" rel="noopener">National Grid Gas ↗</a></li>
         <li><a href="https://www.britishgas.co.uk/energy/guides/gas-meter-reading.html" target="_blank" rel="noopener">British Gas Meter Guide ↗</a></li>
       </ul>
@@ -954,7 +1018,7 @@
   <div class="authority-inner">
     <span class="authority-label">Trusted References:</span>
     <a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem.gov.uk</a>
-    <a href="https://www.gov.uk/guidance/gas-and-electricity-meters" target="_blank" rel="noopener">GOV.UK Gas Meters</a>
+    <a href="https://www.gov.uk/guidance/gas-meter-readings-and-bill-calculation" target="_blank" rel="noopener">GOV.UK Gas Meters</a>
     <a href="https://www.britishgas.co.uk/energy/guides/gas-meter-reading.html" target="_blank" rel="noopener">British Gas Guide</a>
     <a href="https://octopus.energy/help-and-faqs/categories/bills-and-statements/understanding-your-bill/" target="_blank" rel="noopener">Octopus Energy Help</a>
     <a href="https://www.nationalgrid.com/gas-transmission" target="_blank" rel="noopener">National Grid Gas</a>
@@ -995,10 +1059,11 @@
       <h5>Guides</h5>
       <ul>
         <li><a href="/how-to-convert-gas-units-to-kwh">How to Convert Gas Units</a></li>
+        <li><a href="/privacy-policy">Privacy Policy</a></li>
         <li><a href="/cookie-policy">Cookie Policy</a></li>
         <li><button type="button" class="footer-link-btn" data-cookie-settings>Cookie settings</button></li>
         <li><a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem Official ↗</a></li>
-        <li><a href="https://www.gov.uk/guidance/gas-and-electricity-meters" target="_blank" rel="noopener">GOV.UK Meters ↗</a></li>
+        <li><a href="https://www.gov.uk/guidance/gas-meter-readings-and-bill-calculation" target="_blank" rel="noopener">GOV.UK Meters ↗</a></li>
       </ul>
     </div>
   </div>
