@@ -43,13 +43,7 @@
     "operatingSystem": "Any",
     "browserRequirements": "Requires JavaScript",
     "description": "Free UK calculator that converts gas units to kWh for both imperial (cubic feet) and metric (cubic metres) gas meters using the official Ofgem formula.",
-    "offers": {"@type":"Offer","price":"0","priceCurrency":"GBP"},
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.8",
-      "reviewCount": "986",
-      "bestRating": "5"
-    }
+    "offers": {"@type":"Offer","price":"0","priceCurrency":"GBP"}
   }
   </script>
 
@@ -142,7 +136,7 @@
         "name": "How many kWh is 100 gas units?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "For metric meters: 100 m³ ≈ 1,122 kWh (at CV 39.5 MJ/m³). For imperial meters: 100 ft³ ≈ 31.7 kWh (at CV 39.5 MJ/m³). At Ofgem's Q1 2025 unit rate of 7.42p/kWh, 100 metric units costs approximately £82.98 before standing charge and VAT."
+          "text": "For metric meters: 100 m³ ≈ 1,122 kWh (at CV 39.5 MJ/m³). For imperial meters: 100 ft³ ≈ 31.7 kWh (at CV 39.5 MJ/m³). At the Oct–Dec 2026 cap average of 7.97p/kWh including VAT, 100 metric units cost about £89.43 before the standing charge."
         }
       },
       {
@@ -603,7 +597,7 @@
             <span class="r-val"><span id="res-m3">—</span> m³</span>
           </div>
           <div class="result-row">
-            <span class="r-label">Estimated Cost (7.42p/kWh)</span>
+            <span class="r-label">Estimated Cost (7.97p/kWh)</span>
             <span class="r-val">£<span id="res-cost">—</span></span>
           </div>
           <div class="result-row">
@@ -733,25 +727,25 @@
         <div class="ex-type met-label">📊 Metric Example 1 — Weekly</div>
         <div class="ex-data">20 m³ used · CV: 39.5 MJ/m³</div>
         <div class="ex-result">224.41 kWh</div>
-        <div class="ex-calc">(20 × 39.5 × 1.02264) ÷ 3.6<br>= 807.89 ÷ 3.6 = 224.41 kWh<br>Cost at 7.42p ≈ £16.63</div>
+        <div class="ex-calc">(20 × 39.5 × 1.02264) ÷ 3.6<br>= 807.89 ÷ 3.6 = 224.41 kWh<br>Cost at 7.97p ≈ £17.89</div>
       </div>
       <div class="example-card imp">
         <div class="ex-type imp-label">🏚️ Imperial Example 1 — Weekly</div>
         <div class="ex-data">706 ft³ used · CV: 39.5 MJ/m³</div>
         <div class="ex-result">224.32 kWh</div>
-        <div class="ex-calc">(706 × 0.0283168 × 39.5 × 1.02264) ÷ 3.6<br>= 807.57 ÷ 3.6 = 224.32 kWh<br>Cost at 7.42p ≈ £16.62</div>
+        <div class="ex-calc">(706 × 0.0283168 × 39.5 × 1.02264) ÷ 3.6<br>= 807.57 ÷ 3.6 = 224.32 kWh<br>Cost at 7.97p ≈ £17.88</div>
       </div>
       <div class="example-card met">
         <div class="ex-type met-label">📊 Metric Example 2 — Monthly</div>
         <div class="ex-data">86 m³ used · CV: 40.2 MJ/m³</div>
         <div class="ex-result">982 kWh</div>
-        <div class="ex-calc">(86 × 40.2 × 1.02264) ÷ 3.6<br>= 3,535 ÷ 3.6 = 981.9 kWh<br>Cost at 7.42p ≈ £72.85</div>
+        <div class="ex-calc">(86 × 40.2 × 1.02264) ÷ 3.6<br>= 3,535 ÷ 3.6 = 981.9 kWh<br>Cost at 7.97p ≈ £78.26</div>
       </div>
       <div class="example-card imp">
         <div class="ex-type imp-label">🏚️ Imperial Example 2 — Monthly</div>
         <div class="ex-data">3,037 ft³ used · CV: 40.2 MJ/m³</div>
         <div class="ex-result">982 kWh</div>
-        <div class="ex-calc">(3,037 × 0.0283168 × 40.2 × 1.02264) ÷ 3.6<br>= 3,534 ÷ 3.6 = 981.6 kWh<br>Cost at 7.42p ≈ £72.83</div>
+        <div class="ex-calc">(3,037 × 0.0283168 × 40.2 × 1.02264) ÷ 3.6<br>= 3,534 ÷ 3.6 = 981.6 kWh<br>Cost at 7.97p ≈ £78.23</div>
       </div>
     </div>
 
@@ -769,29 +763,29 @@
             <th>Units Used</th>
             <th>Meter Type</th>
             <th>kWh</th>
-            <th>Cost (7.42p)</th>
+            <th>Cost (7.97p)</th>
             <th>Typical Usage Period</th>
           </tr>
         </thead>
         <tbody>
-          <tr class="metric-row"><td>1 m³</td><td>Metric</td><td>11.22 kWh</td><td>£0.83</td><td>~2 hrs heating</td></tr>
-          <tr class="imperial-row"><td>35 ft³</td><td>Imperial</td><td>11.13 kWh</td><td>£0.83</td><td>≈ 1 m³</td></tr>
-          <tr class="metric-row"><td>5 m³</td><td>Metric</td><td>56.10 kWh</td><td>£4.15</td><td>~1 day winter</td></tr>
-          <tr class="imperial-row"><td>177 ft³</td><td>Imperial</td><td>56.15 kWh</td><td>£4.17</td><td>≈ 5 m³</td></tr>
-          <tr class="metric-row highlight-row"><td>20 m³</td><td>Metric</td><td>224.41 kWh</td><td>£16.60</td><td>~1 week winter</td></tr>
-          <tr class="imperial-row"><td>706 ft³</td><td>Imperial</td><td>224.32 kWh</td><td>£16.62</td><td>≈ 20 m³</td></tr>
-          <tr class="metric-row"><td>50 m³</td><td>Metric</td><td>561.03 kWh</td><td>£41.49</td><td>Monthly summer</td></tr>
-          <tr class="imperial-row"><td>1,766 ft³</td><td>Imperial</td><td>560.03 kWh</td><td>£41.55</td><td>≈ 50 m³</td></tr>
-          <tr class="metric-row highlight-row"><td>86 m³</td><td>Metric</td><td>964.97 kWh</td><td>£71.37</td><td>UK avg monthly</td></tr>
-          <tr class="imperial-row highlight-row"><td>3,037 ft³</td><td>Imperial</td><td>961.6 kWh</td><td>£71.35</td><td>UK avg monthly</td></tr>
-          <tr class="metric-row"><td>100 m³</td><td>Metric</td><td>1,122.06 kWh</td><td>£82.98</td><td>Monthly winter</td></tr>
-          <tr class="imperial-row"><td>3,531 ft³</td><td>Imperial</td><td>1,118.1 kWh</td><td>£82.96</td><td>≈ 100 m³</td></tr>
-          <tr class="metric-row"><td>200 m³</td><td>Metric</td><td>2,244.13 kWh</td><td>£165.97</td><td>~2 winter months</td></tr>
-          <tr class="metric-row highlight-row"><td>1,030 m³</td><td>Metric</td><td>11,557 kWh</td><td>£854.71</td><td>UK avg annual</td></tr>
+          <tr class="metric-row"><td>1 m³</td><td>Metric</td><td>11.22 kWh</td><td>£0.89</td><td>~2 hrs heating</td></tr>
+          <tr class="imperial-row"><td>35 ft³</td><td>Imperial</td><td>11.12 kWh</td><td>£0.89</td><td>≈ 1 m³</td></tr>
+          <tr class="metric-row"><td>5 m³</td><td>Metric</td><td>56.10 kWh</td><td>£4.47</td><td>~1 day winter</td></tr>
+          <tr class="imperial-row"><td>177 ft³</td><td>Imperial</td><td>56.24 kWh</td><td>£4.48</td><td>≈ 5 m³</td></tr>
+          <tr class="metric-row highlight-row"><td>20 m³</td><td>Metric</td><td>224.41 kWh</td><td>£17.89</td><td>~1 week winter</td></tr>
+          <tr class="imperial-row"><td>706 ft³</td><td>Imperial</td><td>224.32 kWh</td><td>£17.88</td><td>≈ 20 m³</td></tr>
+          <tr class="metric-row"><td>50 m³</td><td>Metric</td><td>561.03 kWh</td><td>£44.71</td><td>Monthly summer</td></tr>
+          <tr class="imperial-row"><td>1,766 ft³</td><td>Imperial</td><td>561.12 kWh</td><td>£44.72</td><td>≈ 50 m³</td></tr>
+          <tr class="metric-row highlight-row"><td>86 m³</td><td>Metric</td><td>964.97 kWh</td><td>£76.91</td><td>UK avg monthly</td></tr>
+          <tr class="imperial-row highlight-row"><td>3,037 ft³</td><td>Imperial</td><td>964.95 kWh</td><td>£76.91</td><td>UK avg monthly</td></tr>
+          <tr class="metric-row"><td>100 m³</td><td>Metric</td><td>1,122.06 kWh</td><td>£89.43</td><td>Monthly winter</td></tr>
+          <tr class="imperial-row"><td>3,531 ft³</td><td>Imperial</td><td>1,121.91 kWh</td><td>£89.42</td><td>≈ 100 m³</td></tr>
+          <tr class="metric-row"><td>200 m³</td><td>Metric</td><td>2,244.13 kWh</td><td>£178.86</td><td>~2 winter months</td></tr>
+          <tr class="metric-row highlight-row"><td>1,030 m³</td><td>Metric</td><td>11,557.25 kWh</td><td>£921.11</td><td>UK avg annual</td></tr>
         </tbody>
       </table>
     </div>
-    <p style="font-size:0.78rem;color:var(--muted)">All calculations use CV 39.5 MJ/m³, VCF 1.02264, unit rate 7.42p/kWh. Costs exclude standing charge and VAT. Use the <a href="/gas-bill-calculator-uk">gas bill calculator</a> for a full cost breakdown.</p>
+    <p style="font-size:0.78rem;color:var(--muted)">All calculations use CV 39.5 MJ/m³, VCF 1.02264, unit rate 7.97p/kWh including VAT (Oct–Dec 2026). Costs exclude the standing charge. Use the <a href="/gas-bill-calculator-uk">gas bill calculator</a> for a full cost breakdown.</p>
 
     <!-- REGIONAL CV TABLE -->
     <h2 id="cv-table">UK Regional Calorific Values</h2>
@@ -896,7 +890,7 @@
     <p>Gas meters measure volume because that's what physically passes through the pipe — it's mechanically simpler and more reliable than measuring energy directly. Converting volume to energy requires knowing the calorific value of the gas, which changes daily depending on gas source and composition. It's impractical to build this into every domestic meter. Instead, <a href="https://www.ofgem.gov.uk" target="_blank" rel="noopener">Ofgem</a> requires suppliers to do the conversion calculation on your bill using the actual CV from your local gas distribution network for that billing period.</p>
 
     <h3>How Much Does 1 Gas Unit Cost in the UK?</h3>
-    <p>Under Ofgem's Q1 2025 price cap, the unit rate is approximately <strong>7.42p per kWh</strong>. Since 1 metric gas unit (1 m³) equals approximately 11.22 kWh, the cost of 1 metric unit is roughly <strong>83p</strong>. For imperial meters, 1 unit (1 ft³) equals approximately 0.317 kWh, costing just <strong>2.4p</strong>. Use our <a href="/gas-bill-calculator-uk">gas bill calculator</a> to enter your exact unit rate from your bill and calculate your actual cost including standing charges and VAT.</p>
+    <p>Under the October to December 2026 price cap, the average unit rate is <strong>7.97p per kWh</strong> including VAT. Since 1 metric gas unit (1 m³) equals approximately 11.22 kWh, the cost of 1 metric unit is roughly <strong>89p</strong>. For imperial meters, 1 unit (1 ft³) equals approximately 0.317 kWh, costing about <strong>2.5p</strong>. Use our <a href="/gas-bill-calculator-uk">gas bill calculator</a> to enter your exact unit rate from your bill and calculate your actual cost including standing charges and VAT.</p>
 
     <h3>Gas Units for Different UK Energy Suppliers</h3>
     <p>All UK regulated gas suppliers — <a href="https://www.britishgas.co.uk" target="_blank" rel="noopener">British Gas</a>, <a href="https://octopus.energy" target="_blank" rel="noopener">Octopus Energy</a>, <a href="https://www.edfenergy.com" target="_blank" rel="noopener">EDF</a>, Scottish Power, E.ON, and others — use exactly the same Ofgem formula to convert your meter reading to kWh. The only thing that varies between suppliers and billing periods is the calorific value, which they must display on your bill. If you're comparing quotes between suppliers, make sure you're comparing like-for-like kWh figures rather than unit readings.</p>
@@ -937,8 +931,8 @@
       <details>
         <summary>How many kWh is 100 gas units?</summary>
         <div class="faq-answer">
-          <strong>Metric (100 m³):</strong> 100 × 39.5 × 1.02264 ÷ 3.6 = <strong>1,118.4 kWh</strong> ≈ £82.98 at 7.42p/kWh<br><br>
-          <strong>Imperial (100 ft³):</strong> 100 × 0.0283168 × 39.5 × 1.02264 ÷ 3.6 = <strong>31.68 kWh</strong> ≈ £2.35 at 7.42p/kWh<br><br>
+          <strong>Metric (100 m³):</strong> 100 × 39.5 × 1.02264 ÷ 3.6 = <strong>1,122.1 kWh</strong> ≈ £89.43 at 7.97p/kWh<br><br>
+          <strong>Imperial (100 ft³):</strong> 100 × 0.0283168 × 39.5 × 1.02264 ÷ 3.6 = <strong>31.77 kWh</strong> ≈ £2.53 at 7.97p/kWh<br><br>
           The vast difference is why identifying your meter type correctly is essential before calculating your bill.
         </div>
       </details>
@@ -995,7 +989,7 @@
       <div class="stat-row"><span>UK avg CV</span><span class="stat-val">39.5 MJ/m³</span></div>
       <div class="stat-row"><span>VCF (Ofgem)</span><span class="stat-val">1.02264</span></div>
       <div class="stat-row"><span>1 ft³ in m³</span><span class="stat-val">0.0283168 m³</span></div>
-      <div class="stat-row"><span>Ofgem rate Q1 2025</span><span class="stat-val">7.42p/kWh</span></div>
+      <div class="stat-row"><span>Ofgem rate Oct–Dec 2026</span><span class="stat-val">7.97p/kWh</span></div>
     </div>
 
     <div class="sidebar-box">
@@ -1086,7 +1080,7 @@
     </div>
   </div>
   <div class="footer-bottom">
-    © 2025 EnergyConverter.netlify.app &nbsp;·&nbsp; Gas Units to kWh Calculator UK &nbsp;·&nbsp; Imperial & Metric Gas Meter Converter &nbsp;·&nbsp; Free Ofgem Formula Tool
+    © 2026 EnergyConverter.netlify.app &nbsp;·&nbsp; Gas Units to kWh Calculator UK &nbsp;·&nbsp; Imperial & Metric Gas Meter Converter &nbsp;·&nbsp; Free Ofgem Formula Tool
   </div>
 </footer>
 
@@ -1221,7 +1215,7 @@
     }
 
     const kwh  = (m3Used * cv * vcf) / 3.6;
-    const cost = kwh * 0.0742;
+    const cost = kwh * 0.0797;
     const co2  = kwh * 0.183;
 
     // ── Populate result DOM ──────────────────────────────────
@@ -1231,7 +1225,7 @@
     document.getElementById('res-cost').textContent  = cost.toFixed(2);
     document.getElementById('res-co2').textContent   = co2.toFixed(2);
     document.getElementById('res-formula').textContent =
-      formulaText + `\n= ${kwh.toFixed(4)} kWh\n\nEstimated cost: ${kwh.toFixed(2)} × 7.42p = £${cost.toFixed(2)} (excl. standing charge & VAT)`;
+      formulaText + `\n= ${kwh.toFixed(4)} kWh\n\nEstimated cost: ${kwh.toFixed(2)} × 7.97p = £${cost.toFixed(2)} (incl. VAT, excl. standing charge)`;
 
     // Show m³ converted row only for imperial
     const m3Row = document.getElementById('m3-converted-row');

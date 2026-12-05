@@ -38,8 +38,7 @@
     "operatingSystem":"Any",
     "browserRequirements":"Requires JavaScript",
     "description":"Free UK gas usage calculator. Enter meter readings and billing period to get daily, weekly, monthly and annual gas consumption in m³ and kWh, with comparison against UK household averages.",
-    "offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"},
-    "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"987","bestRating":"5"}
+    "offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"}
   }
   </script>
 
@@ -85,7 +84,7 @@
       },
       {
         "@type":"Question","name":"Is 11,500 kWh a year a lot of gas?",
-        "acceptedAnswer":{"@type":"Answer","text":"11,500 kWh/year is the Ofgem 'medium' consumption benchmark — representing the UK average for a 2–3 bedroom home. It's neither high nor low. Usage below 8,000 kWh/year is considered 'low consumption'. Usage above 17,000 kWh/year is 'high consumption'. At the 2026 Ofgem price cap rate of approximately 7.42p/kWh, 11,500 kWh costs around £853/year in energy charges (before standing charges and VAT)."}
+        "acceptedAnswer":{"@type":"Answer","text":"11,500 kWh/year is the Ofgem 'medium' consumption benchmark — representing the UK average for a 2–3 bedroom home. It's neither high nor low. Usage below 8,000 kWh/year is considered 'low consumption'. Usage above 17,000 kWh/year is 'high consumption'. At the 2026 Ofgem price cap rate of 7.97p/kWh including VAT (Oct–Dec 2026), 11,500 kWh costs around £917 a year in energy charges, before the standing charge."}
       },
       {
         "@type":"Question","name":"Why does my gas usage vary so much month to month?",
@@ -493,8 +492,8 @@
         </div>
         <div class="form-group">
           <label>Unit Rate <span class="badge badge-gray">p/kWh</span></label>
-          <input type="number" id="rate" value="7.42" min="1" max="30" step="0.01">
-          <span class="fn">2026 avg ~7.42p</span>
+          <input type="number" id="rate" value="7.97" min="1" max="30" step="0.01">
+          <span class="fn">Oct–Dec 2026 cap, incl. VAT</span>
         </div>
       </div>
 
@@ -649,21 +648,21 @@
             <th>Annual (m³)</th>
             <th>Monthly avg</th>
             <th>Daily avg</th>
-            <th>Annual cost (7.42p)</th>
+            <th>Annual cost (7.97p)</th>
           </tr>
         </thead>
         <tbody>
-          <tr><td>Studio / 1-bed flat</td><td>6,000–8,000</td><td>536–715 m³</td><td>500–667 kWh</td><td>16–22 kWh</td><td>£445–£594</td></tr>
-          <tr><td>1–2 bed flat (well insulated)</td><td>7,000–9,000</td><td>626–804 m³</td><td>583–750 kWh</td><td>19–25 kWh</td><td>£519–£668</td></tr>
-          <tr><td>2-bed terraced house</td><td>9,000–12,000</td><td>804–1,072 m³</td><td>750–1,000 kWh</td><td>25–33 kWh</td><td>£668–£890</td></tr>
-          <tr class="hl"><td>3-bed semi-detached (UK avg)</td><td>11,500</td><td>1,028 m³</td><td>958 kWh</td><td>31.5 kWh</td><td>£853</td></tr>
-          <tr><td>3-bed detached house</td><td>13,000–16,000</td><td>1,162–1,430 m³</td><td>1,083–1,333 kWh</td><td>36–44 kWh</td><td>£965–£1,187</td></tr>
-          <tr><td>4-bed detached house</td><td>16,000–20,000</td><td>1,430–1,788 m³</td><td>1,333–1,667 kWh</td><td>44–55 kWh</td><td>£1,187–£1,484</td></tr>
-          <tr><td>5+ bed large house</td><td>20,000–30,000+</td><td>1,788–2,682+ m³</td><td>1,667–2,500 kWh</td><td>55–82 kWh</td><td>£1,484–£2,226+</td></tr>
+          <tr><td>Studio / 1-bed flat</td><td>6,000–8,000</td><td>535–713 m³</td><td>500–667 kWh</td><td>16–22 kWh</td><td>£478–£638</td></tr>
+          <tr><td>1–2 bed flat (well insulated)</td><td>7,000–9,000</td><td>624–802 m³</td><td>583–750 kWh</td><td>19–25 kWh</td><td>£558–£717</td></tr>
+          <tr><td>2-bed terraced house</td><td>9,000–12,000</td><td>802–1,069 m³</td><td>750–1,000 kWh</td><td>25–33 kWh</td><td>£717–£956</td></tr>
+          <tr class="hl"><td>3-bed semi-detached (UK avg)</td><td>11,500</td><td>1,025 m³</td><td>958 kWh</td><td>32 kWh</td><td>£917</td></tr>
+          <tr><td>3-bed detached house</td><td>13,000–16,000</td><td>1,159–1,426 m³</td><td>1,083–1,333 kWh</td><td>36–44 kWh</td><td>£1,036–£1,275</td></tr>
+          <tr><td>4-bed detached house</td><td>16,000–20,000</td><td>1,426–1,782 m³</td><td>1,333–1,667 kWh</td><td>44–55 kWh</td><td>£1,275–£1,594</td></tr>
+          <tr><td>5+ bed large house</td><td>20,000–30,000+</td><td>1,782–2,674+ m³</td><td>1,667–2,500+ kWh</td><td>55–82+ kWh</td><td>£1,594–£2,391+</td></tr>
         </tbody>
       </table>
     </div>
-    <p style="font-size:0.78rem;color:var(--muted)">m³ values calculated using CV 39.5 MJ/m³, VCF 1.02264. Costs exclude standing charge (~29p/day = ~£106/year) and 5% VAT. Source: Ofgem TDCVs, Energy Performance Certificate data 2026.</p>
+    <p style="font-size:0.78rem;color:var(--muted)">m³ values calculated using CV 39.5 MJ/m³, VCF 1.02264. Costs use 7.97p/kWh including VAT (Oct–Dec 2026) and exclude the standing charge (29.68p/day, about £108 a year). Source: Ofgem TDCVs, Energy Performance Certificate data 2026.</p>
 
     <!-- AD: In-article 1 -->
     <div class="ad-slot ad-inline">
@@ -841,11 +840,11 @@
           </tr>
         </thead>
         <tbody>
-          <tr class="hl"><td>🇬🇧 UK National Average</td><td>38.5 – 40.5</td><td><span class="cv-tag cv-avg">Average</span></td><td>≈ 11.22 kWh</td><td>≈ 1,028 m³</td></tr>
+          <tr class="hl"><td>🇬🇧 UK National Average</td><td>38.5 – 40.5</td><td><span class="cv-tag cv-avg">Average</span></td><td>≈ 11.22 kWh</td><td>≈ 1,025 m³</td></tr>
           <tr><td>London & South East</td><td>39.0 – 41.5</td><td><span class="cv-tag cv-hi">Above Avg</span></td><td>≈ 11.44 kWh</td><td>≈ 1,005 m³</td></tr>
           <tr><td>South West England</td><td>38.8 – 41.0</td><td><span class="cv-tag cv-avg">Average</span></td><td>≈ 11.34 kWh</td><td>≈ 1,014 m³</td></tr>
           <tr><td>East Anglia & East Midlands</td><td>39.0 – 40.8</td><td><span class="cv-tag cv-avg">Average</span></td><td>≈ 11.34 kWh</td><td>≈ 1,014 m³</td></tr>
-          <tr><td>West Midlands</td><td>38.5 – 40.5</td><td><span class="cv-tag cv-avg">Average</span></td><td>≈ 11.22 kWh</td><td>≈ 1,028 m³</td></tr>
+          <tr><td>West Midlands</td><td>38.5 – 40.5</td><td><span class="cv-tag cv-avg">Average</span></td><td>≈ 11.22 kWh</td><td>≈ 1,025 m³</td></tr>
           <tr><td>Yorkshire & Humber</td><td>38.0 – 40.2</td><td><span class="cv-tag cv-avg">Average</span></td><td>≈ 11.11 kWh</td><td>≈ 1,035 m³</td></tr>
           <tr><td>North West England</td><td>37.8 – 40.0</td><td><span class="cv-tag cv-low">Below Avg</span></td><td>≈ 11.06 kWh</td><td>≈ 1,040 m³</td></tr>
           <tr><td>North East England</td><td>37.5 – 39.8</td><td><span class="cv-tag cv-low">Below Avg</span></td><td>≈ 10.98 kWh</td><td>≈ 1,047 m³</td></tr>
@@ -875,7 +874,7 @@
       </details>
       <details>
         <summary>Is 11,500 kWh a year a lot of gas?</summary>
-        <div class="faq-ans"><strong>11,500 kWh/year is exactly the UK average</strong> — Ofgem's "medium consumption" benchmark. It's neither high nor low. At the 2026 Ofgem cap rate of ~7.42p/kWh, it costs approximately £853/year in energy (plus ~£106/year standing charge plus 5% VAT — total around £1,010/year for an average household).</div>
+        <div class="faq-ans"><strong>11,500 kWh/year is exactly the UK average</strong> — Ofgem's "medium consumption" benchmark. It's neither high nor low. At the Oct–Dec 2026 cap average of 7.97p/kWh, it costs about £917 a year in energy plus about £108 standing charge: around £1,025 including VAT.</div>
       </details>
       <details>
         <summary>Why does my gas usage vary so much month to month?</summary>
@@ -923,9 +922,9 @@
       <div class="s-row"><span>📅 Monthly avg</span><span class="s-val">958 kWh/mo</span></div>
       <div class="s-row"><span>📆 Daily avg</span><span class="s-val">31.5 kWh/day</span></div>
       <div class="s-row"><span>
-                    Annual m³ avg</span><span class="s-val">1,028 m³/yr</span></div>
-      <div class="s-row"><span>💷 Cost at 7.42p</span><span class="s-val">~£853/yr</span></div>
-      <div class="s-row"><span>📊 Standing charge</span><span class="s-val">~29p/day</span></div>
+                    Annual m³ avg</span><span class="s-val">1,025 m³/yr</span></div>
+      <div class="s-row"><span>💷 Cost at 7.97p</span><span class="s-val">~£917/yr</span></div>
+      <div class="s-row"><span>📊 Standing charge</span><span class="s-val">29.68p/day</span></div>
     </div>
 
     <!-- TOC -->
@@ -1069,7 +1068,7 @@
     const prev = parseFloat(document.getElementById('prev').value);
     const days = parseFloat(document.getElementById('days').value) || 30;
     const cv   = parseFloat(document.getElementById('cv').value)   || 39.5;
-    const rate = parseFloat(document.getElementById('rate').value) || 7.42;
+    const rate = parseFloat(document.getElementById('rate').value) || 7.97;
 
     if (isNaN(curr) || isNaN(prev)) { alert('Please enter both current and previous meter readings.'); return; }
     if (curr <= prev) { alert('Current reading must be greater than previous reading.'); return; }
@@ -1096,7 +1095,7 @@
     const annualKwh  = dailyKwh * 365;
     const annualVol  = dailyVol * 365;
 
-    // Cost helpers (energy only, excl standing charge + VAT)
+    // Cost helpers (energy only, incl VAT, excl standing charge)
     const costFn = kwh => ((kwh * rate) / 100).toFixed(2);
 
     // Usage % vs UK avg daily (31.5 kWh/day)
@@ -1174,7 +1173,7 @@
     document.getElementById('prev').value = '';
     document.getElementById('days').value = '30';
     document.getElementById('cv').value   = '39.5';
-    document.getElementById('rate').value = '7.42';
+    document.getElementById('rate').value = '7.97';
   }
 
   // ── Smooth Scroll ──

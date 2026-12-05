@@ -38,8 +38,7 @@
     "operatingSystem":"Any",
     "browserRequirements":"Requires JavaScript",
     "description":"Free dual-mode calculator to convert MMBTU to cubic metres (m3) and m3 to MMBTU. Supports custom calorific value input. Includes LNG pricing context, conversion tables and worked examples for UK and global gas markets.",
-    "offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"},
-    "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"512","bestRating":"5"}
+    "offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"}
   }
   </script>
 
@@ -100,7 +99,7 @@
       },
       {
         "@type":"Question","name":"What is the current UK NBP gas price in MMBTU?",
-        "acceptedAnswer":{"@type":"Answer","text":"The UK National Balancing Point (NBP) wholesale gas price is typically quoted in pence per therm (p/therm) rather than per MMBTU, though they are numerically equivalent (1 MMBTU = 10 therms, so multiply p/therm by 10 to get p/MMBTU). In early 2026, NBP day-ahead prices have ranged from 80–120p/therm (800–1,200p/MMBTU or £8–12/MMBTU). Prices fluctuate daily based on supply, demand, weather and geopolitical factors. Always check live NBP data from ICE or the Bloomberg terminal for current pricing."}
+        "acceptedAnswer":{"@type":"Answer","text":"The UK National Balancing Point (NBP) wholesale gas price is typically quoted in pence per therm (p/therm) rather than per MMBTU. One MMBTU is 10 therms, so multiply p/therm by 10 to get p/MMBTU. Wholesale prices change daily, so check a live market source."}
       },
       {
         "@type":"Question","name":"How do I convert M3 to MMBTU?",
@@ -516,7 +515,7 @@
             <div class="rg-val"><span id="res-cv">—</span> <small>MJ/m³</small></div>
           </div>
           <div class="rg-card">
-            <div class="rg-label">Est. Cost (7.42p)</div>
+            <div class="rg-label">Est. Cost (7.97p)</div>
             <div class="rg-val"><span id="res-cost">—</span> <small>£</small></div>
           </div>
         </div>
@@ -807,7 +806,7 @@ m³ = 10 × 293.001 × 3.6 ÷ (39.5 × 1.02264)
         <h4>🇬🇧 UK NBP Gas Market 2026</h4>
         <div class="m-row"><span>Pricing unit</span><span class="m-val">p/therm (= p×10/MMBTU)</span></div>
         <div class="m-row"><span>Day-ahead range</span><span class="m-val">~80–120 p/therm</span></div>
-        <div class="m-row"><span>MMBTU equivalent</span><span class="m-val">£8–12/MMBTU</span></div>
+        <div class="m-row"><span>MMBTU equivalent</span><span class="m-val">p/therm × 10</span></div>
         <div class="m-row"><span>Annual demand</span><span class="m-val">~2,600 TWh (~8.9 bn MMBTU)</span></div>
         <div class="m-row"><span>Primary source 2026</span><span class="m-val">Norway pipeline + LNG</span></div>
       </div>
@@ -1094,7 +1093,7 @@ m³ = 10 × 293.001 × 3.6 ÷ (39.5 × 1.02264)
     document.getElementById('res-mwh').textContent    = mwh.toFixed(4);
     document.getElementById('res-gj').textContent     = gj.toFixed(4);
     document.getElementById('res-cv').textContent     = cv;
-    document.getElementById('res-cost').textContent   = ((kwh * 7.42) / 100).toFixed(2);
+    document.getElementById('res-cost').textContent   = ((kwh * 7.97) / 100).toFixed(2);
 
     const wrap = document.getElementById('result-wrap');
     wrap.classList.add('show');

@@ -38,8 +38,7 @@
     "operatingSystem":"Any",
     "browserRequirements":"Requires JavaScript",
     "description":"Free UK calculator to convert cubic feet (ft³) or hundreds of cubic feet (Hcf) from an imperial gas meter to kilowatt hours (kWh) using the official Ofgem formula.",
-    "offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"},
-    "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"1240","bestRating":"5"}
+    "offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"}
   }
   </script>
 
@@ -497,7 +496,7 @@
           <div class="r-line"><span class="rl">ft³ Used</span><span class="rv"><span id="res-ft3">—</span> ft³</span></div>
           <div class="r-line"><span class="rl">Converted to m³</span><span class="rv"><span id="res-m3">—</span> m³</span></div>
           <div class="r-line"><span class="rl">Energy (kWh)</span><span class="rv"><span id="res-kwh2">—</span> kWh</span></div>
-          <div class="r-line"><span class="rl">Est. Cost (7.42p)</span><span class="rv">£<span id="res-cost">—</span></span></div>
+          <div class="r-line"><span class="rl">Est. Cost (7.97p)</span><span class="rv">£<span id="res-cost">—</span></span></div>
           <div class="r-line"><span class="rl">CO₂ (0.183 kg/kWh)</span><span class="rv"><span id="res-co2">—</span> kg</span></div>
           <div class="r-formula" id="res-formula"></div>
         </div>
@@ -608,44 +607,44 @@ Example (ft³ meter):
 
     <!-- WORKED EXAMPLES -->
     <h2>Worked Examples — Cubic Feet to kWh</h2>
-    <p>All examples use CV 39.5 MJ/m³ and VCF 1.02264. Cost estimate at Ofgem 2026 rate of 7.42p/kWh.</p>
+    <p>All examples use CV 39.5 MJ/m³ and VCF 1.02264. Cost estimate at Oct–Dec 2026 cap average of 7.97p/kWh.</p>
 
     <div class="ex-grid">
       <div class="ex-card">
         <div class="ex-label">Example 1 — Weekly Low</div>
         <div class="ex-data">Used: 100 ft³<br>CV: 39.5 MJ/m³</div>
-        <div class="ex-result">31.76 kWh</div>
-        <div class="ex-calc">100 × 0.0283168 = 2.832 m³<br>2.832 × 39.5 × 1.02264 ÷ 3.6<br>= 31.76 kWh · £2.36</div>
+        <div class="ex-result">31.77 kWh</div>
+        <div class="ex-calc">100 × 0.0283168 = 2.832 m³<br>2.832 × 39.5 × 1.02264 ÷ 3.6<br>= 31.77 kWh · £2.53</div>
       </div>
       <div class="ex-card">
         <div class="ex-label">Example 2 — Typical Week</div>
         <div class="ex-data">Used: 430 ft³<br>CV: 39.5 MJ/m³</div>
         <div class="ex-result">136.62 kWh</div>
-        <div class="ex-calc">430 × 0.0283168 = 12.176 m³<br>12.176 × 39.5 × 1.02264 ÷ 3.6<br>= 136.62 kWh · £10.14</div>
+        <div class="ex-calc">430 × 0.0283168 = 12.176 m³<br>12.176 × 39.5 × 1.02264 ÷ 3.6<br>= 136.62 kWh · £10.89</div>
       </div>
       <div class="ex-card">
         <div class="ex-label">Example 3 — Monthly Summer</div>
         <div class="ex-data">Used: 1,500 ft³<br>CV: 40.2 MJ/m³</div>
-        <div class="ex-result">484.72 kWh</div>
-        <div class="ex-calc">1,500 × 0.0283168 = 42.475 m³<br>42.475 × 40.2 × 1.02264 ÷ 3.6<br>= 484.72 kWh · £35.97</div>
+        <div class="ex-result">485.04 kWh</div>
+        <div class="ex-calc">1,500 × 0.0283168 = 42.475 m³<br>42.475 × 40.2 × 1.02264 ÷ 3.6<br>= 485.04 kWh · £38.66</div>
       </div>
       <div class="ex-card">
         <div class="ex-label">Example 4 — Monthly Avg</div>
         <div class="ex-data">Used: 3,035 ft³<br>CV: 39.5 MJ/m³</div>
-        <div class="ex-result">964.0 kWh</div>
-        <div class="ex-calc">3,035 × 0.0283168 = 85.94 m³<br>85.94 × 39.5 × 1.02264 ÷ 3.6<br>= 964.0 kWh · £71.53</div>
+        <div class="ex-result">964.32 kWh</div>
+        <div class="ex-calc">3,035 × 0.0283168 = 85.94 m³<br>85.94 × 39.5 × 1.02264 ÷ 3.6<br>= 964.32 kWh · £76.86</div>
       </div>
       <div class="ex-card">
         <div class="ex-label">Example 5 — Cold Winter Month</div>
         <div class="ex-data">Used: 7,000 ft³<br>CV: 38.8 MJ/m³</div>
-        <div class="ex-result">2,179 kWh</div>
-        <div class="ex-calc">7,000 × 0.0283168 = 198.22 m³<br>198.22 × 38.8 × 1.02264 ÷ 3.6<br>= 2,179 kWh · £161.68</div>
+        <div class="ex-result">2,185 kWh</div>
+        <div class="ex-calc">7,000 × 0.0283168 = 198.22 m³<br>198.22 × 38.8 × 1.02264 ÷ 3.6<br>= 2,185 kWh · £174.12</div>
       </div>
       <div class="ex-card">
         <div class="ex-label">Example 6 — Hcf Meter (43 Hcf)</div>
         <div class="ex-data">Used: 43 Hcf = 4,300 ft³<br>CV: 39.5 MJ/m³</div>
         <div class="ex-result">1,366 kWh</div>
-        <div class="ex-calc">43 × 100 × 0.0283168 = 121.76 m³<br>121.76 × 39.5 × 1.02264 ÷ 3.6<br>= 1,366 kWh · £101.35</div>
+        <div class="ex-calc">43 × 100 × 0.0283168 = 121.76 m³<br>121.76 × 39.5 × 1.02264 ÷ 3.6<br>= 1,366 kWh · £108.89</div>
       </div>
     </div>
 
@@ -656,7 +655,7 @@ Example (ft³ meter):
 
     <!-- CONVERSION REFERENCE TABLE -->
     <h2>Cubic Feet to kWh Conversion Table</h2>
-    <p>Quick reference using UK standard CV 39.5 MJ/m³ and VCF 1.02264. Cost at Ofgem 2026 rate of 7.42p/kWh (excluding standing charge and VAT). For your exact figures, use the <a href="#calculator">calculator above</a> with your bill's stated CV.</p>
+    <p>Quick reference using UK standard CV 39.5 MJ/m³ and VCF 1.02264. Cost at Oct–Dec 2026 cap average of 7.97p/kWh (including VAT, excluding standing charge). For your exact figures, use the <a href="#calculator">calculator above</a> with your bill's stated CV.</p>
 
     <div class="table-wrap">
       <table>
@@ -666,32 +665,32 @@ Example (ft³ meter):
             <th>Hcf Equiv.</th>
             <th>m³ Equiv.</th>
             <th>kWh</th>
-            <th>Est. Cost (7.42p)</th>
+            <th>Est. Cost (7.97p)</th>
             <th>Typical Context</th>
           </tr>
         </thead>
         <tbody>
-          <tr><td>10 ft³</td><td>0.1 Hcf</td><td>0.283 m³</td><td>3.18 kWh</td><td>£0.24</td><td>~30 min heating</td></tr>
-          <tr><td>50 ft³</td><td>0.5 Hcf</td><td>1.416 m³</td><td>15.88 kWh</td><td>£1.18</td><td>~half day usage</td></tr>
-          <tr class="hl"><td>100 ft³</td><td>1 Hcf</td><td>2.832 m³</td><td>31.76 kWh</td><td>£2.36</td><td>~1 day winter</td></tr>
-          <tr><td>200 ft³</td><td>2 Hcf</td><td>5.663 m³</td><td>63.52 kWh</td><td>£4.71</td><td>~2 days winter</td></tr>
-          <tr><td>300 ft³</td><td>3 Hcf</td><td>8.495 m³</td><td>95.28 kWh</td><td>£7.07</td><td>~3 days winter</td></tr>
-          <tr class="hl"><td>430 ft³</td><td>4.3 Hcf</td><td>12.176 m³</td><td>136.62 kWh</td><td>£10.14</td><td>~1 week typical</td></tr>
-          <tr><td>500 ft³</td><td>5 Hcf</td><td>14.158 m³</td><td>158.80 kWh</td><td>£11.78</td><td>~1 week winter</td></tr>
-          <tr><td>750 ft³</td><td>7.5 Hcf</td><td>21.238 m³</td><td>238.20 kWh</td><td>£17.67</td><td>~10 days heavy</td></tr>
-          <tr class="hl"><td>1,000 ft³</td><td>10 Hcf</td><td>28.317 m³</td><td>317.60 kWh</td><td>£23.56</td><td>~2 weeks winter</td></tr>
-          <tr><td>1,500 ft³</td><td>15 Hcf</td><td>42.475 m³</td><td>476.40 kWh</td><td>£35.35</td><td>Monthly summer</td></tr>
-          <tr><td>2,000 ft³</td><td>20 Hcf</td><td>56.634 m³</td><td>635.20 kWh</td><td>£47.13</td><td>Monthly shoulder</td></tr>
-          <tr class="hl"><td>3,035 ft³</td><td>30.35 Hcf</td><td>85.94 m³</td><td>964.0 kWh</td><td>£71.53</td><td>🇬🇧 UK avg monthly</td></tr>
-          <tr><td>3,500 ft³</td><td>35 Hcf</td><td>99.109 m³</td><td>1,112 kWh</td><td>£82.51</td><td>Monthly winter avg</td></tr>
-          <tr><td>5,000 ft³</td><td>50 Hcf</td><td>141.584 m³</td><td>1,588 kWh</td><td>£117.83</td><td>Cold winter month</td></tr>
-          <tr><td>7,000 ft³</td><td>70 Hcf</td><td>198.218 m³</td><td>2,223 kWh</td><td>£164.95</td><td>Very cold Jan/Feb</td></tr>
-          <tr class="hl"><td>10,000 ft³</td><td>100 Hcf</td><td>283.168 m³</td><td>3,176 kWh</td><td>£235.66</td><td>~3 cold months</td></tr>
-          <tr><td>36,300 ft³</td><td>363 Hcf</td><td>1,028 m³</td><td>11,535 kWh</td><td>£855.90</td><td>🇬🇧 UK avg annual</td></tr>
+          <tr><td>10 ft³</td><td>0.1 Hcf</td><td>0.283 m³</td><td>3.18 kWh</td><td>£0.25</td><td>~30 min heating</td></tr>
+          <tr><td>50 ft³</td><td>0.5 Hcf</td><td>1.416 m³</td><td>15.89 kWh</td><td>£1.27</td><td>~half day usage</td></tr>
+          <tr class="hl"><td>100 ft³</td><td>1 Hcf</td><td>2.832 m³</td><td>31.77 kWh</td><td>£2.53</td><td>~1 day winter</td></tr>
+          <tr><td>200 ft³</td><td>2 Hcf</td><td>5.663 m³</td><td>63.55 kWh</td><td>£5.06</td><td>~2 days winter</td></tr>
+          <tr><td>300 ft³</td><td>3 Hcf</td><td>8.495 m³</td><td>95.32 kWh</td><td>£7.60</td><td>~3 days winter</td></tr>
+          <tr class="hl"><td>430 ft³</td><td>4.3 Hcf</td><td>12.176 m³</td><td>136.62 kWh</td><td>£10.89</td><td>~1 week typical</td></tr>
+          <tr><td>500 ft³</td><td>5 Hcf</td><td>14.158 m³</td><td>158.87 kWh</td><td>£12.66</td><td>~1 week winter</td></tr>
+          <tr><td>750 ft³</td><td>7.5 Hcf</td><td>21.238 m³</td><td>238.30 kWh</td><td>£18.99</td><td>~10 days heavy</td></tr>
+          <tr class="hl"><td>1,000 ft³</td><td>10 Hcf</td><td>28.317 m³</td><td>317.73 kWh</td><td>£25.32</td><td>~2 weeks winter</td></tr>
+          <tr><td>1,500 ft³</td><td>15 Hcf</td><td>42.475 m³</td><td>476.60 kWh</td><td>£37.98</td><td>Monthly summer</td></tr>
+          <tr><td>2,000 ft³</td><td>20 Hcf</td><td>56.634 m³</td><td>635.46 kWh</td><td>£50.65</td><td>Monthly shoulder</td></tr>
+          <tr class="hl"><td>3,035 ft³</td><td>30.35 Hcf</td><td>85.941 m³</td><td>964.32 kWh</td><td>£76.86</td><td>🇬🇧 UK avg monthly</td></tr>
+          <tr><td>3,500 ft³</td><td>35 Hcf</td><td>99.109 m³</td><td>1,112 kWh</td><td>£88.63</td><td>Monthly winter avg</td></tr>
+          <tr><td>5,000 ft³</td><td>50 Hcf</td><td>141.584 m³</td><td>1,589 kWh</td><td>£126.62</td><td>Cold winter month</td></tr>
+          <tr><td>7,000 ft³</td><td>70 Hcf</td><td>198.218 m³</td><td>2,224 kWh</td><td>£177.26</td><td>Very cold Jan/Feb</td></tr>
+          <tr class="hl"><td>10,000 ft³</td><td>100 Hcf</td><td>283.168 m³</td><td>3,177 kWh</td><td>£253.23</td><td>~3 cold months</td></tr>
+          <tr><td>36,300 ft³</td><td>363 Hcf</td><td>1,027.900 m³</td><td>11,534 kWh</td><td>£919.23</td><td>🇬🇧 UK avg annual</td></tr>
         </tbody>
       </table>
     </div>
-    <p style="font-size:0.78rem;color:var(--muted)">All values: CV 39.5 MJ/m³, VCF 1.02264. Cost excludes standing charge (~29p/day) and 5% VAT. For your bill cost use the <a href="/gas-bill-calculator-uk">gas bill calculator</a>.</p>
+    <p style="font-size:0.78rem;color:var(--muted)">All values: CV 39.5 MJ/m³, VCF 1.02264. Cost includes VAT and excludes the standing charge (29.68p/day). For your bill cost use the <a href="/gas-bill-calculator-uk">gas bill calculator</a>.</p>
 
     <!-- HOW TO READ A DIAL METER -->
     <h2>How to Read an Imperial Dial Gas Meter</h2>
@@ -782,7 +781,7 @@ Example (ft³ meter):
 
     <h3>Why Imperial Meter Readings Sometimes Differ From Your Bill</h3>
     <ul>
-      <li><strong>Dial reading error</strong> — Misreading one dial by 1 digit creates a 100-unit error, equivalent to 317 kWh or ~£23 on a typical bill. Double-check every dial carefully.</li>
+      <li><strong>Dial reading error</strong> — Misreading one dial by 1 digit creates a 100-unit error, equivalent to 317 kWh or ~£25 on a typical bill. Double-check every dial carefully.</li>
       <li><strong>Estimated readings</strong> — Suppliers who cannot access your meter may estimate usage from historical patterns. This is more common with dial meters in hard-to-access locations.</li>
       <li><strong>Meter rollover</strong> — If a 4-digit meter rolls over from 9,999 to 0, add 10,000 to your current reading before calculating the difference.</li>
       <li><strong>CV changes</strong> — The calorific value changes quarterly. If your billing period straddles a quarter boundary, two different CVs may apply to different portions of the period.</li>
@@ -856,8 +855,8 @@ Example (ft³ meter):
       <div class="s-row"><span>VCF (Ofgem)</span><span class="s-val">1.02264</span></div>
       <div class="s-row"><span>Quick est. (ft³)</span><span class="s-val">× 0.318</span></div>
       <div class="s-row"><span>Quick est. (Hcf)</span><span class="s-val">× 31.8</span></div>
-      <div class="s-row"><span>2026 unit rate</span><span class="s-val">~7.42p/kWh</span></div>
-      <div class="s-row"><span>Standing charge</span><span class="s-val">~29p/day</span></div>
+      <div class="s-row"><span>Oct–Dec 2026 rate</span><span class="s-val">~7.97p/kWh</span></div>
+      <div class="s-row"><span>Standing charge</span><span class="s-val">29.68p/day</span></div>
     </div>
 
     <!-- TOC -->
@@ -1014,7 +1013,7 @@ Example (ft³ meter):
 
     const m3    = ft3Used * 0.0283168;
     const kwh   = (m3 * cv * vcf) / 3.6;
-    const cost  = (kwh * 7.42) / 100;
+    const cost  = (kwh * 7.97) / 100;
     const co2   = kwh * 0.183;
 
     const formulaStr =
