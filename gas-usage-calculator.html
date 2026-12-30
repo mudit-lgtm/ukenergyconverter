@@ -359,7 +359,7 @@
    "isPartOf": {
     "@id": "https://energyconverter.netlify.app/#website"
    },
-   "dateModified": "2026-12-05",
+   "dateModified": "2026-12-30",
    "breadcrumb": {
     "@id": "https://energyconverter.netlify.app/gas-usage-calculator#breadcrumb"
    },
@@ -496,7 +496,7 @@
      "name": "Is 9,500 kWh a year a lot of gas?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No, it is Ofgem's medium value, so it is typical. Low is 6,000 kWh and high is 14,000 kWh. At the Oct–Dec 2026 cap average of 7.97p/kWh, 9,500 kWh costs about £757 in energy plus about £108 standing charge: around £865 including VAT."
+      "text": "No, it is Ofgem's medium value, so it is typical. Low is 6,000 kWh and high is 14,000 kWh. At the Jan–Mar 2027 cap average of 10.96p/kWh, 9,500 kWh costs about £1,041 in energy plus about £108 standing charge: around £1,149 including VAT."
      }
     },
     {
@@ -626,8 +626,8 @@
         </div>
         <div class="form-group">
           <label>Unit Rate <span class="badge badge-gray">p/kWh</span></label>
-          <input type="number" id="rate" value="7.97" min="1" max="30" step="0.01">
-          <span class="fn">Oct–Dec 2026 cap, incl. VAT</span>
+          <input type="number" id="rate" value="10.96" min="1" max="30" step="0.01">
+          <span class="fn">Jan–Mar 2027 cap, incl. VAT</span>
         </div>
       </div>
 
@@ -774,13 +774,13 @@
           <tr><th>Household (guide)</th><th>Annual (kWh)</th><th>Annual (m³)</th><th>Monthly avg</th><th>Daily avg</th><th>Annual cost</th></tr>
         </thead>
         <tbody>
-          <tr><td>Flat or 1-bed house, 1–2 people (low)</td><td>6,000</td><td>535 m³</td><td>500 kWh</td><td>16 kWh</td><td>£587</td></tr>
-          <tr class="hl"><td>2–3 bed house, 2–3 people (medium)</td><td>9,500</td><td>847 m³</td><td>792 kWh</td><td>26 kWh</td><td>£865</td></tr>
-          <tr><td>4+ bed house, 4–5 people (high)</td><td>14,000</td><td>1,248 m³</td><td>1,167 kWh</td><td>38 kWh</td><td>£1,224</td></tr>
+          <tr><td>Flat or 1-bed house, 1–2 people (low)</td><td>6,000</td><td>535 m³</td><td>500 kWh</td><td>16 kWh</td><td>£766</td></tr>
+          <tr class="hl"><td>2–3 bed house, 2–3 people (medium)</td><td>9,500</td><td>847 m³</td><td>792 kWh</td><td>26 kWh</td><td>£1,149</td></tr>
+          <tr><td>4+ bed house, 4–5 people (high)</td><td>14,000</td><td>1,248 m³</td><td>1,167 kWh</td><td>38 kWh</td><td>£1,643</td></tr>
         </tbody>
       </table>
     </div>
-    <p style="font-size:0.78rem;color:var(--muted)">Ofgem typical domestic consumption values from 1 July 2026. m³ uses CV 39.5 MJ/m³ and VCF 1.02264. Cost uses the Oct–Dec 2026 Direct Debit average of 7.97p/kWh plus 29.68p a day, including VAT.</p>
+    <p style="font-size:0.78rem;color:var(--muted)">Ofgem typical domestic consumption values from 1 July 2026. m³ uses CV 39.5 MJ/m³ and VCF 1.02264. Cost uses the Jan–Mar 2027 Direct Debit average of 10.96p/kWh plus 29.65p a day, including VAT.</p>
 
     <!-- AD: In-article 1 -->
     <div class="ad-slot ad-inline">
@@ -965,7 +965,7 @@
       </details>
       <details>
         <summary>Is 9,500 kWh a year a lot of gas?</summary>
-        <div class="faq-ans">No, it is Ofgem's <strong>medium value</strong>, so it is typical. Low is 6,000 kWh and high is 14,000 kWh. At the Oct–Dec 2026 cap average of 7.97p/kWh, 9,500 kWh costs about £757 in energy plus about £108 standing charge: around £865 including VAT.</div>
+        <div class="faq-ans">No, it is Ofgem's <strong>medium value</strong>, so it is typical. Low is 6,000 kWh and high is 14,000 kWh. At the Jan–Mar 2027 cap average of 10.96p/kWh, 9,500 kWh costs about £1,041 in energy plus about £108 standing charge: around £1,149 including VAT.</div>
       </details>
       <details>
         <summary>Why does my gas usage vary so much month to month?</summary>
@@ -1013,8 +1013,8 @@
       <div class="s-row"><span>📅 Monthly (medium)</span><span class="s-val">792 kWh/mo</span></div>
       <div class="s-row"><span>📆 Daily (medium)</span><span class="s-val">26 kWh/day</span></div>
       <div class="s-row"><span>Annual m³ (medium)</span><span class="s-val">847 m³/yr</span></div>
-      <div class="s-row"><span>💷 Cost at 7.97p</span><span class="s-val">~£757/yr</span></div>
-      <div class="s-row"><span>📊 Standing charge</span><span class="s-val">29.68p/day</span></div>
+      <div class="s-row"><span>💷 Cost at 10.96p</span><span class="s-val">~£1,041/yr</span></div>
+      <div class="s-row"><span>📊 Standing charge</span><span class="s-val">29.65p/day</span></div>
     </div>
 
     <!-- TOC -->
@@ -1157,7 +1157,7 @@
     const prev = parseFloat(document.getElementById('prev').value);
     const days = parseFloat(document.getElementById('days').value) || 30;
     const cv   = parseFloat(document.getElementById('cv').value)   || 39.5;
-    const rate = parseFloat(document.getElementById('rate').value) || 7.97;
+    const rate = parseFloat(document.getElementById('rate').value) || 10.96;
 
     if (isNaN(curr) || isNaN(prev)) { alert('Please enter both current and previous meter readings.'); return; }
     if (curr <= prev) { alert('Current reading must be greater than previous reading.'); return; }
@@ -1262,7 +1262,7 @@
     document.getElementById('prev').value = '';
     document.getElementById('days').value = '30';
     document.getElementById('cv').value   = '39.5';
-    document.getElementById('rate').value = '7.97';
+    document.getElementById('rate').value = '10.96';
   }
 
   // ── Smooth Scroll ──
