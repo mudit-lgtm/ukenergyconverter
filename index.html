@@ -470,7 +470,7 @@
    "isPartOf": {
     "@id": "https://energyconverter.netlify.app/#website"
    },
-   "dateModified": "2026-12-05"
+   "dateModified": "2026-12-30"
   },
   {
    "@type": "ItemList",
@@ -654,32 +654,59 @@
 <!-- QUICK CALCULATOR -->
 <div class="quick-calc-section">
   <div class="quick-calc-card">
-    <h2>⚡ Quick M3 to kWh Calculator</h2>
-    <p>Enter your meter readings for an instant result. <a href="/gas-m3-to-kwh-calculator">Full version with calorific value table →</a></p>
+    <h2>⚡ Gas Meter Reading to kWh and Cost</h2>
+    <p>Enter two readings from your gas meter. <a href="/gas-units-to-kwh-calculator">See every step on the gas units calculator →</a></p>
     <div class="calc-row">
       <div class="form-group">
-        <label>Current Reading (m³)</label>
-        <input type="number" id="q-current" placeholder="e.g. 1250" min="0" step="0.001">
+        <label for="q-meter">What does your meter show?</label>
+        <select id="q-meter" onchange="quickMeter()" style="width:100%;padding:11px 12px;border:1.5px solid var(--border);border-radius:8px;font:inherit;background:#fff">
+          <option value="1">m³ (metric, usually 5 black digits)</option>
+          <option value="2.83168">Hundreds of ft³ (imperial, usually 4 black digits)</option>
+          <option value="0.0283168">Single ft³ (imperial)</option>
+        </select>
       </div>
       <div class="form-group">
-        <label>Previous Reading (m³)</label>
-        <input type="number" id="q-previous" placeholder="e.g. 1230" min="0" step="0.001">
+        <label for="q-days">Days between readings</label>
+        <input type="number" id="q-days" value="30" min="1" max="400" step="1" inputmode="numeric">
       </div>
     </div>
     <div class="calc-row">
       <div class="form-group">
-        <label>Calorific Value (MJ/m³) <span title="Printed on your gas bill. UK avg: 39.5" style="cursor:help;color:var(--amber)">ℹ️</span></label>
-        <input type="number" id="q-cv" value="39.5" min="35" max="45" step="0.1">
+        <label for="q-current">Current Reading</label>
+        <input type="number" id="q-current" placeholder="e.g. 1250" min="0" step="0.001" inputmode="decimal">
       </div>
       <div class="form-group">
-        <label>Vol. Correction Factor</label>
+        <label for="q-previous">Previous Reading</label>
+        <input type="number" id="q-previous" placeholder="e.g. 1230" min="0" step="0.001" inputmode="decimal">
+      </div>
+    </div>
+    <div class="calc-row">
+      <div class="form-group">
+        <label for="q-rate">Unit rate (p/kWh, incl. VAT)</label>
+        <input type="number" id="q-rate" value="10.96" min="0" step="0.01" inputmode="decimal">
+      </div>
+      <div class="form-group">
+        <label for="q-sc">Standing charge (p/day, incl. VAT)</label>
+        <input type="number" id="q-sc" value="29.65" min="0" step="0.01" inputmode="decimal">
+      </div>
+    </div>
+    <div class="calc-row">
+      <div class="form-group">
+        <label for="q-cv">Calorific Value (MJ/m³) <span title="Printed on your gas bill. Common default: 39.5" style="cursor:help;color:var(--amber)">ℹ️</span></label>
+        <input type="number" id="q-cv" value="39.5" min="35" max="45" step="0.1" inputmode="decimal">
+      </div>
+      <div class="form-group">
+        <label for="q-vcf">Vol. Correction Factor</label>
         <input type="number" id="q-vcf" value="1.02264" readonly style="background:#f5f5f0;color:var(--muted)">
       </div>
     </div>
-    <button class="btn-calc" onclick="quickCalc()">Calculate kWh Now →</button>
-    <div class="result-box" id="q-result">
-      <div class="result-label">Units Used: <span id="q-units">—</span> m³ &nbsp;|&nbsp; Energy Used:</div>
+    <p style="font-size:0.78rem;color:var(--muted);margin:0 0 12px">Rates shown are the <a href="https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-january-and-31-march-2027" target="_blank" rel="noopener">Ofgem cap averages for 1 January to 31 March 2027</a> (Direct Debit). Replace them with the rates on your bill.</p>
+    <button class="btn-calc" onclick="quickCalc()">Calculate kWh and Cost →</button>
+    <p id="q-error" role="alert" style="display:none;color:#b42318;font-size:0.88rem;margin:10px 0 0"></p>
+    <div class="result-box" id="q-result" aria-live="polite">
+      <div class="result-label">Gas used: <span id="q-units">—</span> m³ &nbsp;|&nbsp; Energy used:</div>
       <div class="result-kwh"><span id="q-kwh">—</span> kWh</div>
+      <div class="result-label">Estimated cost: <strong>£<span id="q-cost">—</span></strong> for <span id="q-days-out">—</span> days (about £<span id="q-daily">—</span> a day)</div>
       <div class="result-formula" id="q-formula"></div>
     </div>
     <p class="calc-footer-link">Need gas bill cost? → <a href="/gas-bill-calculator-uk">UK Gas Bill Calculator</a></p>
@@ -854,20 +881,20 @@
       <p>Based on UK standard calorific value of 39.5 MJ/m³ and VCF of 1.02264. <a href="/gas-m3-to-kwh-calculator">See the full table →</a></p>
       <div class="table-wrap">
         <table>
-          <thead><tr><th>Gas Used (m³)</th><th>Energy (kWh)</th><th>Approx Cost at 7.97p/kWh</th></tr></thead>
+          <thead><tr><th>Gas Used (m³)</th><th>Energy (kWh)</th><th>Approx Cost at 10.96p/kWh</th></tr></thead>
           <tbody>
-            <tr><td>1 m³</td><td>11.22 kWh</td><td>£0.89</td></tr>
-            <tr><td>5 m³</td><td>56.10 kWh</td><td>£4.47</td></tr>
-            <tr><td>10 m³</td><td>112.21 kWh</td><td>£8.94</td></tr>
-            <tr><td>20 m³</td><td>224.41 kWh</td><td>£17.89</td></tr>
-            <tr><td>50 m³</td><td>561.03 kWh</td><td>£44.71</td></tr>
-            <tr><td>100 m³</td><td>1,122.06 kWh</td><td>£89.43</td></tr>
-            <tr><td>200 m³</td><td>2,244.13 kWh</td><td>£178.86</td></tr>
-            <tr><td>500 m³</td><td>5,610.32 kWh</td><td>£447.14</td></tr>
+            <tr><td>1 m³</td><td>11.22 kWh</td><td>£1.23</td></tr>
+            <tr><td>5 m³</td><td>56.10 kWh</td><td>£6.15</td></tr>
+            <tr><td>10 m³</td><td>112.21 kWh</td><td>£12.30</td></tr>
+            <tr><td>20 m³</td><td>224.41 kWh</td><td>£24.60</td></tr>
+            <tr><td>50 m³</td><td>561.03 kWh</td><td>£61.49</td></tr>
+            <tr><td>100 m³</td><td>1,122.06 kWh</td><td>£122.98</td></tr>
+            <tr><td>200 m³</td><td>2,244.13 kWh</td><td>£245.96</td></tr>
+            <tr><td>500 m³</td><td>5,610.32 kWh</td><td>£614.89</td></tr>
           </tbody>
         </table>
       </div>
-      <p style="font-size:0.78rem;color:var(--muted)">Formula: kWh = m³ × 39.5 × 1.02264 ÷ 3.6. Cost based on the Ofgem cap average unit rate of 7.97p/kWh incl. VAT (Direct Debit, 1 Oct–31 Dec 2026), excluding standing charge. Use the <a href="/gas-bill-calculator-uk">gas bill calculator</a> to enter your own rate.</p>
+      <p style="font-size:0.78rem;color:var(--muted)">Formula: kWh = m³ × 39.5 × 1.02264 ÷ 3.6. Cost based on the Ofgem cap average unit rate of 10.96p/kWh incl. VAT (Direct Debit, 1 Jan–31 Mar 2027), excluding standing charge. Use the <a href="/gas-bill-calculator-uk">gas bill calculator</a> to enter your own rate.</p>
     </div>
 
     <aside class="seo-sidebar">
@@ -891,8 +918,8 @@
       <div class="sidebar-box">
         <h4>📊 UK Gas Stats</h4>
         <div class="stat-row"><span>Ofgem medium usage</span><span class="stat-val">9,500 kWh/yr</span></div>
-        <div class="stat-row"><span>Ofgem unit rate (Oct–Dec 2026)</span><span class="stat-val">7.97p/kWh</span></div>
-        <div class="stat-row"><span>Standing charge/day</span><span class="stat-val">~29.68p/day</span></div>
+        <div class="stat-row"><span>Ofgem unit rate (Jan–Mar 2027)</span><span class="stat-val">10.96p/kWh</span></div>
+        <div class="stat-row"><span>Standing charge/day</span><span class="stat-val">~29.65p/day</span></div>
         <div class="stat-row"><span>UK avg calorific value</span><span class="stat-val">39.5 MJ/m³</span></div>
         <div class="stat-row"><span>VCF (Ofgem standard)</span><span class="stat-val">1.02264</span></div>
         <div class="stat-row"><span>1 m³ gas in kWh</span><span class="stat-val">≈ 11.22 kWh</span></div>
@@ -1005,37 +1032,50 @@
 </footer>
 
 <script>
-  function quickCalc() {
-    const current = parseFloat(document.getElementById('q-current').value);
-    const previous = parseFloat(document.getElementById('q-previous').value);
-    const cv = parseFloat(document.getElementById('q-cv').value);
-    const vcf = parseFloat(document.getElementById('q-vcf').value);
+  function quickMeter() {
+    const metric = document.getElementById('q-meter').value === '1';
+    document.getElementById('q-current').placeholder = metric ? 'e.g. 1250' : 'e.g. 4310';
+    document.getElementById('q-previous').placeholder = metric ? 'e.g. 1230' : 'e.g. 4303';
+    document.getElementById('q-result').classList.remove('show');
+  }
 
-    if (isNaN(current) || isNaN(previous) || isNaN(cv)) {
-      alert('Please enter valid meter readings and calorific value.');
-      return;
-    }
-    if (current < previous) {
-      alert('Current reading must be greater than previous reading.');
-      return;
-    }
+  function quickCalc() {
+    const val = id => parseFloat(document.getElementById(id).value);
+    const current = val('q-current'), previous = val('q-previous');
+    const cv = val('q-cv'), vcf = val('q-vcf'), rate = val('q-rate'), sc = val('q-sc'), days = val('q-days');
+    const factor = val('q-meter');
+    const err = document.getElementById('q-error');
+    const resultBox = document.getElementById('q-result');
+    let msg = '';
+    if ([current, previous, cv, rate, sc, days].some(isNaN)) msg = 'Please fill in both readings, the days and the rates.';
+    else if (current < previous) msg = 'The current reading must be higher than the previous one.';
+    else if (days <= 0 || rate < 0 || sc < 0 || cv <= 0) msg = 'Days, rates and calorific value must be positive numbers.';
+    err.textContent = msg;
+    err.style.display = msg ? 'block' : 'none';
+    if (msg) { resultBox.classList.remove('show'); return; }
 
     const units = current - previous;
-    const kwh = (units * cv * vcf) / 3.6;
+    const m3 = units * factor;
+    const kwh = (m3 * cv * vcf) / 3.6;
+    const cost = (kwh * rate + sc * days) / 100;
 
-    document.getElementById('q-units').textContent = units.toFixed(3);
+    document.getElementById('q-units').textContent = m3.toFixed(2);
     document.getElementById('q-kwh').textContent = kwh.toFixed(2);
+    document.getElementById('q-cost').textContent = cost.toFixed(2);
+    document.getElementById('q-days-out').textContent = days;
+    document.getElementById('q-daily').textContent = (cost / days).toFixed(2);
     document.getElementById('q-formula').textContent =
-      `Formula: (${units.toFixed(3)} m³ × ${cv} MJ/m³ × ${vcf}) ÷ 3.6 = ${kwh.toFixed(2)} kWh`;
+      (factor === 1 ? '' : `${units.toFixed(3)} units × ${factor} = ${m3.toFixed(3)} m³. `) +
+      `(${m3.toFixed(3)} m³ × ${cv} × ${vcf}) ÷ 3.6 = ${kwh.toFixed(2)} kWh. ` +
+      `Cost: ${kwh.toFixed(2)} × ${rate}p + ${days} × ${sc}p = £${cost.toFixed(2)}`;
 
-    const resultBox = document.getElementById('q-result');
     resultBox.classList.add('show');
     resultBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   }
 
   // Allow Enter key to trigger calculator
   document.addEventListener('keydown', function(e) {
-    if (e.key === 'Enter' && (document.activeElement.id.startsWith('q-'))) {
+    if (e.key === 'Enter' && (document.activeElement.tagName === 'INPUT' && document.activeElement.id.startsWith('q-'))) {
       quickCalc();
     }
   });
